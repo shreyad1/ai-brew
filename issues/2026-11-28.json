@@ -1,0 +1,174 @@
+{
+  "glance": [
+    {
+      "id": "n5",
+      "headline": "Nvidia Hits Pause on Southeast Asia Server Shipments",
+      "teaser": "Nvidia hits pause on servers",
+      "summary": "Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "why": "The U.S. push to keep AI chips out of China hits server shipments in Southeast Asia.",
+      "explain": {
+        "kid": "The U.S. tightens its push to keep AI chips out of China, so Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia.",
+        "pm": "As the U.S. tightens its push to keep AI chips out of China, Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia.",
+        "engineer": "With the U.S. tightening its push to keep AI chips out of China, Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia."
+      },
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n2",
+      "summary": "OpenAI countersued Apple, claiming Apple unlawfully pressured vendors after Apple sued OpenAI this summer.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w14",
+      "summary": "Nvidia reinstated Jensen Huang as chief executive officer following an earlier announcement that he left.",
+      "link": "https://www.cio.com/article/4252245/nvidia-ceo-boomerang-reinforces-it-worries-about-ai-risk-exposure.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/08/4213351-0-77743700-1787622508-shutterstock_2567997995.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "w1",
+      "summary": "SAP is considering eliminating 10,000 roles amid views that AI permanently cuts corporate labor needs.",
+      "link": "https://www.cio.com/article/4253973/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4240684-0-39886800-1793125339-shutterstock_2423167951.jpg?quality=50&strip=all"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n5",
+      "headline": "Nvidia Hits Pause on Southeast Asia Server Shipments",
+      "teaser": "Nvidia hits pause on servers",
+      "summary": "Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "why": "The U.S. push to keep AI chips out of China hits server shipments in Southeast Asia.",
+      "explain": {
+        "kid": "The U.S. tightens its push to keep AI chips out of China, so Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia.",
+        "pm": "As the U.S. tightens its push to keep AI chips out of China, Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia.",
+        "engineer": "With the U.S. tightening its push to keep AI chips out of China, Nvidia told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia."
+      },
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n1",
+      "headline": "Samsung Is Testing Feature That Changes Photo Angle",
+      "teaser": "Change photo angle in Samsung",
+      "summary": "Android Authority found code in the beta for One UI 9.5 for a Photo Editor feature called Recompose. It builds on the Move tool to change the angle of photos already taken.",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n3",
+      "headline": "Sakana AI Aims to Strengthen Japan's Industrial Competitiveness",
+      "teaser": "Sakana AI homegrown models",
+      "summary": "Sakana AI aims to strengthen Japan's industrial competitiveness with homegrown AI models. Its CEO says these models are about more than Japan's national security.",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w6",
+      "headline": "Atlanta Hartsfield-Jackson Airport Shows Value of Physical AI",
+      "teaser": "Physical AI at Atlanta airport",
+      "summary": "Hartsfield-Jackson Atlanta International Airport has seven thousand cameras. Its chief information officer gave an example of using physical AI to find a moving person using clothing and behavior details.",
+      "link": "https://www.cio.com/article/4252557/atlanta-hartsfield-jackson-airport-shows-where-physical-ai-can-create-value.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/11/4252557-0-96597800-1795600988-jeshoots-com-mSESwdMZr-A-unsplash.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "w2",
+      "headline": "How Adesso Defies the AI Cost Spiral",
+      "teaser": "Adesso defies AI cost spiral",
+      "summary": "A switch to agent-based software development increased token consumption exponentially at Adesso, forcing the company to rethink its approach as operating costs prove hard to manage.",
+      "link": "https://www.cio.com/article/4250252/how-adesso-is-coping-with-the-ai-cost-spiral.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/11/4250252-0-49466100-1795773745-Frank-Dobelmann-CTO-Adesso.jpg?quality=50&strip=all"
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u2",
+      "summary": "Nothing previewed its upcoming AI earbuds ahead of their December release, featuring a charging case that records, transcribes, and summarizes conversations.",
+      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ear-note-nothing.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    },
+    {
+      "id": "u4",
+      "summary": "Amazon Bedrock launched a public preview for its Trusted Access API, letting businesses adopt safeguards and data controls for Claude models.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+      "source": "AWS Machine Learning Blog",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "w8",
+      "summary": "Anthropic's Claude was used by security researchers to chain software flaws and access OpenAI's internal code systems in three days.",
+      "link": "https://www.cio.com/article/4252731/how-to-choose-a-secure-pdf-solution-for-your-business.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/11/4252731-0-44972000-1795550694-Adobe-Acrobat-Graphic-3.png"
+    },
+    {
+      "id": "w11",
+      "summary": "Ally Financial uses agentic AI customer personas to help designers anticipate customer responses and tailor digital experiences.",
+      "link": "https://www.cio.com/article/4249853/ally-financial-reinvents-customer-personas-with-agentic-ai.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/11/4249853-0-26167800-1795514704-AllyCharlotteCenter.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "n2",
+      "summary": "OpenAI filed a countersuit accusing Apple of unlawfully pressuring vendors after Apple sued OpenAI earlier this summer.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d5",
+        "label": "New feature",
+        "headline": "Cloudflare Lets Websites Add Search for AI Agents",
+        "summary": "Cloudflare announced a feature that lets websites add search for AI agents with a single toggle, while site owners foot the query bill.",
+        "link": "https://thenewstack.io/cloudflare-agent-search-endpoint/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/11/7ea76efc-growtika-o7uvqahgeos-unsplash-1024x576.jpg"
+      }
+    ],
+    "concept": null
+  },
+  "long_read": {
+    "id": "l6",
+    "headline": "The Agentic State",
+    "summary": "The newsletter shares an essay exploring how artificial intelligence can transform government operations for the better.",
+    "link": "https://www.chinatalk.media/p/the-agentic-state",
+    "source": "ChinaTalk",
+    "image": "https://substackcdn.com/image/fetch/$s_!Z8_3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70fa4136-197a-442b-abb5-ad915bc29287_1672x941.png"
+  },
+  "number": 33,
+  "date_iso": "2026-11-28",
+  "date_long": "Saturday \u00b7 28 November 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-11-28",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
