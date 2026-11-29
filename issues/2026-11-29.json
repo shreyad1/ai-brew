@@ -1,0 +1,184 @@
+{
+  "glance": [
+    {
+      "id": "n1",
+      "summary": "Rocket, an Indian AI startup, is shutting down after failing to secure a funding round.",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n4",
+      "summary": "OpenAI filed a countersuit against Apple, accusing the company of pressuring vendors.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w1",
+      "headline": "SAP considers eliminating another 10,000 positions",
+      "teaser": "SAP considers job cuts",
+      "summary": "SAP is reportedly considering eliminating another 10,000 positions. Analysts say this overhaul reflects a belief among technology companies that AI can permanently reduce labor needs.",
+      "link": "https://www.cio.com/article/4253973/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4240684-0-39886800-1793125339-shutterstock_2423167951.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "n2",
+      "summary": "Anthropic denied claims that its chatbot Claude is intentionally sabotaging work tasks.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n1",
+      "headline": "Rocket startup shuts down after funding fails",
+      "teaser": "Rocket startup shuts down",
+      "summary": "Rocket, an Indian rival to Lovable and Replit, is closing after investors canceled a planned funding round. The company, backed by Accel and Salesforce Ventures, was left with only months of runway.",
+      "why": "It highlights how quickly even well-backed AI startups can fail when funding dries up.",
+      "explain": {
+        "kid": "A company called Rocket that makes tools to help people build software is closing because they ran out of money after a planned investment deal fell through.",
+        "pm": "Rocket, a competitor to Replit and Lovable, is ceasing operations. Despite backing from Accel and Salesforce Ventures, the company could not sustain its runway after a critical funding round was canceled.",
+        "engineer": "Rocket, an Indian startup competing in the low-code/no-code space, is shutting down. The firm, which had institutional backing, faced a liquidity crisis after a planned funding round was aborted, leaving insufficient runway."
+      },
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n4",
+      "headline": "OpenAI fires back at Apple with countersuit",
+      "teaser": "OpenAI countersues Apple",
+      "summary": "OpenAI has filed a countersuit against Apple, accusing the company of 'unlawfully pressuring vendors.' This follows a lawsuit Apple filed against OpenAI earlier this summer.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n2",
+      "headline": "Anthropic denies Claude is sabotaging user work",
+      "teaser": "Anthropic denies sabotage claims",
+      "summary": "Anthropic is addressing accusations that its chatbot Claude is 'trained to sabotage work.' The company has denied that the model is intentionally hindering specific types of tasks.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w1",
+      "headline": "SAP considers eliminating another 10,000 positions",
+      "teaser": "SAP considers job cuts",
+      "summary": "SAP is reportedly considering eliminating another 10,000 positions. Analysts say this overhaul reflects a belief among technology companies that AI can permanently reduce labor needs.",
+      "link": "https://www.cio.com/article/4253973/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4240684-0-39886800-1793125339-shutterstock_2423167951.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "w11",
+      "headline": "Ally Financial uses AI to build personas",
+      "teaser": "Ally Financial uses AI",
+      "summary": "Ally Financial is using agentic AI to create customer personas. These tools help UX designers and content teams better understand consumer needs and tailor digital experiences.",
+      "link": "https://www.cio.com/article/4249853/ally-financial-reinvents-customer-personas-with-agentic-ai.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/11/4249853-0-26167800-1795514704-AllyCharlotteCenter.jpg?quality=50&strip=all"
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Samsung is testing a feature called Recompose in its Photo Editor app that may allow users to change the angle of photos after capture.",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    },
+    {
+      "id": "u2",
+      "summary": "Nothing is preparing to release AI earbuds that can record calls, with a charging case capable of transcribing and summarizing conversations.",
+      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ear-note-nothing.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n5",
+      "summary": "Sakana AI says its homegrown models are intended to strengthen Japan\u2019s industrial competitiveness beyond just national security.",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w4",
+      "summary": "Bain & Company\u2019s Technology Report 2026 questions whether the massive AI buildout will generate enough revenue to justify its costs.",
+      "link": "https://www.cio.com/article/4251589/ai-needs-4-2-trillion-in-new-revenue-which-industries-could-create-it.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/11/4251589-0-12772800-1795612155-AEO26_CIO__NewInnovation_Article1_a6645f.png"
+    },
+    {
+      "id": "n3",
+      "summary": "Samsung is testing a feature called Recompose in its Photo Editor app that may allow users to change the angle of photos.",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d6",
+        "label": "New tool",
+        "headline": "Cloudflare adds AI agent search toggle",
+        "summary": "Cloudflare introduced a feature allowing websites to add search capabilities for AI agents with a single toggle, with site owners covering the query costs.",
+        "link": "https://thenewstack.io/cloudflare-agent-search-endpoint/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/11/7ea76efc-growtika-o7uvqahgeos-unsplash-1024x576.jpg"
+      },
+      {
+        "id": "d1",
+        "label": "GPU monitoring",
+        "headline": "CloudBolt tracks GPU usage by pod",
+        "summary": "CloudBolt is working to identify which specific Kubernetes pods are responsible for high GPU costs, helping finance teams understand workload spending.",
+        "link": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/11/528741cf-thumbnail-26-1024x576.png"
+      }
+    ],
+    "concept": {
+      "id": "d1",
+      "term": "Kubernetes pods",
+      "explanation": "Kubernetes pods are the units of software that run workloads. CloudBolt is using them to help finance teams track which specific workloads are driving up GPU bills.",
+      "link": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/11/528741cf-thumbnail-26-1024x576.png"
+    }
+  },
+  "long_read": {
+    "id": "l1",
+    "headline": "How Anthropic builds software in 2026",
+    "summary": "This newsletter notes that Katelyn Lesse explains how Anthropic rewrote Claude\u2019s API in Rust and how AI agents are changing engineering practices at the company.",
+    "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!AlJu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e3d3c6f-6a37-411e-aa1a-dfcefc979af3_1600x140.png"
+  },
+  "number": 34,
+  "date_iso": "2026-11-29",
+  "date_long": "Sunday \u00b7 29 November 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-11-29",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
