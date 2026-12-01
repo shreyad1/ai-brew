@@ -1,0 +1,340 @@
+{
+  "date": "2026-11-30",
+  "claims": 35,
+  "supported": 29,
+  "partial": 6,
+  "unsupported": 0,
+  "faithfulness": 0.914,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI also accused Apple of hindering competition and trying to crush its hardware ambitions.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions hindering competition, but does not state that Apple tried to crush OpenAI's hardware ambitions."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Two major AI rivals are taking their competition to court over hardware and secrets.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "partial",
+      "reason": "The core legal dispute over secrets is supported, but the source text does not explicitly mention hardware."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI and Apple used to be partners, but now they are fighting in court because OpenAI says Apple stole secret company information.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions the legal battle over stolen secret information, but does not state that OpenAI and Apple used to be partners."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI filed a countersuit against Apple in California, accusing the company of using a former employee to steal trade secrets while hindering hardware competition.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "partial",
+      "reason": "The source supports the countersuit over trade secrets and hindering competition, but does not specify hardware competition."
+    },
+    {
+      "section": "big_pour",
+      "id": "n23",
+      "claim": "These agents can actively edit and comment on documents, spreadsheets, and presentations.",
+      "source": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google. AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "verdict": "partial",
+      "reason": "The source notes agents play an active role in the tools, but does not specifically mention editing or commenting."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "Anthropic disclosed that it found and fixed more than 18,000 security issues across its internal systems by using Claude.",
+      "source": "Anthropic found 18,000 security holes in its own systems. Anthropic says it has found and fixed more than 18,000 security issues across its internal systems and is using Claude",
+      "verdict": "partial",
+      "reason": "The source states that Anthropic fixed the issues and is using Claude, but does not explicitly state the issues were fixed specifically by using Claude."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n8",
+      "claim": "OpenAI has countersued Apple in California court, accusing the tech giant of stealing trade secrets.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that OpenAI countersued Apple in California court for allegedly stealing trade secrets."
+    },
+    {
+      "section": "glance",
+      "id": "n23",
+      "claim": "Amazon released AI-native Docs, Sheets, and Slides featuring embedded AI agents named Quick.",
+      "source": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google. AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "verdict": "supported",
+      "reason": "The source confirms Amazon launched AI-native Docs, Sheets, and Slides featuring AI agents named Quick."
+    },
+    {
+      "section": "glance",
+      "id": "n17",
+      "claim": "Apple partnered with global news publishers to supply licensed reporting for Siri AI web responses.",
+      "source": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers. Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [\u2026]",
+      "verdict": "supported",
+      "reason": "The source details Apple's commercial partnerships with global news publishers to license reporting for Siri AI responses."
+    },
+    {
+      "section": "glance",
+      "id": "w11",
+      "claim": "SAP is reportedly considering cutting 10,000 jobs as AI reduces long-term labor needs.",
+      "source": "Why SAP\u2019s second 10,000-job overhaul in two years matters to CIOs. When SAP restructured roughly 10,000 roles in 2024, executives framed the move as a workforce transformation designed to prepare the company for cloud computing and AI. Two years later, SAP is reportedly considering eliminating another 10,000 positions, but this time the rationale appears different. Rather than reshaping skills while maintaining headcount, analysts say the latest overhaul reflects a growing belief among technology companies that AI can permanently reduce labor needs, raising new",
+      "verdict": "supported",
+      "reason": "The source mentions SAP is considering eliminating 10,000 positions, reflecting a belief that AI can permanently reduce labor needs."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI countersues Apple over trade secrets",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "supported",
+      "reason": "The claim accurately summarizes the source headline and core event."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI countersued Apple in California, claiming Apple stole confidential information through a former employee.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms the countersuit in California alleging Apple stole confidential information via a former employee."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI also accused Apple of hindering competition and trying to crush its hardware ambitions.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions hindering competition, but does not state that Apple tried to crush OpenAI's hardware ambitions."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Two major AI rivals are taking their competition to court over hardware and secrets.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "partial",
+      "reason": "The core legal dispute over secrets is supported, but the source text does not explicitly mention hardware."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI and Apple used to be partners, but now they are fighting in court because OpenAI says Apple stole secret company information.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions the legal battle over stolen secret information, but does not state that OpenAI and Apple used to be partners."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI filed a countersuit against Apple in California, accusing the company of using a former employee to steal trade secrets while hindering hardware competition.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "partial",
+      "reason": "The source supports the countersuit over trade secrets and hindering competition, but does not specify hardware competition."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI filed a countersuit against Apple in California on Friday, claiming that Apple stole confidential information through a former OpenAI employee.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "supported",
+      "reason": "All facts in the claim, including the timing and mechanism of the alleged theft, are directly mentioned in the source."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "The ChatGPT maker also accused Apple of hindering competition and undermining supplier relationships with threats and coercion.",
+      "source": "OpenAI countersues Apple for allegedly stealing trade secrets. Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that the ChatGPT maker accused Apple of hindering competition and undermining supplier relationships with threats and coercion."
+    },
+    {
+      "section": "big_pour",
+      "id": "n23",
+      "claim": "Amazon launches AI-native Docs, Sheets, and Slides",
+      "source": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google. AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Amazon is launching AI-native Docs, Sheets, and Slides."
+    },
+    {
+      "section": "big_pour",
+      "id": "n23",
+      "claim": "Amazon launched AI-native productivity tools with embedded AI agents called Quick.",
+      "source": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google. AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "verdict": "supported",
+      "reason": "The source states Amazon launched these tools containing AI agents named Quick."
+    },
+    {
+      "section": "big_pour",
+      "id": "n23",
+      "claim": "These agents can actively edit and comment on documents, spreadsheets, and presentations.",
+      "source": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google. AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "verdict": "partial",
+      "reason": "The source notes agents play an active role in the tools, but does not specifically mention editing or commenting."
+    },
+    {
+      "section": "big_pour",
+      "id": "n17",
+      "claim": "Apple licenses news content to improve Siri AI",
+      "source": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers. Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states Apple is improving Siri AI responses through licensing deals with news publishers."
+    },
+    {
+      "section": "big_pour",
+      "id": "n17",
+      "claim": "Apple announced commercial partnerships with several news publishers around the world.",
+      "source": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers. Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Apple announced commercial partnerships with news publishers around the world."
+    },
+    {
+      "section": "big_pour",
+      "id": "n17",
+      "claim": "The agreements let Siri AI use licensed real-time and past reporting to give accurate web responses.",
+      "source": "Apple\u2019s improving Siri AI responses through licensing deals with several news publishers. Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Siri AI responses can include licensed past and real-time reporting for accurate web information."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "Salesforce and AWS expand cross-platform AI integrations",
+      "source": "Salesforce and AWS Bring Trusted Business Context to the AI tools Where Teams Work. New integrations bring Salesforce capabilities into AWS Quick and AWS agents into Slack, helping teams access data and take action without switching applications.",
+      "verdict": "supported",
+      "reason": "The source details new integrations bringing Salesforce capabilities into AWS and AWS agents into Slack."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "New integrations bring Salesforce capabilities directly into AWS Quick and place AWS agents into Slack, letting teams access data without switching software applications.",
+      "source": "Salesforce and AWS Bring Trusted Business Context to the AI tools Where Teams Work. New integrations bring Salesforce capabilities into AWS Quick and AWS agents into Slack, helping teams access data and take action without switching applications.",
+      "verdict": "supported",
+      "reason": "The source directly supports that the integrations bring Salesforce into AWS Quick and AWS agents into Slack so teams access data without switching applications."
+    },
+    {
+      "section": "office_blend",
+      "id": "w11",
+      "claim": "SAP considers eliminating another 10,000 positions",
+      "source": "Why SAP\u2019s second 10,000-job overhaul in two years matters to CIOs. When SAP restructured roughly 10,000 roles in 2024, executives framed the move as a workforce transformation designed to prepare the company for cloud computing and AI. Two years later, SAP is reportedly considering eliminating another 10,000 positions, but this time the rationale appears different. Rather than reshaping skills while maintaining headcount, analysts say the latest overhaul reflects a growing belief among technology companies that AI can permanently reduce labor needs, raising new",
+      "verdict": "supported",
+      "reason": "The source states SAP is reportedly considering eliminating another 10,000 positions."
+    },
+    {
+      "section": "office_blend",
+      "id": "w11",
+      "claim": "SAP is reportedly considering cutting 10,000 roles in a second major overhaul in two years.",
+      "source": "Why SAP\u2019s second 10,000-job overhaul in two years matters to CIOs. When SAP restructured roughly 10,000 roles in 2024, executives framed the move as a workforce transformation designed to prepare the company for cloud computing and AI. Two years later, SAP is reportedly considering eliminating another 10,000 positions, but this time the rationale appears different. Rather than reshaping skills while maintaining headcount, analysts say the latest overhaul reflects a growing belief among technology companies that AI can permanently reduce labor needs, raising new",
+      "verdict": "supported",
+      "reason": "The source references a second 10,000-job overhaul being considered by SAP within two years."
+    },
+    {
+      "section": "office_blend",
+      "id": "w11",
+      "claim": "Analysts say the move reflects a belief that AI can permanently reduce labor needs.",
+      "source": "Why SAP\u2019s second 10,000-job overhaul in two years matters to CIOs. When SAP restructured roughly 10,000 roles in 2024, executives framed the move as a workforce transformation designed to prepare the company for cloud computing and AI. Two years later, SAP is reportedly considering eliminating another 10,000 positions, but this time the rationale appears different. Rather than reshaping skills while maintaining headcount, analysts say the latest overhaul reflects a growing belief among technology companies that AI can permanently reduce labor needs, raising new",
+      "verdict": "supported",
+      "reason": "The source explicitly attributes to analysts that the overhaul reflects a belief that AI can permanently reduce labor needs."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u3",
+      "claim": "Samsung is testing a One UI 9.5 feature called Recompose that may let users change a photo's angle after taking it.",
+      "source": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken. Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Samsung is testing a One UI 9.5 feature called Recompose that may let users change a photo's angle after taking it."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u5",
+      "claim": "Amazon Bedrock introduced a public preview of its Trusted Access API to give enterprises access to Anthropic safety and data controls.",
+      "source": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models. Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
+      "verdict": "supported",
+      "reason": "The source explicitly mentions Amazon Bedrock's public preview of the Trusted Access API featuring Anthropic's safety and data control offerings."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n2",
+      "claim": "Valve canceled February's Steam Next Fest as it is swamped by AI slop and its review process cannot keep up with \"the recent substantial increase in games.\"",
+      "source": "February's Steam Next Fest is canceled as Valve is swamped by AI slop. Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "verdict": "supported",
+      "reason": "The source directly states that February's Steam Next Fest is canceled because Valve is swamped by AI slop and cannot keep up with game increases."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n19",
+      "claim": "Nvidia is creating three executive security roles and updating compliance processes to tighten controls on exported AI chips.",
+      "source": "Now Jensen Huang says Nvidia will get tough on AI export controls. Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Nvidia is creating three new executive roles and enhancing compliance and operations processes regarding AI chip export controls."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n21",
+      "claim": "Caelus Space uses satellite images and AI to detect tiny structural shifts and predict building or bridge collapses.",
+      "source": "This startup uses AI to predict building and bridge collapses from space. Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "verdict": "supported",
+      "reason": "The source states that Caelus Space uses AI and satellite images to detect structural shifts and predict building and bridge collapses."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "Anthropic fixes 18,000 internal security vulnerabilities",
+      "source": "Anthropic found 18,000 security holes in its own systems. Anthropic says it has found and fixed more than 18,000 security issues across its internal systems and is using Claude",
+      "verdict": "supported",
+      "reason": "The source states that Anthropic found and fixed more than 18,000 security issues across its internal systems."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "Anthropic disclosed that it found and fixed more than 18,000 security issues across its internal systems by using Claude.",
+      "source": "Anthropic found 18,000 security holes in its own systems. Anthropic says it has found and fixed more than 18,000 security issues across its internal systems and is using Claude",
+      "verdict": "partial",
+      "reason": "The source states that Anthropic fixed the issues and is using Claude, but does not explicitly state the issues were fixed specifically by using Claude."
+    },
+    {
+      "section": "builder",
+      "id": "d7",
+      "claim": "Claude Code generates 45,000 lines during test",
+      "source": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.. Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000",
+      "verdict": "supported",
+      "reason": "The source confirms Claude Code wrote 45,000 lines of code during the test run."
+    },
+    {
+      "section": "builder",
+      "id": "d7",
+      "claim": "Andrej Karpathy ran Claude Code for seven hours to build a game map, producing roughly 45,000 lines of code.",
+      "source": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.. Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000",
+      "verdict": "supported",
+      "reason": "The source states Andrej Karpathy ran Claude Code for seven hours to build a game map, writing approximately 45,000 lines of code."
+    },
+    {
+      "section": "concept",
+      "id": "d5",
+      "claim": "GLM is a family of AI models created by Z.ai, which released its GLM-5.4 version on November 23.",
+      "source": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens. Z.ai makes a family of AI models called GLM, and it released the newest one, GLM-5.4, on November 23. Built",
+      "verdict": "supported",
+      "reason": "The source states Z.ai makes the GLM family of models and released GLM-5.4 on November 23."
+    },
+    {
+      "section": "long_read",
+      "id": "l2",
+      "claim": "You Won\u2019t Have Access to the AI Frontier for Much Longer",
+      "source": "You Won\u2019t Have Access to the AI Frontier for Much Longer. You really want to read this",
+      "verdict": "supported",
+      "reason": "The claim matches the title quoted verbatim in the source."
+    },
+    {
+      "section": "long_read",
+      "id": "l2",
+      "claim": "This article argues that people will not have access to the AI frontier for much longer.",
+      "source": "You Won\u2019t Have Access to the AI Frontier for Much Longer. You really want to read this",
+      "verdict": "supported",
+      "reason": "The claim accurately reflects the topic of the provided article title."
+    }
+  ]
+}

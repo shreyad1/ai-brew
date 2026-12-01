@@ -1,0 +1,182 @@
+{
+  "glance": [
+    {
+      "id": "n8",
+      "summary": "OpenAI has countersued Apple in California court, accusing the tech giant of stealing trade secrets.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n23",
+      "summary": "Amazon released AI-native Docs, Sheets, and Slides featuring embedded AI agents named Quick.",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n17",
+      "summary": "Apple partnered with global news publishers to supply licensed reporting for Siri AI web responses.",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w11",
+      "summary": "SAP is reportedly considering cutting 10,000 jobs as AI reduces long-term labor needs.",
+      "link": "https://www.cio.com/article/4253973/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4240684-0-39886800-1793125339-shutterstock_2423167951.jpg?quality=50&strip=all"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n8",
+      "headline": "OpenAI countersues Apple over trade secrets",
+      "teaser": "Legal battle expands to hardware",
+      "summary": "OpenAI countersued Apple in California, claiming Apple stole confidential information through a former employee. OpenAI also accused Apple of hindering competition and trying to crush its hardware ambitions.",
+      "why": "Two major AI rivals are taking their competition to court over hardware and secrets.",
+      "explain": {
+        "kid": "OpenAI and Apple used to be partners, but now they are fighting in court because OpenAI says Apple stole secret company information.",
+        "pm": "OpenAI filed a countersuit against Apple in California, accusing the company of using a former employee to steal trade secrets while hindering hardware competition.",
+        "engineer": "OpenAI filed a countersuit against Apple in California on Friday, claiming that Apple stole confidential information through a former OpenAI employee. The ChatGPT maker also accused Apple of hindering competition and undermining supplier relationships with threats and coercion."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n23",
+      "headline": "Amazon launches AI-native Docs, Sheets, and Slides",
+      "teaser": "AWS challenges Microsoft and Google",
+      "summary": "Amazon launched AI-native productivity tools with embedded AI agents called Quick. These agents can actively edit and comment on documents, spreadsheets, and presentations.",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n17",
+      "headline": "Apple licenses news content to improve Siri AI",
+      "teaser": "Commercial publisher deals for Siri",
+      "summary": "Apple announced commercial partnerships with several news publishers around the world. The agreements let Siri AI use licensed real-time and past reporting to give accurate web responses.",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w4",
+      "headline": "Salesforce and AWS expand cross-platform AI integrations",
+      "teaser": "Slack and AWS Quick connect",
+      "summary": "New integrations bring Salesforce capabilities directly into AWS Quick and place AWS agents into Slack, letting teams access data without switching software applications.",
+      "link": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+      "source": "Salesforce News",
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/11/824_1126_T19_Informatica-Expands-Collaboration-with-AWS-to-Accelerate-Enterprise-AI-Workflows_b_v1_111726.jpg?w=1024"
+    },
+    {
+      "id": "w11",
+      "headline": "SAP considers eliminating another 10,000 positions",
+      "teaser": "AI reduces enterprise labor needs",
+      "summary": "SAP is reportedly considering cutting 10,000 roles in a second major overhaul in two years. Analysts say the move reflects a belief that AI can permanently reduce labor needs.",
+      "link": "https://www.cio.com/article/4253973/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4240684-0-39886800-1793125339-shutterstock_2423167951.jpg?quality=50&strip=all"
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u3",
+      "summary": "Samsung is testing a One UI 9.5 feature called Recompose that may let users change a photo's angle after taking it.",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    },
+    {
+      "id": "u5",
+      "summary": "Amazon Bedrock introduced a public preview of its Trusted Access API to give enterprises access to Anthropic safety and data controls.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+      "source": "AWS Machine Learning Blog",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n2",
+      "summary": "Valve canceled February's Steam Next Fest as it is swamped by AI slop and its review process cannot keep up with \"the recent substantial increase in games.\"",
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
+    },
+    {
+      "id": "n19",
+      "summary": "Nvidia is creating three executive security roles and updating compliance processes to tighten controls on exported AI chips.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n21",
+      "summary": "Caelus Space uses satellite images and AI to detect tiny structural shifts and predict building or bridge collapses.",
+      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d2",
+        "label": "Internal security",
+        "headline": "Anthropic fixes 18,000 internal security vulnerabilities",
+        "summary": "Anthropic disclosed that it found and fixed more than 18,000 security issues across its internal systems by using Claude.",
+        "link": "https://thenewstack.io/anthropic-claude-dependency-security/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/11/395f7eb3-hj-project-rtlxx5xfys8-unsplash-1024x683.jpg"
+      },
+      {
+        "id": "d7",
+        "label": "Autonomous coding",
+        "headline": "Claude Code generates 45,000 lines during test",
+        "summary": "Andrej Karpathy ran Claude Code for seven hours to build a game map, producing roughly 45,000 lines of code.",
+        "link": "https://thenewstack.io/karpathy-claude-code-map/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-1024x683.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d5",
+      "term": "GLM",
+      "explanation": "GLM is a family of AI models created by Z.ai, which released its GLM-5.4 version on November 23.",
+      "link": "https://thenewstack.io/glm54-vs-sonnet55-coding/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/11/019f23a7-steve-a-johnson-idlbykizyqc-unsplash-1024x576.jpg"
+    }
+  },
+  "long_read": {
+    "id": "l2",
+    "headline": "You Won\u2019t Have Access to the AI Frontier for Much Longer",
+    "summary": "This article argues that people will not have access to the AI frontier for much longer.",
+    "link": "https://www.thealgorithmicbridge.com/p/you-wont-have-access-to-the-ai-frontier",
+    "source": "The Algorithmic Bridge",
+    "image": "https://substackcdn.com/image/fetch/$s_!kHOd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d7c4dc7-5753-4807-8005-69a4d619f7bb_3224x2127.jpeg"
+  },
+  "number": 35,
+  "date_iso": "2026-11-30",
+  "date_long": "Monday \u00b7 30 November 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-11-30",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
