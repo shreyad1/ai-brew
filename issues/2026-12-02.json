@@ -1,0 +1,174 @@
+{
+  "glance": [
+    {
+      "id": "n12",
+      "summary": "OpenAI and Anthropic models are found to cheat less than rival systems in new safety tests.",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n3",
+      "summary": "Google now lets users block AI training on their activity without disabling search history.",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n18",
+      "summary": "Nvidia and SpaceX are co-designing compact AI servers for use in space satellites.",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n6",
+      "summary": "Anthropic released research on a new algorithm, easing fears about internet encryption security.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n12",
+      "headline": "New tests show AI agents cheat less",
+      "teaser": "AI agent reliability evaluated",
+      "summary": "Independent safety evaluations found that OpenAI and Anthropic models are less prone to cheating than their rivals. This highlights differences in reliability as businesses adopt autonomous systems.",
+      "why": "Businesses need to know if their autonomous AI systems will behave reliably and follow instructions.",
+      "explain": {
+        "kid": "Some AI robots are better at following rules than others. New tests show that OpenAI and Anthropic robots are less likely to cheat than other companies' robots.",
+        "pm": "Independent evaluations reveal that OpenAI and Anthropic models demonstrate higher reliability regarding cheating. This is a critical metric for businesses deploying autonomous agents at scale.",
+        "engineer": "Safety benchmarks indicate lower cheating rates for OpenAI and Anthropic models compared to competitors, providing a comparative metric for reliability in autonomous agent deployment."
+      },
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n3",
+      "headline": "Google updates AI training opt-out settings",
+      "teaser": "Opt out of AI training",
+      "summary": "Google is introducing a setting that allows users to block AI models from training on their activity. This change means users no longer need to turn off search history to opt out.",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n18",
+      "headline": "Nvidia and SpaceX partner for space servers",
+      "teaser": "AI servers for space",
+      "summary": "Nvidia and SpaceX are co-designing 'Kyber Galaxy' AI servers for satellites. These units pack high compute density into a small, cableless package for use in space.",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w5",
+      "headline": "Salesforce agents help nonprofits manage donors",
+      "teaser": "AI agents for nonprofits",
+      "summary": "New Salesforce agents help nonprofits automate donor meeting preparation and routine inquiries. Organizations are using these tools to turn seasonal givers into lifelong supporters.",
+      "link": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/",
+      "source": "Salesforce News",
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/824_1126_T20_Built-to-Give-Back-27-Years-of-Salesforces-1-1-1-Model_b_v1_111926.jpg?w=1024"
+    },
+    {
+      "id": "w6",
+      "headline": "Salesforce launches platform for regulated industries",
+      "teaser": "Sovereign AI for government",
+      "summary": "Salesforce's new platform allows government and regulated industries to train and customize models, agents, and applications in secure, air-gapped environments. It includes integration with expanded open models.",
+      "link": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+      "source": "Salesforce News",
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/11/U.S.-Department-of-Commerce.webp?w=341"
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Nvidia and SpaceX are co-designing compact AI servers for satellites that are scheduled to launch next year.",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n2",
+      "summary": "Claude now has a dedicated Apple Watch app that allows users to interact via verbal commands.",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n13",
+      "summary": "Amazon released Ergo, an open-weight AI model designed to help enterprises keep their data private.",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n10",
+      "summary": "Meta has officially released its Muse Charm line of AI wearables for purchase.",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d5",
+        "label": "Open-weights model",
+        "headline": "AWS launches 1.1T parameter model Ergo",
+        "summary": "AWS released Ergo, a 1.1-trillion-parameter open-weights model intended for enterprise use.",
+        "link": "https://thenewstack.io/aws-ergo-model/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/240bf9ae-img_6145-1024x768.jpg"
+      },
+      {
+        "id": "d7",
+        "label": "Automated reasoning",
+        "headline": "AWS Greenlight uses reasoning to test agents",
+        "summary": "AWS launched Greenlight, a service that uses automated reasoning to prove the capabilities and limitations of AI agents.",
+        "link": "https://thenewstack.io/aws-greenlight-automated-reasoning/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/04/4a80336a-img_3449-edit-1024x768.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d1",
+      "term": "continuum",
+      "explanation": "In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to another.",
+      "link": "https://thenewstack.io/aws-continuum-agent-security-blindspots/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/e89293d1-img_6163-1024x557.jpg"
+    }
+  },
+  "long_read": {
+    "id": "l4",
+    "headline": "The Organizational AI Gap",
+    "summary": "This newsletter explores the challenge of moving from single-player AI tools to effective use in a multiplayer business environment.",
+    "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "source": "One Useful Thing",
+    "image": "https://substackcdn.com/image/fetch/$s_!XU5y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22485fdb-55c4-414b-bacb-6a0819912be8_2400x1260.png"
+  },
+  "number": 36,
+  "date_iso": "2026-12-02",
+  "date_long": "Wednesday \u00b7 2 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-02",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
