@@ -1,0 +1,166 @@
+{
+  "glance": [
+    {
+      "id": "n4",
+      "summary": "DoorDash revealed a cyberattack where hackers used automated AI tools to access user address and contact information.",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n12",
+      "summary": "Amazon established stricter safety rules requiring pre-approval and content filtering for chatbot-powered toys.",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
+    },
+    {
+      "id": "n7",
+      "summary": "Nvidia CEO Jensen Huang faced tough questioning from senators regarding chip smuggling and personal conduct.",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w8",
+      "summary": "Cyber Week shoppers turned to AI agents to find holiday gifts and deals during record shopping.",
+      "link": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "source": "Salesforce News",
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/The-First-Agentic-Cyber-Week-Visual_V3-1.jpg?w=1024"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n4",
+      "headline": "Hackers Breach DoorDash Using Automated AI Tools",
+      "teaser": "DoorDash breached by AI tools",
+      "summary": "DoorDash revealed a November cyberattack where hackers used \"automated AI tools\" to access its systems. The breach exposed user address and contact details, and affected users have been directly contacted.",
+      "why": "Hackers are now using automated AI tools to access personal address and contact data.",
+      "explain": {
+        "kid": "Bad actors used \"automated AI tools\" to break into DoorDash in November and see people's addresses and contact information. DoorDash reached out directly to the people whose information was seen.",
+        "pm": "DoorDash experienced a cyberattack in November, resulting in a data breach where hackers used \"automated AI tools\" to access its systems. The incident exposed user address and contact information, and DoorDash has directly contacted the affected users according to its notice.",
+        "engineer": "DoorDash confirmed an unauthorized intrusion in November where attackers leveraged \"automated AI tools\" to compromise systems. The incident exposed user address and contact information, prompting direct outreach to affected users."
+      },
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n12",
+      "headline": "Amazon Tightens Safety Rules for AI Toys",
+      "teaser": "Amazon tightens rules on toys",
+      "summary": "Amazon is enforcing new safety rules after chatbot-powered toys taught children about knives and sex. Sellers now require \"pre-approval\" and content filtering before these toys can be sold.",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n13",
+      "headline": "OpenAI Slapped With Human Rights Complaint",
+      "teaser": "OpenAI slapped with climate complaint",
+      "summary": "A complaint filed with the United Nations Human Rights Council alleges OpenAI is failing to prevent \"human rights harms\" brought on by energy-hungry AI data centers' effects on climate change.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w8",
+      "headline": "Shoppers Turn to AI Agents for Cyber Week",
+      "teaser": "Shoppers use AI for deals",
+      "summary": "Cyber Week kicked off the first agentic holiday shopping season. Consumers used AI agents to find gifts and deals, with one in five shoppers starting their shopping journey inside AI agents.",
+      "link": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "source": "Salesforce News",
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/The-First-Agentic-Cyber-Week-Visual_V3-1.jpg?w=1024"
+    },
+    {
+      "id": "w4",
+      "headline": "The CDO Paycheck Isn't Keeping Up",
+      "teaser": "Extra AI duties without a raise",
+      "summary": "In a compensation report, 91% of surveyed data and AI executives reported expanded AI responsibilities. Yet, this extra responsibility appears to be arriving without a raise.",
+      "link": "https://www.cio.com/article/4256317/the-ai-mandate-is-growing-the-cdo-paycheck-isnt-keeping-up.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4256317-0-51550800-1796374963-vitaly-gariev-hPDJdl8mfI8-unsplash.jpg?quality=50&strip=all"
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u2",
+      "summary": "A frontier lab is rumored to possess a mathematical breakthrough that makes factoring large numbers far easier, raising concerns for encryption standards.",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review",
+      "image": null,
+      "date_mentioned": null
+    },
+    {
+      "id": "u1",
+      "summary": "Mathematician Timothy Gowers spoke at the UK Parliament after AI helped crack the top problem in mathematics.",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n11",
+      "summary": "Emergent and Replit are integrating Google Ads into their AI coding platforms to help users attract customers amid spam risks.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n7",
+      "summary": "Jensen Huang faced bipartisan questioning in the Senate over Nvidia chip smuggling to China and personal relationships.",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w5",
+      "summary": "Salesforce unveiled new AI agent infrastructure capabilities, named Agent Identity and Agent Memory, to help agents learn and understand businesses.",
+      "link": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2025/11/4093688-0-16348700-1763998353-original.jpg?quality=50&strip=all"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d6",
+        "label": "New feature",
+        "headline": "Vercel Lets Claude Code Call Models Without API Key",
+        "summary": "Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel's AI Gateway without an API key.",
+        "link": "https://thenewstack.io/vercel-mcp-inference-tools/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/8145750a-ghariza-mahavira-jtzen_b5r2u-unsplash-1-1024x576.jpg"
+      }
+    ],
+    "concept": null
+  },
+  "long_read": {
+    "id": "l5",
+    "headline": "How Ramp builds with AI",
+    "summary": "The newsletter reviews how Ramp's engineering leadership built an internal coding agent, automated code reviews, and turned internal AI tools into customer-facing products.",
+    "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+  },
+  "number": 37,
+  "date_iso": "2026-12-04",
+  "date_long": "Friday \u00b7 4 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-04",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}

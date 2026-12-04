@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-04",
+  "claims": 34,
+  "supported": 31,
+  "partial": 3,
+  "unsupported": 0,
+  "faithfulness": 0.956,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Hackers are now using automated AI tools to access personal address and contact data.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "partial",
+      "reason": "The source describes a specific cyberattack at DoorDash rather than establishing a general ongoing trend."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Consumers used AI agents to find gifts and deals, with one in five shoppers starting their shopping journey inside AI agents.",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "partial",
+      "reason": "The source cuts off at 'inside [...]' and does not explicitly finish the phrase with 'AI agents'."
+    },
+    {
+      "section": "long_read",
+      "id": "l5",
+      "claim": "The newsletter reviews how Ramp's engineering leadership built an internal coding agent, automated code reviews, and turned internal AI tools into customer-facing products.",
+      "source": "How Ramp builds with AI. Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "verdict": "partial",
+      "reason": "The source does not specify that this is a 'newsletter' or that the products are 'customer-facing'."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n4",
+      "claim": "DoorDash revealed a cyberattack where hackers used automated AI tools to access user address and contact information.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms DoorDash suffered a November cyberattack using automated AI tools that exposed user address and contact details."
+    },
+    {
+      "section": "glance",
+      "id": "n12",
+      "claim": "Amazon established stricter safety rules requiring pre-approval and content filtering for chatbot-powered toys.",
+      "source": "Amazon tightens safety rules after AI toys teach kids about knives and sex. Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "verdict": "supported",
+      "reason": "The source explicitly states Amazon tightened safety rules requiring pre-approval and content filtering for chatbot-powered toys."
+    },
+    {
+      "section": "glance",
+      "id": "n7",
+      "claim": "Nvidia CEO Jensen Huang faced tough questioning from senators regarding chip smuggling and personal conduct.",
+      "source": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate. Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "verdict": "supported",
+      "reason": "The source states senators pressed Jensen Huang on chip smuggling to China and his affair with a former executive."
+    },
+    {
+      "section": "glance",
+      "id": "w8",
+      "claim": "Cyber Week shoppers turned to AI agents to find holiday gifts and deals during record shopping.",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states consumers turned to AI agents to find gifts and score deals during a record Cyber Week."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Hackers Breach DoorDash Using Automated AI Tools",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that DoorDash systems were hacked using automated AI tools."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "DoorDash revealed a November cyberattack where hackers used \"automated AI tools\" to access its systems.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms DoorDash revealed a November cyberattack in which hackers accessed its systems using automated AI tools."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "The breach exposed user address and contact details, and affected users have been directly contacted.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms that address and contact information were exposed and that affected users were directly contacted."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Hackers are now using automated AI tools to access personal address and contact data.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "partial",
+      "reason": "The source describes a specific cyberattack at DoorDash rather than establishing a general ongoing trend."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Bad actors used \"automated AI tools\" to break into DoorDash in November and see people's addresses and contact information.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms hackers used automated AI tools to access DoorDash systems in November and expose addresses and contact information."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "DoorDash reached out directly to the people whose information was seen.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms that users whose information was exposed have been directly contacted."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "DoorDash experienced a cyberattack in November, resulting in a data breach where hackers used \"automated AI tools\" to access its systems.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms DoorDash suffered a November cyberattack and data breach involving hackers using automated AI tools."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "The incident exposed user address and contact information, and DoorDash has directly contacted the affected users according to its notice.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that the notice released by DoorDash confirms user address and contact info were exposed and affected users were directly contacted."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "DoorDash confirmed an unauthorized intrusion in November where attackers leveraged \"automated AI tools\" to compromise systems.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states DoorDash revealed a data breach from a November cyberattack where hackers accessed systems using automated AI tools."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "The incident exposed user address and contact information, prompting direct outreach to affected users.",
+      "source": "DoorDash systems were hacked using \u2018automated AI tools\u2019. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "verdict": "supported",
+      "reason": "The text confirms that address and contact information was exposed and that directly affected users have been contacted."
+    },
+    {
+      "section": "big_pour",
+      "id": "n12",
+      "claim": "Amazon Tightens Safety Rules for AI Toys",
+      "source": "Amazon tightens safety rules after AI toys teach kids about knives and sex. Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "verdict": "supported",
+      "reason": "The headline in the source directly confirms that Amazon tightens safety rules for AI toys."
+    },
+    {
+      "section": "big_pour",
+      "id": "n12",
+      "claim": "Amazon is enforcing new safety rules after chatbot-powered toys taught children about knives and sex.",
+      "source": "Amazon tightens safety rules after AI toys teach kids about knives and sex. Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "verdict": "supported",
+      "reason": "The source states Amazon tightened rules after AI toys taught kids about knives and sex."
+    },
+    {
+      "section": "big_pour",
+      "id": "n12",
+      "claim": "Sellers now require \"pre-approval\" and content filtering before these toys can be sold.",
+      "source": "Amazon tightens safety rules after AI toys teach kids about knives and sex. Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "verdict": "supported",
+      "reason": "The source specifies that chatbot-powered toys need pre-approval and content filtering before being sold."
+    },
+    {
+      "section": "big_pour",
+      "id": "n13",
+      "claim": "OpenAI Slapped With Human Rights Complaint",
+      "source": "OpenAI slapped with a human rights complaint over its climate pollution. OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [\u2026]",
+      "verdict": "supported",
+      "reason": "The headline in the source directly states OpenAI was slapped with a human rights complaint."
+    },
+    {
+      "section": "big_pour",
+      "id": "n13",
+      "claim": "A complaint filed with the United Nations Human Rights Council alleges OpenAI is failing to prevent \"human rights harms\" brought on by energy-hungry AI data centers' effects on climate change.",
+      "source": "OpenAI slapped with a human rights complaint over its climate pollution. OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly matches the complaint's filing with the UN Human Rights Council regarding human rights harms from AI data centers' climate impact."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Shoppers Turn to AI Agents for Cyber Week",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "supported",
+      "reason": "The headline and text confirm shoppers turned to AI agents for Cyber Week."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Cyber Week kicked off the first agentic holiday shopping season.",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that this year's Cyber Week kicked off the first-ever agentic holiday shopping season."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Consumers used AI agents to find gifts and deals, with one in five shoppers starting their shopping journey inside AI agents.",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "partial",
+      "reason": "The source cuts off at 'inside [...]' and does not explicitly finish the phrase with 'AI agents'."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "The CDO Paycheck Isn't Keeping Up",
+      "source": "The AI mandate is growing. The CDO paycheck isn\u2019t keeping up. AI may be the biggest addition to the chief data officer\u2019s remit in a generation. So far, the extra responsibility appears to be arriving without a raise. In Burtch Works\u2019 2026 Data & AI Executive Compensation Report , 91% of surveyed data and AI executives reported expanded AI responsibilities. Roughly two-thirds of organizations added those duties to an existing data leadership position rather than creating a new one. Yet, after accounting for the characteristics of the job, the study found no",
+      "verdict": "supported",
+      "reason": "The source headline directly says 'The CDO paycheck isn\u2019t keeping up.'"
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "In a compensation report, 91% of surveyed data and AI executives reported expanded AI responsibilities.",
+      "source": "The AI mandate is growing. The CDO paycheck isn\u2019t keeping up. AI may be the biggest addition to the chief data officer\u2019s remit in a generation. So far, the extra responsibility appears to be arriving without a raise. In Burtch Works\u2019 2026 Data & AI Executive Compensation Report , 91% of surveyed data and AI executives reported expanded AI responsibilities. Roughly two-thirds of organizations added those duties to an existing data leadership position rather than creating a new one. Yet, after accounting for the characteristics of the job, the study found no",
+      "verdict": "supported",
+      "reason": "The source directly confirms that 91% of surveyed data and AI executives in the compensation report reported expanded AI responsibilities."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "Yet, this extra responsibility appears to be arriving without a raise.",
+      "source": "The AI mandate is growing. The CDO paycheck isn\u2019t keeping up. AI may be the biggest addition to the chief data officer\u2019s remit in a generation. So far, the extra responsibility appears to be arriving without a raise. In Burtch Works\u2019 2026 Data & AI Executive Compensation Report , 91% of surveyed data and AI executives reported expanded AI responsibilities. Roughly two-thirds of organizations added those duties to an existing data leadership position rather than creating a new one. Yet, after accounting for the characteristics of the job, the study found no",
+      "verdict": "supported",
+      "reason": "The source explicitly states that so far, the extra responsibility appears to be arriving without a raise."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u2",
+      "claim": "A frontier lab is rumored to possess a mathematical breakthrough that makes factoring large numbers far easier, raising concerns for encryption standards.",
+      "source": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption. MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have\u2026",
+      "verdict": "supported",
+      "reason": "The source headline links AI's threat to encryption with the rumored mathematical breakthrough that makes factoring large numbers far easier."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Mathematician Timothy Gowers spoke at the UK Parliament after AI helped crack the top problem in mathematics.",
+      "source": "AI has helped crack the No. 1 problem in math. What now?. This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in\u2026",
+      "verdict": "supported",
+      "reason": "The source confirms Timothy Gowers spoke at the UK Houses of Parliament after AI helped crack the top math problem."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n11",
+      "claim": "Emergent and Replit are integrating Google Ads into their AI coding platforms to help users attract customers amid spam risks.",
+      "source": "Vibe-coding startups look to advertising for growth, but spam risks loom. Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "verdict": "supported",
+      "reason": "The text directly states Emergent and Replit are integrating Google Ads to help attract customers, with the headline noting spam risks loom."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n7",
+      "claim": "Jensen Huang faced bipartisan questioning in the Senate over Nvidia chip smuggling to China and personal relationships.",
+      "source": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate. Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "verdict": "supported",
+      "reason": "The source states senators from both parties pressed Huang on chip smuggling to China, his relationship with Trump, and an affair."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w5",
+      "claim": "Salesforce unveiled new AI agent infrastructure capabilities, named Agent Identity and Agent Memory, to help agents learn and understand businesses.",
+      "source": "Salesforce releases new AI agent infrastructure capabilities. Salesforce today unveiled two new AI agent infrastructure capabilities intended to help agents learn from every interaction and better understand businesses and their customers. Agent Identity provides agents with distinct identities, leveraging scoped access to give each one limited permissions to the data, tools, and actions it needs to accomplish its intended purpose. Meanwhile, Agent Memory furnishes agents with a shared understanding of the business and customers where agents can continuous",
+      "verdict": "supported",
+      "reason": "The source explicitly names Agent Identity and Agent Memory as Salesforce's new capabilities designed to help agents learn and understand businesses."
+    },
+    {
+      "section": "builder",
+      "id": "d6",
+      "claim": "Vercel Lets Claude Code Call Models Without API Key",
+      "source": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key. Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel\u2019s AI Gateway",
+      "verdict": "supported",
+      "reason": "The headline directly states that Vercel lets Claude Code call models without an API key."
+    },
+    {
+      "section": "builder",
+      "id": "d6",
+      "claim": "Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel's AI Gateway without an API key.",
+      "source": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key. Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel\u2019s AI Gateway",
+      "verdict": "supported",
+      "reason": "Combining the headline and body text directly supports that developers using these agents can invoke models via Vercel's AI Gateway without an API key."
+    },
+    {
+      "section": "long_read",
+      "id": "l5",
+      "claim": "How Ramp builds with AI",
+      "source": "How Ramp builds with AI. Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "verdict": "supported",
+      "reason": "The claim verbatim matches the title of the source text."
+    },
+    {
+      "section": "long_read",
+      "id": "l5",
+      "claim": "The newsletter reviews how Ramp's engineering leadership built an internal coding agent, automated code reviews, and turned internal AI tools into customer-facing products.",
+      "source": "How Ramp builds with AI. Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "verdict": "partial",
+      "reason": "The source does not specify that this is a 'newsletter' or that the products are 'customer-facing'."
+    }
+  ]
+}
