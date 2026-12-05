@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-05",
+  "claims": 37,
+  "supported": 32,
+  "partial": 4,
+  "unsupported": 1,
+  "faithfulness": 0.919,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Flaws in internet cryptography mathematics could impact the fundamental security of global web systems.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "partial",
+      "reason": "While the source mentions cryptography underlying internet security, the specific extrapolation about impacting the fundamental security of global web systems is not explicitly stated."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "One in five shoppers began their Cyber Week journey using AI agents to find gifts and score promotional deals.",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "partial",
+      "reason": "The source cuts off after 'One in five shoppers started their Cyber Week journey inside [...]', omitting what they started inside."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u2",
+      "claim": "Mathematician Timothy Gowers shared at Parliament how AI helped crack the top problem in mathematics.",
+      "source": "AI has helped crack the No. 1 problem in math. What now?. This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in\u2026",
+      "verdict": "partial",
+      "reason": "The source cuts off before explaining what Timothy Gowers shared at the conference in Parliament."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "AWS Ergo shows identical performance at higher cost",
+      "source": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower. AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work.",
+      "verdict": "partial",
+      "reason": "The source states performance is 'nearly identical', not strictly 'identical'."
+    },
+    {
+      "section": "concept",
+      "id": "d5",
+      "claim": "Tokens measure data volume in AI coding sessions.",
+      "source": "Claude Code will now summarize your session at 400K tokens instead of 1M. Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back.",
+      "verdict": "unsupported",
+      "reason": "The source mentions token thresholds but never defines tokens or states that they measure data volume in AI coding sessions."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "OpenAI and Anthropic identified weaknesses in the math underlying internet cryptography.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that the companies separately identified weaknesses in internet cryptography baked into its mathematics."
+    },
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "Nvidia faults bosses as quarterly report is late",
+      "source": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues. Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "verdict": "supported",
+      "reason": "The source confirms Nvidia faults its own bosses as an explanation for why its quarterly report is late."
+    },
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "Explaining why its quarterly report is late, Nvidia pointed to a problem with the \"tone at the top.\" Meanwhile, a probe into Huang continues.",
+      "source": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues. Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "verdict": "supported",
+      "reason": "All details are directly taken from the provided source text."
+    },
+    {
+      "section": "glance",
+      "id": "n3",
+      "claim": "YouTube is cutting subscription payouts for \"fully AI\" music tracks.",
+      "source": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts. YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "verdict": "supported",
+      "reason": "The source states that YouTube is cutting off 'fully AI' tracks from subscription payouts."
+    },
+    {
+      "section": "glance",
+      "id": "w5",
+      "claim": "Salesforce unveiled Agent Identity and Agent Memory to help control and inform AI agents.",
+      "source": "Salesforce releases new AI agent infrastructure capabilities. Salesforce today unveiled two new AI agent infrastructure capabilities intended to help agents learn from every interaction and better understand businesses and their customers. Agent Identity provides agents with distinct identities, leveraging scoped access to give each one limited permissions to the data, tools, and actions it needs to accomplish its intended purpose. Meanwhile, Agent Memory furnishes agents with a shared understanding of the business and customers where agents can continuous",
+      "verdict": "supported",
+      "reason": "The source details that Salesforce unveiled Agent Identity (giving limited permissions/control) and Agent Memory (informing agents via shared understanding)."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "OpenAI and Anthropic find flaws in internet cryptography",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly notes both companies found weaknesses/flaws in internet cryptography."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "OpenAI and Anthropic issued a joint statement revealing they separately found weaknesses in current internet cryptography mathematics.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states they released a joint statement saying they separately identified weaknesses baked into the mathematics of current cryptography systems."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "They immediately reported the findings to the US government.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source mentions the companies immediately disclosed these weaknesses to the US government."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Flaws in internet cryptography mathematics could impact the fundamental security of global web systems.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "partial",
+      "reason": "While the source mentions cryptography underlying internet security, the specific extrapolation about impacting the fundamental security of global web systems is not explicitly stated."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Two big AI companies found math glitches in how the internet keeps secrets safe, and they told the government right away.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "This is an informal but accurate paraphrasing of the facts presented in the source."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "OpenAI and Anthropic discovered mathematical weaknesses in underlying internet cryptography systems.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms they identified weaknesses baked into the mathematics of current cryptographic systems underlying internet security."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Both companies immediately reported these security findings directly to the US government.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that both companies say they immediately disclosed these weaknesses to the US government."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Frontier SI companies OpenAI and Anthropic identified mathematical weaknesses baked into current cryptographic systems.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms OpenAI and Anthropic are the 'frontier SI companies' who identified weaknesses baked into the mathematics of current cryptographic systems."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Both labs immediately disclosed these internet cryptography flaws to the US government.",
+      "source": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that the companies immediately disclosed these weaknesses to the US government."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Nvidia faults bosses as quarterly report is late",
+      "source": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues. Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "verdict": "supported",
+      "reason": "The source directly states in the headline and text that Nvidia faults its own bosses as its quarterly report is late."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Explaining why its quarterly report is late, Nvidia pointed to a problem with the \"tone at the top.\" Meanwhile, a probe into Huang continues.",
+      "source": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues. Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "verdict": "supported",
+      "reason": "The text directly states that Nvidia pointed to a problem with the 'tone at the top' regarding the late quarterly report while a probe into Huang continues."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "YouTube cuts subscription payouts for fully AI tracks",
+      "source": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts. YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "verdict": "supported",
+      "reason": "The source confirms YouTube says it is cutting off 'fully AI' tracks from subscription payouts."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "YouTube is stopping subscription payouts for \"fully AI\" music tracks.",
+      "source": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts. YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "verdict": "supported",
+      "reason": "The source states that YouTube is cutting off 'fully AI' tracks from subscription payouts."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "However, the platform is not removing or completely demonetizing AI-generated music.",
+      "source": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts. YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "verdict": "supported",
+      "reason": "The source explicitly mentions that YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Salesforce launches Agent Identity and Agent Memory",
+      "source": "Salesforce releases new AI agent infrastructure capabilities. Salesforce today unveiled two new AI agent infrastructure capabilities intended to help agents learn from every interaction and better understand businesses and their customers. Agent Identity provides agents with distinct identities, leveraging scoped access to give each one limited permissions to the data, tools, and actions it needs to accomplish its intended purpose. Meanwhile, Agent Memory furnishes agents with a shared understanding of the business and customers where agents can continuous",
+      "verdict": "supported",
+      "reason": "The source details Salesforce unveiling Agent Identity and Agent Memory as new AI agent infrastructure capabilities."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Salesforce released Agent Identity and Agent Memory infrastructure to give AI agents limited permissions and a shared understanding of business and customer data.",
+      "source": "Salesforce releases new AI agent infrastructure capabilities. Salesforce today unveiled two new AI agent infrastructure capabilities intended to help agents learn from every interaction and better understand businesses and their customers. Agent Identity provides agents with distinct identities, leveraging scoped access to give each one limited permissions to the data, tools, and actions it needs to accomplish its intended purpose. Meanwhile, Agent Memory furnishes agents with a shared understanding of the business and customers where agents can continuous",
+      "verdict": "supported",
+      "reason": "The source directly supports that these capabilities provide limited permissions via scoped access and a shared understanding of the business and customers."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Shoppers turn to AI agents during Cyber Week",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "supported",
+      "reason": "The source text states that consumers this year turned to AI agents during Cyber Week."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "One in five shoppers began their Cyber Week journey using AI agents to find gifts and score promotional deals.",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "partial",
+      "reason": "The source cuts off after 'One in five shoppers started their Cyber Week journey inside [...]', omitting what they started inside."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u2",
+      "claim": "Mathematician Timothy Gowers shared at Parliament how AI helped crack the top problem in mathematics.",
+      "source": "AI has helped crack the No. 1 problem in math. What now?. This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in\u2026",
+      "verdict": "partial",
+      "reason": "The source cuts off before explaining what Timothy Gowers shared at the conference in Parliament."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u3",
+      "claim": "A reported mathematical breakthrough at a frontier lab could make factoring large numbers far easier, posing a potential threat to encryption.",
+      "source": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption. MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have\u2026",
+      "verdict": "supported",
+      "reason": "The source mentions AI's potential threat to encryption and rumors of a breakthrough at a frontier lab making factoring large numbers easier."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Odyssey is developing world models aimed at controlling physical robots and mechanical devices in the real world.",
+      "source": "How to train your robot, with Odyssey CEO Oliver Cameron. We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Odyssey is building world models that can control robots and mechanical devices in the real world."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n4",
+      "claim": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times during a closed-door congressional testimony.",
+      "source": "Jensen Huang does not recall. Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
+      "verdict": "supported",
+      "reason": "The source explicitly states Huang said 'I do not recall' 138 times during his closed door congressional testimony."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w4",
+      "claim": "Chief data officers are taking on expanded AI responsibilities, but executive pay is not keeping up with the extra workload.",
+      "source": "The AI mandate is growing. The CDO paycheck isn\u2019t keeping up. AI may be the biggest addition to the chief data officer\u2019s remit in a generation. So far, the extra responsibility appears to be arriving without a raise. In Burtch Works\u2019 2026 Data & AI Executive Compensation Report , 91% of surveyed data and AI executives reported expanded AI responsibilities. Roughly two-thirds of organizations added those duties to an existing data leadership position rather than creating a new one. Yet, after accounting for the characteristics of the job, the study found no",
+      "verdict": "supported",
+      "reason": "The source confirms CDOs' expanded AI responsibilities and notes that the extra responsibility arrives without a raise/pay keeping up."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w10",
+      "claim": "Randstad Digital found sixty-three percent of surveyed US business leaders plan to increase reliance on offshore tech talent.",
+      "source": "IT leaders consider offshore talent to fill skills gap. Many business and IT leaders are now considering offshore tech talent to fill skills gaps in their workforces, even as they predict AI will eventually reduce headcount. Sixty-three percent of US senior business and technology decision-makers surveyed by global IT staffing firm Randstad Digital plan to increase reliance on offshore tech talent in the next year, and the same percentage of respondents from across the globe are exploring flexible staffing solutions. Nearly nine in 10 survey responde",
+      "verdict": "supported",
+      "reason": "The source explicitly states 63% of surveyed US senior business and technology decision-makers plan to increase reliance on offshore tech talent."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "AWS Ergo shows identical performance at higher cost",
+      "source": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower. AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work.",
+      "verdict": "partial",
+      "reason": "The source states performance is 'nearly identical', not strictly 'identical'."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "AWS launched Ergo, a coding model that delivers nearly identical performance to GPT-6.2 Astra but costs twice as much and runs 280% slower.",
+      "source": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower. AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work.",
+      "verdict": "supported",
+      "reason": "All facts in the claim match the details provided in the source text."
+    },
+    {
+      "section": "builder",
+      "id": "d4",
+      "claim": "Rex keeps AI coding agents running while disconnected",
+      "source": "Ghostty\u2019s creator built a terminal that keeps AI coding agents running after you disconnect. Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two",
+      "verdict": "supported",
+      "reason": "The source title and text state that the terminal Rex keeps AI coding agents running after disconnecting."
+    },
+    {
+      "section": "builder",
+      "id": "d4",
+      "claim": "Superlogical opened Rex to the public, offering a terminal created by Mitchell Hashimoto that keeps AI coding agents running after developers disconnect.",
+      "source": "Ghostty\u2019s creator built a terminal that keeps AI coding agents running after you disconnect. Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two",
+      "verdict": "supported",
+      "reason": "Every part of the claim is directly supported by the source snippet."
+    },
+    {
+      "section": "concept",
+      "id": "d5",
+      "claim": "Tokens measure data volume in AI coding sessions.",
+      "source": "Claude Code will now summarize your session at 400K tokens instead of 1M. Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back.",
+      "verdict": "unsupported",
+      "reason": "The source mentions token thresholds but never defines tokens or states that they measure data volume in AI coding sessions."
+    },
+    {
+      "section": "concept",
+      "id": "d5",
+      "claim": "Anthropic updated Claude Code to automatically compact long sessions at 400K tokens instead of 1M tokens to assist longer sessions.",
+      "source": "Claude Code will now summarize your session at 400K tokens instead of 1M. Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back.",
+      "verdict": "supported",
+      "reason": "The source explicitly supports that Claude Code auto-compacts sessions at 400K tokens instead of 1M to help longer sessions."
+    },
+    {
+      "section": "long_read",
+      "id": "l5",
+      "claim": "How Ramp builds with AI",
+      "source": "How Ramp builds with AI. Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "verdict": "supported",
+      "reason": "The claim is an exact match to the source title."
+    },
+    {
+      "section": "long_read",
+      "id": "l5",
+      "claim": "The newsletter shares how Ramp's CTO and Head of Applied AI created internal coding agents, automated code reviews, and turned internal AI tools into external products.",
+      "source": "How Ramp builds with AI. Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "verdict": "supported",
+      "reason": "The source directly states that Ramp's CTO and Head of Applied AI explain how the company built its own coding agent, automated code review, and turned internal tools into products."
+    }
+  ]
+}
