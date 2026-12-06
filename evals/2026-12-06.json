@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-06",
+  "claims": 33,
+  "supported": 28,
+  "partial": 5,
+  "unsupported": 0,
+  "faithfulness": 0.924,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "YouTube is removing fully AI-generated music from platform monetization pools while deploying voice likeness detection to protect artists against synthetic clones and maintain royalty integrity.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states Tidal and Deezer removed AI music from royalty pools, while YouTube is simply 'demonetizing', and 'maintain royalty integrity' is not stated."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "YouTube is cutting platform monetization for AI-generated audio and expanding its video likeness detection architecture into audio to detect and flag models trained to mimic artist vocal profiles.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "partial",
+      "reason": "The source does not explicitly mention expanding its video likeness detection architecture into audio or flagging models trained to mimic vocal profiles."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Apple is working to make Siri a fully agentic chatbot with third-party integrations, and reports suggest the company could bundle these third-party extensions into a dedicated App Store section.",
+      "source": "Apple could build an App Store for AI agents. We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [\u2026]",
+      "verdict": "partial",
+      "reason": "The source notes that bundling might go further than a dedicated App Store section, which was previously speculation."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "During Cyber Week, one in five holiday shoppers began their search using AI agents to locate discounts and gift ideas instead of browsing store sites directly.",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "partial",
+      "reason": "The source cuts off after 'started their Cyber Week journey inside [...]', leaving the destination unstated in that sentence."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w4",
+      "claim": "Burtch Works found that 91% of surveyed data executives took on extra AI responsibilities without receiving a raise.",
+      "source": "The AI mandate is growing. The CDO paycheck isn\u2019t keeping up. AI may be the biggest addition to the chief data officer\u2019s remit in a generation. So far, the extra responsibility appears to be arriving without a raise. In Burtch Works\u2019 2026 Data & AI Executive Compensation Report , 91% of surveyed data and AI executives reported expanded AI responsibilities. Roughly two-thirds of organizations added those duties to an existing data leadership position rather than creating a new one. Yet, after accounting for the characteristics of the job, the study found no",
+      "verdict": "partial",
+      "reason": "The source states 91% reported expanded AI responsibilities and mentions compensation isn't keeping up, but does not explicitly state all 91% did so without a raise."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "YouTube is demonetizing AI-generated music and launching likeness detection to flag voice-stealing imitators.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that YouTube is demonetizing AI-generated music and launching a likeness detection tool to flag AI imitators that steal artists' voices."
+    },
+    {
+      "section": "glance",
+      "id": "n1",
+      "claim": "Anything is shutting down its AI app builder and advising users to migrate to Replit.",
+      "source": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation. Anything is recommending that its app-building customers migrate to rival Replit.",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Anything is shutting down its AI app builder and recommending customers migrate to Replit."
+    },
+    {
+      "section": "glance",
+      "id": "w5",
+      "claim": "Salesforce unveiled new AI agent infrastructure featuring dedicated identities and shared business memory.",
+      "source": "Salesforce releases new AI agent infrastructure capabilities. Salesforce today unveiled two new AI agent infrastructure capabilities intended to help agents learn from every interaction and better understand businesses and their customers. Agent Identity provides agents with distinct identities, leveraging scoped access to give each one limited permissions to the data, tools, and actions it needs to accomplish its intended purpose. Meanwhile, Agent Memory furnishes agents with a shared understanding of the business and customers where agents can continuous",
+      "verdict": "supported",
+      "reason": "The source mentions Salesforce unveiled capabilities including Agent Identity (distinct identities) and Agent Memory (shared understanding of the business)."
+    },
+    {
+      "section": "glance",
+      "id": "n4",
+      "claim": "Apple may expand Siri into an AI agent platform with dedicated App Store bundling.",
+      "source": "Apple could build an App Store for AI agents. We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [\u2026]",
+      "verdict": "supported",
+      "reason": "The source supports that Apple is racing to turn Siri into an AI agent, speculating about an App Store section, and may go further by bundling."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "YouTube cuts payouts for AI music",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "supported",
+      "reason": "Demonetizing AI music directly equates to cutting payouts for AI music."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "YouTube is demonetizing AI-generated music across its platforms following similar moves by Tidal and Deezer.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that YouTube is demonetizing AI-generated music across its platforms after moves by Tidal and Deezer."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "It is also introducing a likeness detection tool to flag AI imitators who copy artists' voices.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms YouTube is launching a likeness detection tool for flagging AI imitators that steal artists' voices."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Human artists gain protection against voice theft, while fully synthetic songs will stop earning streaming royalties.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "supported",
+      "reason": "This is directly supported by the source's mention of likeness detection against voice theft and demonetization of AI-generated music across platforms."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "YouTube will stop paying people who upload music made entirely by computers.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "supported",
+      "reason": "Demonetizing AI-generated music directly implies YouTube will stop paying people who upload music made entirely by computers."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "It will also use a new tool to catch copycats who try to steal real singers' voices.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states it is launching a new likeness detection tool to flag AI imitators that steal artists' voices."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "YouTube is removing fully AI-generated music from platform monetization pools while deploying voice likeness detection to protect artists against synthetic clones and maintain royalty integrity.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states Tidal and Deezer removed AI music from royalty pools, while YouTube is simply 'demonetizing', and 'maintain royalty integrity' is not stated."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "YouTube is cutting platform monetization for AI-generated audio and expanding its video likeness detection architecture into audio to detect and flag models trained to mimic artist vocal profiles.",
+      "source": "YouTube is demonetizing AI music. YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "verdict": "partial",
+      "reason": "The source does not explicitly mention expanding its video likeness detection architecture into audio or flagging models trained to mimic vocal profiles."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "Anything shuts down its AI app builder",
+      "source": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation. Anything is recommending that its app-building customers migrate to rival Replit.",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Anything shuts down its AI app builder."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "A year after achieving a $100M valuation, coding startup Anything is shutting down its AI app builder.",
+      "source": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation. Anything is recommending that its app-building customers migrate to rival Replit.",
+      "verdict": "supported",
+      "reason": "The source confirms Anything is shutting down its AI app builder a year after reaching a $100M valuation."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "The company is advising existing customers to migrate their work to competitor Replit.",
+      "source": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation. Anything is recommending that its app-building customers migrate to rival Replit.",
+      "verdict": "supported",
+      "reason": "The source states that Anything is recommending its app-building customers migrate to rival Replit."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Apple could build App Store for AI agents",
+      "source": "Apple could build an App Store for AI agents. We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly headline-states that Apple could build an App Store for AI agents."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Apple is working to make Siri a fully agentic chatbot with third-party integrations, and reports suggest the company could bundle these third-party extensions into a dedicated App Store section.",
+      "source": "Apple could build an App Store for AI agents. We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [\u2026]",
+      "verdict": "partial",
+      "reason": "The source notes that bundling might go further than a dedicated App Store section, which was previously speculation."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Cyber Week shoppers turn to AI agents",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "supported",
+      "reason": "The source describes how shoppers turned to AI agents during Cyber Week."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "During Cyber Week, one in five holiday shoppers began their search using AI agents to locate discounts and gift ideas instead of browsing store sites directly.",
+      "source": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week. Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "verdict": "partial",
+      "reason": "The source cuts off after 'started their Cyber Week journey inside [...]', leaving the destination unstated in that sentence."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Salesforce adds identity and memory to AI agents",
+      "source": "Salesforce releases new AI agent infrastructure capabilities. Salesforce today unveiled two new AI agent infrastructure capabilities intended to help agents learn from every interaction and better understand businesses and their customers. Agent Identity provides agents with distinct identities, leveraging scoped access to give each one limited permissions to the data, tools, and actions it needs to accomplish its intended purpose. Meanwhile, Agent Memory furnishes agents with a shared understanding of the business and customers where agents can continuous",
+      "verdict": "supported",
+      "reason": "The source describes Salesforce unveiling Agent Identity and Agent Memory capabilities for AI agents."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Salesforce launched Agent Identity to give agents distinct permissions and scoped data access, alongside Agent Memory to provide agents with a shared understanding of business and customer interactions.",
+      "source": "Salesforce releases new AI agent infrastructure capabilities. Salesforce today unveiled two new AI agent infrastructure capabilities intended to help agents learn from every interaction and better understand businesses and their customers. Agent Identity provides agents with distinct identities, leveraging scoped access to give each one limited permissions to the data, tools, and actions it needs to accomplish its intended purpose. Meanwhile, Agent Memory furnishes agents with a shared understanding of the business and customers where agents can continuous",
+      "verdict": "supported",
+      "reason": "The details of Agent Identity and Agent Memory directly match the explanations in the source."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u3",
+      "claim": "A rumored mathematical breakthrough at a frontier lab could make factoring large numbers much easier, presenting a potential threat to modern encryption.",
+      "source": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption. MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have\u2026",
+      "verdict": "supported",
+      "reason": "The headline and text directly connect the rumored mathematical breakthrough in factoring large numbers to a potential threat to encryption."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Startup Odyssey is developing world models designed to let artificial intelligence control robots and mechanical hardware in the physical world.",
+      "source": "How to train your robot, with Odyssey CEO Oliver Cameron. We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states Odyssey is building world models to control robots and other mechanical devices in the real world."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n5",
+      "claim": "Pangram CEO Max Spero stated that people should not treat the company's AI detector tool as infallible.",
+      "source": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019. Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+      "verdict": "supported",
+      "reason": "The source states Max Spero thinks it is a mistake to treat the tool as infallible."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n7",
+      "claim": "Pioneer Works apologized and canceled an arts festival following community backlash over hosting a Palantir holiday party.",
+      "source": "Brooklyn art space faces backlash after hosting Palantir holiday party. Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Pioneer Works apologized and was forced to cancel its Press Play literary arts festival due to backlash from hosting Palantir's holiday party."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w4",
+      "claim": "Burtch Works found that 91% of surveyed data executives took on extra AI responsibilities without receiving a raise.",
+      "source": "The AI mandate is growing. The CDO paycheck isn\u2019t keeping up. AI may be the biggest addition to the chief data officer\u2019s remit in a generation. So far, the extra responsibility appears to be arriving without a raise. In Burtch Works\u2019 2026 Data & AI Executive Compensation Report , 91% of surveyed data and AI executives reported expanded AI responsibilities. Roughly two-thirds of organizations added those duties to an existing data leadership position rather than creating a new one. Yet, after accounting for the characteristics of the job, the study found no",
+      "verdict": "partial",
+      "reason": "The source states 91% reported expanded AI responsibilities and mentions compensation isn't keeping up, but does not explicitly state all 91% did so without a raise."
+    },
+    {
+      "section": "builder",
+      "id": "d6",
+      "claim": "Claude Code lowers session auto-compact limit to 400K",
+      "source": "Claude Code will now summarize your session at 400K tokens instead of 1M. Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back.",
+      "verdict": "supported",
+      "reason": "The source directly states that Claude Code now auto-compacts long sessions at 400K tokens instead of 1M."
+    },
+    {
+      "section": "builder",
+      "id": "d6",
+      "claim": "Claude Code now automatically compacts developer sessions at 400K tokens instead of 1M tokens to assist longer sessions, while still offering the option to switch back.",
+      "source": "Claude Code will now summarize your session at 400K tokens instead of 1M. Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back.",
+      "verdict": "supported",
+      "reason": "The source confirms Claude Code auto-compacts at 400K instead of 1M to help longer sessions while allowing users to switch back."
+    },
+    {
+      "section": "builder",
+      "id": "d11",
+      "claim": "Vercel enables model calls without API keys",
+      "source": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key. Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel\u2019s AI Gateway",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Vercel lets models be called without an API key."
+    },
+    {
+      "section": "builder",
+      "id": "d11",
+      "claim": "Coding assistants like Claude Code and Codex can now run image, extraction, and scoring models via Vercel\u2019s AI Gateway without requiring an individual API key.",
+      "source": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key. Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel\u2019s AI Gateway",
+      "verdict": "supported",
+      "reason": "The source supports that coding agents like Claude Code and Codex can invoke these models via Vercel's AI Gateway without an API key."
+    },
+    {
+      "section": "concept",
+      "id": "d11",
+      "claim": "A service from Vercel that lets coding assistants such as Claude Code and Codex invoke image, extraction, and scoring models directly without needing an API key.",
+      "source": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key. Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel\u2019s AI Gateway",
+      "verdict": "supported",
+      "reason": "The source directly describes this capability provided by Vercel's AI Gateway."
+    },
+    {
+      "section": "long_read",
+      "id": "l3",
+      "claim": "If US AI slows down, what happens to Chinese AI?",
+      "source": "If US AI slows down, what happens to Chinese AI?. Maybe the \u201cbut China\u201d dilemma isn\u2019t such a dilemma",
+      "verdict": "supported",
+      "reason": "The source has the exact identical question as its headline."
+    },
+    {
+      "section": "long_read",
+      "id": "l3",
+      "claim": "The newsletter asks what happens to Chinese AI if US AI slows down, suggesting that the \"but China\" dilemma might not be such a dilemma.",
+      "source": "If US AI slows down, what happens to Chinese AI?. Maybe the \u201cbut China\u201d dilemma isn\u2019t such a dilemma",
+      "verdict": "supported",
+      "reason": "The source matches the text, posing the question and suggesting that the 'but China' dilemma may not be such a dilemma."
+    }
+  ]
+}

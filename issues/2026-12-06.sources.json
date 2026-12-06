@@ -1,0 +1,684 @@
+{
+  "generated_at": "2026-12-06T16:18:48.120458-06:00",
+  "warnings": [],
+  "failed_feeds": [
+    "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  ],
+  "sources": {
+    "n1": {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T21:42:49+00:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "categories": [
+        "AI",
+        "Startups",
+        "vibe coding"
+      ],
+      "image": null
+    },
+    "n2": {
+      "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T21:03:40+00:00",
+      "summary": "This was probably inevitable.",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Media & Entertainment",
+        "nvidia",
+        "Jensen Huang"
+      ],
+      "image": null
+    },
+    "n3": {
+      "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T20:29:22+00:00",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "image": null
+    },
+    "n4": {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "published": "2026-12-06T19:11:59+00:00",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [\u2026]",
+      "categories": [
+        "AI",
+        "Apple",
+        "Apple Rumors",
+        "News",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n5": {
+      "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T16:32:36+00:00",
+      "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+      "categories": [
+        "AI",
+        "Media & Entertainment",
+        "Startups"
+      ],
+      "image": null
+    },
+    "n6": {
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "published": "2026-12-06T16:21:15+00:00",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+      "categories": [
+        "AI",
+        "Entertainment",
+        "Music",
+        "News",
+        "Streaming",
+        "YouTube"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n7": {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "published": "2026-12-05T22:46:47+00:00",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [\u2026]",
+      "categories": [
+        "AI",
+        "News",
+        "Policy",
+        "Politics",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "w1": {
+      "title": "Don\u2019t vibe code your CRM \u2014 vibe code with it",
+      "link": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
+      "source": "Salesforce News",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off \u2014 and why security, compliance, and business logic still belong on an established platform.",
+      "categories": [
+        "Uncategorized"
+      ],
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/FY27Q4_WTNY_NewsroomRecap_Thumbnail_R2.jpg?w=1024"
+    },
+    "w2": {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-04T15:47:36+00:00",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "categories": [
+        "Advanced (300)",
+        "AWS Quick",
+        "Kiro",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w3": {
+      "title": "Who\u2019s accountable when AI makes workplace mistakes?",
+      "link": "https://www.cio.com/article/4255028/whos-accountable-when-ai-makes-workplace-mistakes.html",
+      "source": "CIO.com",
+      "published": "2026-12-04T10:03:04+00:00",
+      "summary": "The discussion surrounding AI investments in the enterprise has focused on the technology\u2019s potential to boost productivity and efficiently realize business goals. However, as AI becomes increasingly ubiquitous, IT leaders need to set clear boundaries and guidelines for workers regarding AI expectations, especially where accountability lies when mistakes are made using AI tools. \u201cAI doesn\u2019t fundamentally change the structure of accountability within an organization,\u201d says Rahul Chhabra, director",
+      "categories": [
+        "Artificial Intelligence, C-Suite, Careers, CIO, Emerging Technology, IT Leadership, IT Management, IT Strategy, Risk Management, Roles, Security"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4255028-0-07813900-1796378584-AI-mistakes-shutterstock_4255543275.jpg?quality=50&strip=all"
+    },
+    "w4": {
+      "title": "The AI mandate is growing. The CDO paycheck isn\u2019t keeping up",
+      "link": "https://www.cio.com/article/4256317/the-ai-mandate-is-growing-the-cdo-paycheck-isnt-keeping-up.html",
+      "source": "CIO.com",
+      "published": "2026-12-04T09:02:44+00:00",
+      "summary": "AI may be the biggest addition to the chief data officer\u2019s remit in a generation. So far, the extra responsibility appears to be arriving without a raise. In Burtch Works\u2019 2026 Data & AI Executive Compensation Report , 91% of surveyed data and AI executives reported expanded AI responsibilities. Roughly two-thirds of organizations added those duties to an existing data leadership position rather than creating a new one. Yet, after accounting for the characteristics of the job, the study found no",
+      "categories": [
+        "Artificial Intelligence, C-Suite, Careers, IT Leadership, Roles"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4256317-0-51550800-1796374963-vitaly-gariev-hPDJdl8mfI8-unsplash.jpg?quality=50&strip=all"
+    },
+    "w5": {
+      "title": "Salesforce releases new AI agent infrastructure capabilities",
+      "link": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+      "source": "CIO.com",
+      "published": "2026-12-03T13:00:00+00:00",
+      "summary": "Salesforce today unveiled two new AI agent infrastructure capabilities intended to help agents learn from every interaction and better understand businesses and their customers. Agent Identity provides agents with distinct identities, leveraging scoped access to give each one limited permissions to the data, tools, and actions it needs to accomplish its intended purpose. Meanwhile, Agent Memory furnishes agents with a shared understanding of the business and customers where agents can continuous",
+      "categories": [
+        "Artificial Intelligence, Emerging Technology, Salesforce, Vendors and Providers"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2025/11/4093688-0-16348700-1763998353-original.jpg?quality=50&strip=all"
+    },
+    "w6": {
+      "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "link": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "source": "Salesforce News",
+      "published": "2026-12-03T13:00:00+00:00",
+      "summary": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their business and their customers, learn from every interaction, and securely get work done.",
+      "categories": [
+        "Uncategorized"
+      ],
+      "image": null
+    },
+    "w7": {
+      "title": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
+      "link": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "source": "Salesforce News",
+      "published": "2026-12-03T13:00:00+00:00",
+      "summary": "Salesforce enables AI-native innovators to build their own AIforce experiences using the Salesforce MCP Server and Headless Toolkit, opening new opportunities for customers, developers, and the partner ecosystem.",
+      "categories": [
+        "Uncategorized"
+      ],
+      "image": "https://play.vidyard.com/emJiUhQuR6ZeBQd7i3KSvU.jpg"
+    },
+    "w8": {
+      "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week",
+      "link": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "source": "Salesforce News",
+      "published": "2026-12-03T13:00:00+00:00",
+      "summary": "Key Takeaways This year\u2019s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside [\u2026]",
+      "categories": [],
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/The-First-Agentic-Cyber-Week-Visual_V3-1.jpg?w=1024"
+    },
+    "w9": {
+      "title": "Should CIOs wait for agentic AI before replacing their ERP?",
+      "link": "https://www.cio.com/article/4255835/should-cios-wait-for-agentic-ai-before-replacing-their-erp.html",
+      "source": "CIO.com",
+      "published": "2026-12-03T11:00:00+00:00",
+      "summary": "A manufacturing company I spoke with this time last year put its search for an ERP replacement on hold, saying it was waiting for AI to mature before committing millions of dollars to a platform overhaul. It\u2019s still waiting. In the meantime, the market has not paused. When commodity costs shift and leadership needs to update pricing, or when unexpected bottlenecks hit the supply chain, they cannot act quickly enough. They are sitting on aging on-premises systems with integrations that don\u2019t run ",
+      "categories": [
+        "Artificial Intelligence, Enterprise Applications, IT Leadership, IT Management, IT Strategy"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2025/06/4013705-0-72783100-1751003979-enterprise-it-market-trends-shutterstock_2645291109.jpg?quality=50&strip=all"
+    },
+    "w10": {
+      "title": "IT leaders consider offshore talent to fill skills gap",
+      "link": "https://www.cio.com/article/4254622/it-leaders-consider-offshore-talent-to-fill-skills-gap.html",
+      "source": "CIO.com",
+      "published": "2026-12-03T10:00:00+00:00",
+      "summary": "Many business and IT leaders are now considering offshore tech talent to fill skills gaps in their workforces, even as they predict AI will eventually reduce headcount. Sixty-three percent of US senior business and technology decision-makers surveyed by global IT staffing firm Randstad Digital plan to increase reliance on offshore tech talent in the next year, and the same percentage of respondents from across the globe are exploring flexible staffing solutions. Nearly nine in 10 survey responde",
+      "categories": [
+        "Artificial Intelligence, C-Suite, Careers, CIO, Emerging Technology, IT Leadership, IT Management, IT Skills and Training, IT Strategy, Offshoring, Outsourcing, Roles"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4254622-0-55367700-1796292171-IT-skills-gap-shutterstock_4254611787.jpg?quality=50&strip=all"
+    },
+    "w11": {
+      "title": "Sovereign AI: Strategic control across your stack",
+      "link": "https://www.cio.com/article/4255828/sovereign-ai-strategic-control-across-your-stack.html",
+      "source": "CIO.com",
+      "published": "2026-12-03T10:00:00+00:00",
+      "summary": "As organizations accelerate LLM adoption, discussions often center on the tradeoffs between open-weight and proprietary models. Cost, security and performance frequently dominate the conversation. However, the more consequential question is one of control. Organizations operating in complex environments where AI is mission-critical won\u2019t succeed by choosing a single model strategy, but by determining where control is required and where they can use commercial capabilities without jeopardizing mi",
+      "categories": [
+        "Artificial Intelligence, Data Governance, Data Management, Enterprise Architecture, IT Governance, IT Leadership"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/11/4239680-0-91675300-1793786585-shutterstock_1368896930.jpg?quality=50&strip=all"
+    },
+    "w12": {
+      "title": "Rise of the CAIO: Is the CIO facing an existential crisis in 2027?",
+      "link": "https://www.cio.com/article/4255794/rise-of-the-caio-is-the-cio-facing-an-existential-crisis-in-2027.html",
+      "source": "CIO.com",
+      "published": "2026-12-03T09:00:00+00:00",
+      "summary": "CIOs, may I have a moment? As you stare into the unknowns awaiting us in 2027, pause and consider that the AI singularity era may have begun. This scenario is one where recursive self-improvement pushes AI systems well beyond the bounds of human intelligence. For CXOs and enterprise leaders that means core priorities and basic assumptions are about to be reset, again. I\u2019m of course talking about a wave of mathematical breakthroughs by frontier AI labs that stunned the world in November. Proofs f",
+      "categories": [
+        "Artificial Intelligence, C-Suite, Careers, CIO, Roles"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2025/10/230427-0-38995900-1761568984-shutterstock_1038381304.jpg?quality=50&strip=all"
+    },
+    "w13": {
+      "title": "The boardroom AI question has changed. Have you?",
+      "link": "https://www.cio.com/article/4255854/the-boardroom-ai-question-has-changed-have-you.html",
+      "source": "CIO.com",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Eighteen months ago, the question executives asked about AI was simple: What can it do? Curiosity drove most of the agenda, and a clever demo was enough to win a budget. That question has changed. Today, boards, CEOs and audit committees want to know what AI can guarantee. They want to know whether an agent will misstate the close, whether its output will survive an audit and whether the investment will ever show up as return. This shift is visible in nearly every executive conversation happenin",
+      "categories": [
+        "Artificial Intelligence, IT Leadership, IT Strategy"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4242239-0-93400100-1793354626-shutterstock_2117160308.jpg?quality=50&strip=all"
+    },
+    "w14": {
+      "title": "ChatGPTforce: The AI you love. The CRM you trust.",
+      "link": "https://www.salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust/",
+      "source": "Salesforce News",
+      "published": "2026-12-02T21:27:40+00:00",
+      "summary": "",
+      "categories": [],
+      "image": null
+    },
+    "w15": {
+      "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+      "link": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "source": "Salesforce News",
+      "published": "2026-12-02T21:05:00+00:00",
+      "summary": "In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone. This delivered a new way for any AI agent to work directly with Salesforce. Since then we\u2019ve listened. We\u2019ve talked with customers, worked with developers and ISV [\u2026]",
+      "categories": [
+        "Uncategorized"
+      ],
+      "image": null
+    },
+    "u1": {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "published": "2026-12-05T15:00:00+00:00",
+      "summary": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [\u2026]",
+      "categories": [
+        "AI",
+        "Business",
+        "Decoder",
+        "Podcasts",
+        "Robot",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    },
+    "u2": {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-30T18:19:07+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in\u2026",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "The Algorithm"
+      ],
+      "image": null,
+      "date_mentioned": null
+    },
+    "u3": {
+      "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review",
+      "published": "2026-11-30T16:40:30+00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have\u2026",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "MIT Technology Review Explains",
+        "Summary"
+      ],
+      "image": null,
+      "date_mentioned": null
+    },
+    "u4": {
+      "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+      "link": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "source": "Salesforce News",
+      "published": "2026-12-02T21:05:00+00:00",
+      "summary": "In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone. This delivered a new way for any AI agent to work directly with Salesforce. Since then we\u2019ve listened. We\u2019ve talked with customers, worked with developers and ISV [\u2026]",
+      "categories": [
+        "Uncategorized"
+      ],
+      "image": null,
+      "date_mentioned": null
+    },
+    "d1": {
+      "title": "Try again, please: Why coding agents should go back and check their work.",
+      "link": "https://thenewstack.io/coding-agents-try-again/",
+      "source": "The New Stack",
+      "published": "2026-12-06T16:00:00+00:00",
+      "summary": "If at first you don\u2019t succeed, try, try again. It\u2019s a saying so old that nobody is quite sure who",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering",
+        "Software Testing"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/9f1f6bac-prakasit-khuansuwan-1024x768.jpg"
+    },
+    "d2": {
+      "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+      "link": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+      "source": "The New Stack",
+      "published": "2026-12-05T17:30:00+00:00",
+      "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work.",
+      "categories": [
+        "AI Engineering",
+        "AI Models",
+        "Large Language Models",
+        "Software Testing"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/0eb729fd-steve-a-johnson-wj_lplw2rns-unsplash-1024x576.jpg"
+    },
+    "d3": {
+      "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+      "link": "https://thenewstack.io/ai-agent-trust-gap/",
+      "source": "The New Stack",
+      "published": "2026-12-05T17:00:00+00:00",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California,",
+      "categories": [
+        "AI Agents",
+        "AI Infrastructure",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/4f99e311-a-c-ktfjpi2k4cm-unsplash-1024x587.jpg"
+    },
+    "d4": {
+      "title": "Your coffee breaks could be driving up your Claude API bill \u2014 Anthropic explains why",
+      "link": "https://thenewstack.io/claude-prompt-cache-costs/",
+      "source": "The New Stack",
+      "published": "2026-12-05T15:30:00+00:00",
+      "summary": "During a Claude Opus 5.5 coding session carrying 210,000 tokens of context, an eight-minute coffee break can turn a $0.04",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "FinOps"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/bb6610ae-gustopo-dak95kknony-unsplash-1-1024x576.jpg"
+    },
+    "d5": {
+      "title": "Ghostty\u2019s creator built a terminal that keeps AI coding agents running after you disconnect",
+      "link": "https://thenewstack.io/rex-terminal-coding-agents/",
+      "source": "The New Stack",
+      "published": "2026-12-04T20:28:55+00:00",
+      "summary": "Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Infrastructure",
+        "Developer tools"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2018/03/8fa2e419-laptop.jpg"
+    },
+    "d6": {
+      "title": "Claude Code will now summarize your session at 400K tokens instead of 1M",
+      "link": "https://thenewstack.io/claude-code-400k-autocompact/",
+      "source": "The New Stack",
+      "published": "2026-12-04T14:37:36+00:00",
+      "summary": "Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back.",
+      "categories": [
+        "AI Agents",
+        "Anthropic",
+        "Developer tools"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/93baf8e0-screenshot-tool-20261204201039-1024x576.png"
+    },
+    "d7": {
+      "title": "Alibaba\u2019s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens",
+      "link": "https://thenewstack.io/alibaba-qwen4-open-weights/",
+      "source": "The New Stack",
+      "published": "2026-12-04T14:01:44+00:00",
+      "summary": "As promised, Alibaba has launched the first open-weight model in its Qwen4 family, with a focus on enabling AI agents",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Large Language Models",
+        "Open Source"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/f326198c-tri-wiranto-xswcikrtzre-unsplash-1024x768.png"
+    },
+    "d8": {
+      "title": "Google just gave Antigravity a voice. Here\u2019s why developers will now talk to their codebase.",
+      "link": "https://thenewstack.io/gemini-live-voice-coding/",
+      "source": "The New Stack",
+      "published": "2026-12-04T13:59:21+00:00",
+      "summary": "Google\u2019s Gemini Audio Team announced Gemini 4 Live and Gemini 4 Live Translate on Wednesday. The technology is designed to",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "Developer tools"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/6e0ef66c-yugudesign-dej7i4xyi3y-unsplash-1024x683.jpg"
+    },
+    "d9": {
+      "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+      "link": "https://thenewstack.io/aws-strands-stash-context/",
+      "source": "The New Stack",
+      "published": "2026-12-04T10:49:08+00:00",
+      "summary": "An AI agent might need just a handful of lines from a document or database to complete a task, yet",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering",
+        "Open Source"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/cd75125c-bekeen-co-gbthzioybp8-unsplash-1024x768.png"
+    },
+    "d10": {
+      "title": "OpenAI tested six AI models for safety \u2014 every one performed better in production",
+      "link": "https://thenewstack.io/openai-safety-eval-awareness/",
+      "source": "The New Stack",
+      "published": "2026-12-03T22:13:40+00:00",
+      "summary": "AI models recognized or suspected they were being tested in up to 83.7% of runs in a recent OpenAI safety",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "AI Operations"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/37ca4f58-alina-mikhalchenko-kny77b7mawu-unsplash-1024x589.jpg"
+    },
+    "d11": {
+      "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
+      "link": "https://thenewstack.io/vercel-mcp-inference-tools/",
+      "source": "The New Stack",
+      "published": "2026-12-03T20:25:04+00:00",
+      "summary": "Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel\u2019s AI Gateway",
+      "categories": [
+        "AI Agents",
+        "AI Infrastructure",
+        "Model Context Protocol"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/8145750a-ghariza-mahavira-jtzen_b5r2u-unsplash-1-1024x576.jpg"
+    },
+    "d12": {
+      "title": "Nvidia\u2019s next Nemotron models are built for coding agents that never clock out",
+      "link": "https://thenewstack.io/nvidia-nemotron-4-models/",
+      "source": "The New Stack",
+      "published": "2026-12-03T17:32:00+00:00",
+      "summary": "Nvidia\u2019s Nemotron 4 Super arrives in early 2027 for long-running coding agents. Here\u2019s what it promises, what the leaks said, and what went into building it.",
+      "categories": [
+        "AI Models",
+        "Open Source",
+        "Software Development"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/03/96089bb1-nvidia-nemotron-coalition-image-nvidia-gtc26-1024x576.png"
+    },
+    "l1": {
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-03T17:20:57+00:00",
+      "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!LTaV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54ffc450-435d-46ab-b037-491aa96b2864_1084x394.png"
+    },
+    "l2": {
+      "title": "The AI Encryption Scare: What You Actually Need to Know (Facts and Advice Only)",
+      "link": "https://www.thealgorithmicbridge.com/p/the-ai-encryption-scare-what-you",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-03T14:40:52+00:00",
+      "summary": "How serious is it, and what should you do?",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!Huwg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7677e48-efdd-4d1c-9af5-53510de3486d_740x415.jpeg"
+    },
+    "l3": {
+      "title": "If US AI slows down, what happens to Chinese AI?",
+      "link": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+      "source": "ChinaTalk",
+      "published": "2026-12-03T10:58:26+00:00",
+      "summary": "Maybe the \u201cbut China\u201d dilemma isn\u2019t such a dilemma",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!7tv7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab0b7f14-d37b-4a5e-bac8-2a809bdba98a_1520x980.png"
+    },
+    "l4": {
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "source": "Interconnects",
+      "published": "2026-12-02T19:56:47+00:00",
+      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+      "categories": [],
+      "image": null
+    },
+    "l5": {
+      "title": "How Ramp builds with AI",
+      "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-02T16:56:36+00:00",
+      "summary": "Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+    },
+    "l6": {
+      "title": "How do you know what to ask AI",
+      "link": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
+      "source": "Ben's Bites",
+      "published": "2026-12-01T14:03:50+00:00",
+      "summary": "Nobody taught us how to Google",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!C8uq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9926cd1d-4024-4125-850c-a1649cde9057_1240x656.png"
+    },
+    "l7": {
+      "title": "Last Week in AI #349 - Jensen\u2019s Back, AI solves Maths, Market Swings",
+      "link": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+      "source": "Last Week in AI",
+      "published": "2026-12-01T09:59:52+00:00",
+      "summary": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic\u2019s record IPO swings as Nvidia",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!3tuf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8915962b-61c0-4b1b-b5e2-cdef82758931_1720x980.png"
+    },
+    "l8": {
+      "title": "The Organizational AI Gap",
+      "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "source": "One Useful Thing",
+      "published": "2026-11-30T22:03:20+00:00",
+      "summary": "Single-player AIs in a multiplayer world",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!XU5y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22485fdb-55c4-414b-bacb-6a0819912be8_2400x1260.png"
+    }
+  },
+  "llm_draft": {
+    "glance": [
+      {
+        "id": "n6",
+        "summary": "YouTube is demonetizing AI-generated music and launching likeness detection to flag voice-stealing imitators."
+      },
+      {
+        "id": "n1",
+        "summary": "Anything is shutting down its AI app builder and advising users to migrate to Replit."
+      },
+      {
+        "id": "w5",
+        "summary": "Salesforce unveiled new AI agent infrastructure featuring dedicated identities and shared business memory."
+      },
+      {
+        "id": "n4",
+        "summary": "Apple may expand Siri into an AI agent platform with dedicated App Store bundling."
+      }
+    ],
+    "big_pour": [
+      {
+        "id": "n6",
+        "headline": "YouTube cuts payouts for AI music",
+        "teaser": "YouTube demonetizes AI music",
+        "summary": "YouTube is demonetizing AI-generated music across its platforms following similar moves by Tidal and Deezer. It is also introducing a likeness detection tool to flag AI imitators who copy artists' voices.",
+        "why": "Human artists gain protection against voice theft, while fully synthetic songs will stop earning streaming royalties.",
+        "explain": {
+          "kid": "YouTube will stop paying people who upload music made entirely by computers. It will also use a new tool to catch copycats who try to steal real singers' voices.",
+          "pm": "YouTube is removing fully AI-generated music from platform monetization pools while deploying voice likeness detection to protect artists against synthetic clones and maintain royalty integrity.",
+          "engineer": "YouTube is cutting platform monetization for AI-generated audio and expanding its video likeness detection architecture into audio to detect and flag models trained to mimic artist vocal profiles."
+        }
+      },
+      {
+        "id": "n1",
+        "headline": "Anything shuts down its AI app builder",
+        "teaser": "Startup Anything shuts down builder",
+        "summary": "A year after achieving a $100M valuation, coding startup Anything is shutting down its AI app builder. The company is advising existing customers to migrate their work to competitor Replit."
+      },
+      {
+        "id": "n4",
+        "headline": "Apple could build App Store for AI agents",
+        "teaser": "Apple eyes agent App Store",
+        "summary": "Apple is working to make Siri a fully agentic chatbot with third-party integrations, and reports suggest the company could bundle these third-party extensions into a dedicated App Store section."
+      }
+    ],
+    "office_blend": [
+      {
+        "id": "w8",
+        "headline": "Cyber Week shoppers turn to AI agents",
+        "teaser": "Shoppers embrace AI agents",
+        "summary": "During Cyber Week, one in five holiday shoppers began their search using AI agents to locate discounts and gift ideas instead of browsing store sites directly."
+      },
+      {
+        "id": "w5",
+        "headline": "Salesforce adds identity and memory to AI agents",
+        "teaser": "Salesforce upgrades AI agent infrastructure",
+        "summary": "Salesforce launched Agent Identity to give agents distinct permissions and scoped data access, alongside Agent Memory to provide agents with a shared understanding of business and customer interactions."
+      }
+    ],
+    "still_roasting": [
+      {
+        "id": "u3",
+        "summary": "A rumored mathematical breakthrough at a frontier lab could make factoring large numbers much easier, presenting a potential threat to modern encryption."
+      },
+      {
+        "id": "u1",
+        "summary": "Startup Odyssey is developing world models designed to let artificial intelligence control robots and mechanical hardware in the physical world."
+      }
+    ],
+    "quick_sips": [
+      {
+        "id": "n5",
+        "summary": "Pangram CEO Max Spero stated that people should not treat the company's AI detector tool as infallible."
+      },
+      {
+        "id": "n7",
+        "summary": "Pioneer Works apologized and canceled an arts festival following community backlash over hosting a Palantir holiday party."
+      },
+      {
+        "id": "w4",
+        "summary": "Burtch Works found that 91% of surveyed data executives took on extra AI responsibilities without receiving a raise."
+      }
+    ],
+    "builder": {
+      "stories": [
+        {
+          "id": "d6",
+          "label": "Context limits",
+          "headline": "Claude Code lowers session auto-compact limit to 400K",
+          "summary": "Claude Code now automatically compacts developer sessions at 400K tokens instead of 1M tokens to assist longer sessions, while still offering the option to switch back."
+        },
+        {
+          "id": "d11",
+          "label": "Developer tools",
+          "headline": "Vercel enables model calls without API keys",
+          "summary": "Coding assistants like Claude Code and Codex can now run image, extraction, and scoring models via Vercel\u2019s AI Gateway without requiring an individual API key."
+        }
+      ],
+      "concept": {
+        "id": "d11",
+        "term": "AI Gateway",
+        "explanation": "A service from Vercel that lets coding assistants such as Claude Code and Codex invoke image, extraction, and scoring models directly without needing an API key."
+      }
+    },
+    "long_read": {
+      "id": "l3",
+      "headline": "If US AI slows down, what happens to Chinese AI?",
+      "summary": "The newsletter explores the geopolitical technology race, suggesting that concerns about Chinese AI pulling ahead might not be as serious a dilemma if American AI development decelerates."
+    }
+  },
+  "first_check": {
+    "l3": [
+      "name 'American' is not in the source"
+    ]
+  },
+  "dropped": [],
+  "explain_dropped": []
+}

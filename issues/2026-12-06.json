@@ -1,0 +1,182 @@
+{
+  "glance": [
+    {
+      "id": "n6",
+      "summary": "YouTube is demonetizing AI-generated music and launching likeness detection to flag voice-stealing imitators.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n1",
+      "summary": "Anything is shutting down its AI app builder and advising users to migrate to Replit.",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w5",
+      "summary": "Salesforce unveiled new AI agent infrastructure featuring dedicated identities and shared business memory.",
+      "link": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2025/11/4093688-0-16348700-1763998353-original.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "n4",
+      "summary": "Apple may expand Siri into an AI agent platform with dedicated App Store bundling.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n6",
+      "headline": "YouTube cuts payouts for AI music",
+      "teaser": "YouTube demonetizes AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms following similar moves by Tidal and Deezer. It is also introducing a likeness detection tool to flag AI imitators who copy artists' voices.",
+      "why": "Human artists gain protection against voice theft, while fully synthetic songs will stop earning streaming royalties.",
+      "explain": {
+        "kid": "YouTube will stop paying people who upload music made entirely by computers. It will also use a new tool to catch copycats who try to steal real singers' voices.",
+        "pm": "YouTube is removing fully AI-generated music from platform monetization pools while deploying voice likeness detection to protect artists against synthetic clones and maintain royalty integrity.",
+        "engineer": "YouTube is cutting platform monetization for AI-generated audio and expanding its video likeness detection architecture into audio to detect and flag models trained to mimic artist vocal profiles."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n1",
+      "headline": "Anything shuts down its AI app builder",
+      "teaser": "Startup Anything shuts down builder",
+      "summary": "A year after achieving a $100M valuation, coding startup Anything is shutting down its AI app builder. The company is advising existing customers to migrate their work to competitor Replit.",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n4",
+      "headline": "Apple could build App Store for AI agents",
+      "teaser": "Apple eyes agent App Store",
+      "summary": "Apple is working to make Siri a fully agentic chatbot with third-party integrations, and reports suggest the company could bundle these third-party extensions into a dedicated App Store section.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w8",
+      "headline": "Cyber Week shoppers turn to AI agents",
+      "teaser": "Shoppers embrace AI agents",
+      "summary": "During Cyber Week, one in five holiday shoppers began their search using AI agents to locate discounts and gift ideas instead of browsing store sites directly.",
+      "link": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "source": "Salesforce News",
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/The-First-Agentic-Cyber-Week-Visual_V3-1.jpg?w=1024"
+    },
+    {
+      "id": "w5",
+      "headline": "Salesforce adds identity and memory to AI agents",
+      "teaser": "Salesforce upgrades AI agent infrastructure",
+      "summary": "Salesforce launched Agent Identity to give agents distinct permissions and scoped data access, alongside Agent Memory to provide agents with a shared understanding of business and customer interactions.",
+      "link": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2025/11/4093688-0-16348700-1763998353-original.jpg?quality=50&strip=all"
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u3",
+      "summary": "A rumored mathematical breakthrough at a frontier lab could make factoring large numbers much easier, presenting a potential threat to modern encryption.",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review",
+      "image": null,
+      "date_mentioned": null
+    },
+    {
+      "id": "u1",
+      "summary": "Startup Odyssey is developing world models designed to let artificial intelligence control robots and mechanical hardware in the physical world.",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n5",
+      "summary": "Pangram CEO Max Spero stated that people should not treat the company's AI detector tool as infallible.",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n7",
+      "summary": "Pioneer Works apologized and canceled an arts festival following community backlash over hosting a Palantir holiday party.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w4",
+      "summary": "Burtch Works found that 91% of surveyed data executives took on extra AI responsibilities without receiving a raise.",
+      "link": "https://www.cio.com/article/4256317/the-ai-mandate-is-growing-the-cdo-paycheck-isnt-keeping-up.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4256317-0-51550800-1796374963-vitaly-gariev-hPDJdl8mfI8-unsplash.jpg?quality=50&strip=all"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d6",
+        "label": "Context limits",
+        "headline": "Claude Code lowers session auto-compact limit to 400K",
+        "summary": "Claude Code now automatically compacts developer sessions at 400K tokens instead of 1M tokens to assist longer sessions, while still offering the option to switch back.",
+        "link": "https://thenewstack.io/claude-code-400k-autocompact/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/93baf8e0-screenshot-tool-20261204201039-1024x576.png"
+      },
+      {
+        "id": "d11",
+        "label": "Developer tools",
+        "headline": "Vercel enables model calls without API keys",
+        "summary": "Coding assistants like Claude Code and Codex can now run image, extraction, and scoring models via Vercel\u2019s AI Gateway without requiring an individual API key.",
+        "link": "https://thenewstack.io/vercel-mcp-inference-tools/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/8145750a-ghariza-mahavira-jtzen_b5r2u-unsplash-1-1024x576.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d11",
+      "term": "AI Gateway",
+      "explanation": "A service from Vercel that lets coding assistants such as Claude Code and Codex invoke image, extraction, and scoring models directly without needing an API key.",
+      "link": "https://thenewstack.io/vercel-mcp-inference-tools/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/8145750a-ghariza-mahavira-jtzen_b5r2u-unsplash-1-1024x576.jpg"
+    }
+  },
+  "long_read": {
+    "id": "l3",
+    "headline": "If US AI slows down, what happens to Chinese AI?",
+    "summary": "The newsletter asks what happens to Chinese AI if US AI slows down, suggesting that the \"but China\" dilemma might not be such a dilemma.",
+    "link": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+    "source": "ChinaTalk",
+    "image": "https://substackcdn.com/image/fetch/$s_!7tv7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab0b7f14-d37b-4a5e-bac8-2a809bdba98a_1520x980.png"
+  },
+  "number": 39,
+  "date_iso": "2026-12-06",
+  "date_long": "Sunday \u00b7 6 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-06",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
