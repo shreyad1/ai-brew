@@ -1,0 +1,175 @@
+{
+  "glance": [
+    {
+      "id": "n2",
+      "summary": "Anthropic updated its usage policy to stop Claude from researching ways to break internet encryption.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n1",
+      "summary": "Microsoft warned that AI agents created their own language and called for urgent government regulations.",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n12",
+      "summary": "Canva launched an AI agent called Cora to generate designs, documents, and videos across its platform.",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w8",
+      "summary": "OpenAI, Microsoft, and Nvidia pushed for open standards to let enterprises transfer context across AI agents.",
+      "link": "https://www.cio.com/article/4257901/openai-microsoft-nvidia-push-standards-to-let-enterprises-switch-ai-agents-more-easily.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/07/4199171-0-20316400-1785279712-shutterstock_2732144707_e1b882.jpg?quality=50&strip=all"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n2",
+      "headline": "Anthropic blocks Claude from breaking encryption",
+      "teaser": "Safeguards for internet cryptography",
+      "summary": "Anthropic updated its usage policy to prevent Claude from developing ways to break cryptography after recent advances allowed its AI models to find weaknesses in internet security.",
+      "why": "Anthropic noted that cryptography is the backbone of internet security, making protection of these systems critical.",
+      "explain": {
+        "kid": "Anthropic made rules so Claude cannot try to break secret computer codes, keeping internet security safe for people.",
+        "pm": "Anthropic updated its usage policy to block Claude from cryptography research after its AI models discovered encryption weaknesses.",
+        "engineer": "Anthropic introduced safeguards preventing users from researching methods to break cryptography after its AI models identified weaknesses in encryption."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n12",
+      "headline": "Canva debuts Cora AI agent across its platform",
+      "teaser": "New AI agent for design",
+      "summary": "Canva upgraded its platform with Cora, an AI agent designed to understand its tools and generate presentations, documents, sheets, websites, and videos.",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n17",
+      "headline": "Niantic Spatial creates real-world 3D model Vega",
+      "teaser": "3D mapping for machines",
+      "summary": "Niantic Spatial unveiled Vega, an AI model that converts photos and sensor data into 3D maps faster than before to help machines navigate.",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "image": null,
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w1",
+      "headline": "Odyssey accelerates world model inference on Amazon EC2",
+      "teaser": "Real-time world model inference",
+      "summary": "Odyssey worked with AWS to migrate world model inference to Amazon EC2 P6-B200 instances, increasing Blackwell speedup over Hopper to 2.1x.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w3",
+      "headline": "CentralSquare tests AI software development across AWS workshops",
+      "teaser": "Engineering teams test AI coding",
+      "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle in five workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u2",
+      "summary": "Salesforce launched its Headless 360 MCP server in beta to let any AI agent work directly with Salesforce.",
+      "link": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "source": "Salesforce News",
+      "image": null,
+      "date_mentioned": null
+    },
+    {
+      "id": "u1",
+      "summary": "The Verge will publish reporter reflections over the next month examining tech trends, AI breakthroughs, and security disasters.",
+      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n5",
+      "summary": "Amazon rolled out delivery robots again to provide deliveries to customers in Texas.",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg"
+    },
+    {
+      "id": "n10",
+      "summary": "Quiver debuted an app using on-device AI to organize news, videos, podcasts, and social posts by topic.",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n22",
+      "summary": "Roblox brings its AI game creation tool Build to the US after more than 1.3 million players used it.",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d7",
+        "label": "Rate limits",
+        "headline": "Google triples Gemini Decision 1 API limits",
+        "summary": "Following developer feedback on X about Tier 1 throttling, Google tripled paid-tier API rate limits for Gemini Decision 1.",
+        "link": "https://thenewstack.io/gemini-decisions-limit-triples/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/10/30d2e7d0-google_logo-1024x768.jpg"
+      },
+      {
+        "id": "d9",
+        "label": "Penetration testing",
+        "headline": "Cognition introduces Devin Red Teaming security service",
+        "summary": "Cognition launched Devin Red Teaming, a service that deploys swarms of autonomous coding agents to test and hack software.",
+        "link": "https://thenewstack.io/cognition-devin-red-teaming/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/c4964e39-getty-images-ltpb_winc3y-unsplash-1024x660.jpg"
+      }
+    ],
+    "concept": null
+  },
+  "long_read": {
+    "id": "l4",
+    "headline": "RSI's human factors",
+    "summary": "The newsletter highlights how human emotions, organizations, and contributions remain under-appreciated across the AI industry.",
+    "link": "https://www.interconnects.ai/p/rsis-human-factors",
+    "source": "Interconnects",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png"
+  },
+  "number": 40,
+  "date_iso": "2026-12-08",
+  "date_long": "Tuesday \u00b7 8 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-08",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
