@@ -1,0 +1,158 @@
+{
+  "glance": [
+    {
+      "id": "n3",
+      "summary": "OpenAI added ChatGPT safeguards that warn users, end chats, and pause accounts showing persistent risks of violence.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n21",
+      "summary": "Google rolled out its Gemini AI agent globally for Workspace products and services like Slack.",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n24",
+      "summary": "New York Governor Kathy Hochul proposed over 500 state regulatory reforms using artificial intelligence to cut red tape.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w8",
+      "summary": "Axos bank is using AI agents across its operations to help human staff focus on complex tasks.",
+      "link": "https://www.cio.com/article/4256204/what-is-an-ai-harness.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2025/03/3951407-0-98256200-1743490253-shutterstock_1016367706.jpg?quality=50&strip=all"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n3",
+      "headline": "OpenAI adds ChatGPT safeguards against violence",
+      "teaser": "New ChatGPT safety interventions",
+      "summary": "OpenAI announced ChatGPT protections that warn users, end conversations, and pause account access for chats showing a persistent interest in violence. Testing showed 43 percent fewer messages indicating harm to others.",
+      "why": "Users discussing violence may now see chat warnings, ended conversations, or paused account access.",
+      "explain": {
+        "kid": "ChatGPT is getting new rules. If someone uses it to talk about hurting others, the computer will warn them, stop the conversation, or pause their account to keep everyone safe.",
+        "pm": "OpenAI added tiered interventions for harmful conversations, including in-chat warnings, session termination, and account pauses. During testing, these safeguards reduced messages indicating potential risk of harm to others by 43 percent.",
+        "engineer": "OpenAI introduced automated in-chat warnings, conversation termination, and account access pauses triggered by persistent interest in violence. In testing, enabling these protections resulted in a 43 percent drop in messages flagged for harm risk."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n21",
+      "headline": "Google rolls out Gemini work agent globally",
+      "teaser": "Gemini agent launches for work",
+      "summary": "Google is launching its work-focused Gemini agent globally to handle tasks in Google Workspace and Slack. Users can also create specialized Minis AI agents for individual or team use.",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n24",
+      "headline": "New York targets red tape with AI",
+      "teaser": "AI cuts state regulations",
+      "summary": "New York Governor Kathy Hochul announced 516 proposed regulatory reforms across state agencies to cut red tape using artificial intelligence. Draft documents show hundreds of changes are planned.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w8",
+      "headline": "Axos bank puts AI agents into daily operations",
+      "teaser": "Axos expands agent operations",
+      "summary": "Online bank Axos uses AI agents across operations to support staff rather than replace human roles. The bank aims to free up employee time for more complex, creative tasks.",
+      "link": "https://www.cio.com/article/4256204/what-is-an-ai-harness.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2025/03/3951407-0-98256200-1743490253-shutterstock_1016367706.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "w13",
+      "headline": "CentralSquare tests AI software development with AWS",
+      "teaser": "CentralSquare adopts AI development",
+      "summary": "CentralSquare Technologies tested an AI-driven development lifecycle across five AWS workshops. Engineering teams used Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock to build and test software.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [],
+  "quick_sips": [
+    {
+      "id": "n5",
+      "summary": "Valkai announced a Series B funding round that values the nearly two-year-old AI drug discovery startup at $1.5 billion.",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n14",
+      "summary": "ChatGPT is once again Apple's most downloaded free iPhone app in the US.",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n18",
+      "summary": "AgentPhone raised $4.5 million to let AI agents register for phone numbers and communicate across multiple messaging platforms.",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d2",
+        "label": "Cost reduction",
+        "headline": "DeepMind engineer cuts agent costs in half",
+        "summary": "A Google DeepMind staff engineer deleted 90 percent of a coding agent's harness, including 16 tools and 12,400 tokens of system instructions, cutting inference costs in half.",
+        "link": "https://thenewstack.io/bash-only-agent-harness/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/058d5be3-getty-images-87hn3jt9vuo-unsplash-1-1024x576.jpg"
+      },
+      {
+        "id": "d11",
+        "label": "Prompt optimization",
+        "headline": "Anthropic shrinks Claude Code system prompt",
+        "summary": "Anthropic cut over 80 percent of Claude Code's system prompt without seeing a measurable drop on coding benchmark tests.",
+        "link": "https://thenewstack.io/anthropic-claude-harness-audit/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+      }
+    ],
+    "concept": null
+  },
+  "long_read": {
+    "id": "l1",
+    "headline": "Building a bare-metal cloud provider with 48 people: Railway",
+    "summary": "The newsletter highlights how Railway founder Jake Cooper built a remote bare-metal cloud provider with fewer than 50 people while giving engineers space to work with AI.",
+    "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!UGrj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46ec67cf-a95b-4452-aab0-250084c1efcf_1600x140.png"
+  },
+  "number": 41,
+  "date_iso": "2026-12-09",
+  "date_long": "Wednesday \u00b7 9 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-09",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}

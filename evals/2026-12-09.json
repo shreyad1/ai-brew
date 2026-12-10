@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-09",
+  "claims": 35,
+  "supported": 29,
+  "partial": 6,
+  "unsupported": 0,
+  "faithfulness": 0.914,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Testing showed 43 percent fewer messages indicating harm to others.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "partial",
+      "reason": "The claim states this as a definite fact, whereas the source attributes this directly to a claim made by OpenAI about its testing."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Users discussing violence may now see chat warnings, ended conversations, or paused account access.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "partial",
+      "reason": "The safeguards target conversations that show persistent and concerning interest in violence, not just any user discussing violence."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "If someone uses it to talk about hurting others, the computer will warn them, stop the conversation, or pause their account to keep everyone safe.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "partial",
+      "reason": "The source specifies interventions occur for persistent and concerning interest in violence, not just any instance of talking about hurting others."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "During testing, these safeguards reduced messages indicating potential risk of harm to others by 43 percent.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "partial",
+      "reason": "The claim states the reduction as a verified fact rather than an unverified claim reported by OpenAI."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "A Google DeepMind staff engineer deleted 90 percent of a coding agent's harness, including 16 tools and 12,400 tokens of system instructions, cutting inference costs in half.",
+      "source": "A Google DeepMind engineer deleted 90% of his AI agent harness \u2014 and cut inference costs in half. Google DeepMind staff engineer Philipp Schmid reduced his coding agent from 16 tools and 12,400 tokens of system instructions and",
+      "verdict": "partial",
+      "reason": "The source states he reduced the agent from 16 tools and 12,400 tokens, not that he deleted all 16 tools and 12,400 tokens."
+    },
+    {
+      "section": "builder",
+      "id": "d11",
+      "claim": "Anthropic cut over 80 percent of Claude Code's system prompt without seeing a measurable drop on coding benchmark tests.",
+      "source": "Anthropic cut over 80% of Claude Code\u2019s system prompt without a measurable drop on coding tests. Anthropic wants developers to take a fresh look at the code they\u2019ve wrapped around Claude and test which workarounds still",
+      "verdict": "partial",
+      "reason": "The source specifies 'coding tests' rather than specifically 'coding benchmark tests'."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n3",
+      "claim": "OpenAI added ChatGPT safeguards that warn users, end chats, and pause accounts showing persistent risks of violence.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms OpenAI detailed new safeguards in ChatGPT to warn users, end conversations, and pause accounts for conversations showing persistent interest in violence."
+    },
+    {
+      "section": "glance",
+      "id": "n21",
+      "claim": "Google rolled out its Gemini AI agent globally for Workspace products and services like Slack.",
+      "source": "Google is rolling out its Gemini AI agent for work. Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states Google is globally rolling out the Gemini agent for Workspace products and other connected services like Slack."
+    },
+    {
+      "section": "glance",
+      "id": "n24",
+      "claim": "New York Governor Kathy Hochul proposed over 500 state regulatory reforms using artificial intelligence to cut red tape.",
+      "source": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI. New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [\u2026]",
+      "verdict": "supported",
+      "reason": "The source outlines 516 proposed regulatory changes across state agencies announced by Hochul as part of an effort to cut red tape using AI."
+    },
+    {
+      "section": "glance",
+      "id": "w8",
+      "claim": "Axos bank is using AI agents across its operations to help human staff focus on complex tasks.",
+      "source": "What is an AI harness? An agent\u2019s operating system for the real world. Nationwide online bank Axos uses agentic technology throughout its operations. \u201cAI is a must for us,\u201d says CISO Raghu Valipireddy. \u201cEvery function within the bank has to have a roadmap in terms of how existing tasks performed by people can be transformed into a place where agents can perform them.\u201d Not to replace any human roles, he adds, but to augment people and allow human time to be applied to more complex issues, and let people also make more creative uses of their capabilities. But, as a f",
+      "verdict": "supported",
+      "reason": "The source notes Axos uses agentic technology throughout operations to augment staff and allow human time to be applied to more complex issues."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "OpenAI adds ChatGPT safeguards against violence",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms OpenAI detailed new safeguards/interventions in ChatGPT for conversations involving violence."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "OpenAI announced ChatGPT protections that warn users, end conversations, and pause account access for chats showing a persistent interest in violence.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly supports all elements: warning users, ending conversations, and pausing accounts for persistent interest in violence."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Testing showed 43 percent fewer messages indicating harm to others.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "partial",
+      "reason": "The claim states this as a definite fact, whereas the source attributes this directly to a claim made by OpenAI about its testing."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Users discussing violence may now see chat warnings, ended conversations, or paused account access.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "partial",
+      "reason": "The safeguards target conversations that show persistent and concerning interest in violence, not just any user discussing violence."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "ChatGPT is getting new rules.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms OpenAI detailed new safeguards and interventions for ChatGPT."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "If someone uses it to talk about hurting others, the computer will warn them, stop the conversation, or pause their account to keep everyone safe.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "partial",
+      "reason": "The source specifies interventions occur for persistent and concerning interest in violence, not just any instance of talking about hurting others."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "OpenAI added tiered interventions for harmful conversations, including in-chat warnings, session termination, and account pauses.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms these three interventions (in-chat warnings, ending conversations, and pausing account access) for harmful conversations showing interest in violence."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "During testing, these safeguards reduced messages indicating potential risk of harm to others by 43 percent.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "partial",
+      "reason": "The claim states the reduction as a verified fact rather than an unverified claim reported by OpenAI."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "OpenAI introduced automated in-chat warnings, conversation termination, and account access pauses triggered by persistent interest in violence.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states these safeguards intervene in conversations showing persistent and concerning interest in violence."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "In testing, enabling these protections resulted in a 43 percent drop in messages flagged for harm risk.",
+      "source": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others. OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms that testing showed a 43 percent decrease in messages indicating risk of harm to others."
+    },
+    {
+      "section": "big_pour",
+      "id": "n21",
+      "claim": "Google rolls out Gemini work agent globally",
+      "source": "Google is rolling out its Gemini AI agent for work. Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [\u2026]",
+      "verdict": "supported",
+      "reason": "The source mentions Google is globally rolling out the Gemini agent, a work-focused AI agent."
+    },
+    {
+      "section": "big_pour",
+      "id": "n21",
+      "claim": "Google is launching its work-focused Gemini agent globally to handle tasks in Google Workspace and Slack.",
+      "source": "Google is rolling out its Gemini AI agent for work. Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Google is globally rolling out the Gemini work agent to accomplish tasks inside Workspace and connected services like Slack."
+    },
+    {
+      "section": "big_pour",
+      "id": "n21",
+      "claim": "Users can also create specialized Minis AI agents for individual or team use.",
+      "source": "Google is rolling out its Gemini AI agent for work. Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that people will be able to make specialized 'Minis' AI agents for individual or team use."
+    },
+    {
+      "section": "big_pour",
+      "id": "n24",
+      "claim": "New York targets red tape with AI",
+      "source": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI. New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Hochul announced regulatory reforms as part of an effort to cut red tape using artificial intelligence."
+    },
+    {
+      "section": "big_pour",
+      "id": "n24",
+      "claim": "New York Governor Kathy Hochul announced 516 proposed regulatory reforms across state agencies to cut red tape using artificial intelligence.",
+      "source": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI. New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Hochul's office outlined 516 proposed regulatory changes across state agencies to cut red tape using AI."
+    },
+    {
+      "section": "big_pour",
+      "id": "n24",
+      "claim": "Draft documents show hundreds of changes are planned.",
+      "source": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI. New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [\u2026]",
+      "verdict": "supported",
+      "reason": "The source notes a draft document outlined 516 proposed regulatory changes across state agencies."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Axos bank puts AI agents into daily operations",
+      "source": "What is an AI harness? An agent\u2019s operating system for the real world. Nationwide online bank Axos uses agentic technology throughout its operations. \u201cAI is a must for us,\u201d says CISO Raghu Valipireddy. \u201cEvery function within the bank has to have a roadmap in terms of how existing tasks performed by people can be transformed into a place where agents can perform them.\u201d Not to replace any human roles, he adds, but to augment people and allow human time to be applied to more complex issues, and let people also make more creative uses of their capabilities. But, as a f",
+      "verdict": "supported",
+      "reason": "The source notes Axos uses agentic technology throughout its operations."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Online bank Axos uses AI agents across operations to support staff rather than replace human roles.",
+      "source": "What is an AI harness? An agent\u2019s operating system for the real world. Nationwide online bank Axos uses agentic technology throughout its operations. \u201cAI is a must for us,\u201d says CISO Raghu Valipireddy. \u201cEvery function within the bank has to have a roadmap in terms of how existing tasks performed by people can be transformed into a place where agents can perform them.\u201d Not to replace any human roles, he adds, but to augment people and allow human time to be applied to more complex issues, and let people also make more creative uses of their capabilities. But, as a f",
+      "verdict": "supported",
+      "reason": "The source explicitly notes the use of agents is not to replace human roles but to augment people."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "The bank aims to free up employee time for more complex, creative tasks.",
+      "source": "What is an AI harness? An agent\u2019s operating system for the real world. Nationwide online bank Axos uses agentic technology throughout its operations. \u201cAI is a must for us,\u201d says CISO Raghu Valipireddy. \u201cEvery function within the bank has to have a roadmap in terms of how existing tasks performed by people can be transformed into a place where agents can perform them.\u201d Not to replace any human roles, he adds, but to augment people and allow human time to be applied to more complex issues, and let people also make more creative uses of their capabilities. But, as a f",
+      "verdict": "supported",
+      "reason": "The source confirms the goal is to let human time be applied to more complex issues and creative capabilities."
+    },
+    {
+      "section": "office_blend",
+      "id": "w13",
+      "claim": "CentralSquare tests AI software development with AWS",
+      "source": "How CentralSquare builds and tests software with AI-driven development. CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+      "verdict": "supported",
+      "reason": "The source describes how CentralSquare tests software development using AI across AWS workshops."
+    },
+    {
+      "section": "office_blend",
+      "id": "w13",
+      "claim": "CentralSquare Technologies tested an AI-driven development lifecycle across five AWS workshops.",
+      "source": "How CentralSquare builds and tests software with AI-driven development. CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+      "verdict": "supported",
+      "reason": "The source confirms CentralSquare Technologies applied the AI-driven development lifecycle across five AWS workshops."
+    },
+    {
+      "section": "office_blend",
+      "id": "w13",
+      "claim": "Engineering teams used Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock to build and test software.",
+      "source": "How CentralSquare builds and tests software with AI-driven development. CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+      "verdict": "supported",
+      "reason": "The source states engineering teams built and tested software using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n5",
+      "claim": "Valkai announced a Series B funding round that values the nearly two-year-old AI drug discovery startup at $1.5 billion.",
+      "source": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z. Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "verdict": "supported",
+      "reason": "The source confirms Valkai, an AI drug discovery startup, announced a Series B valuing the nearly two-year-old company at $1.5 billion."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n14",
+      "claim": "ChatGPT is once again Apple's most downloaded free iPhone app in the US.",
+      "source": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US. ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "verdict": "supported",
+      "reason": "The source directly states that ChatGPT is once again Apple's most downloaded free iPhone app in the US."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n18",
+      "claim": "AgentPhone raised $4.5 million to let AI agents register for phone numbers and communicate across multiple messaging platforms.",
+      "source": "AgentPhone raises $4.5M to give AI agents their own phone numbers. The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "verdict": "supported",
+      "reason": "The source confirms AgentPhone raised $4.5M to let AI agents get phone numbers and communicate across multiple messaging platforms."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "DeepMind engineer cuts agent costs in half",
+      "source": "A Google DeepMind engineer deleted 90% of his AI agent harness \u2014 and cut inference costs in half. Google DeepMind staff engineer Philipp Schmid reduced his coding agent from 16 tools and 12,400 tokens of system instructions and",
+      "verdict": "supported",
+      "reason": "The source directly states that a Google DeepMind engineer cut agent inference costs in half."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "A Google DeepMind staff engineer deleted 90 percent of a coding agent's harness, including 16 tools and 12,400 tokens of system instructions, cutting inference costs in half.",
+      "source": "A Google DeepMind engineer deleted 90% of his AI agent harness \u2014 and cut inference costs in half. Google DeepMind staff engineer Philipp Schmid reduced his coding agent from 16 tools and 12,400 tokens of system instructions and",
+      "verdict": "partial",
+      "reason": "The source states he reduced the agent from 16 tools and 12,400 tokens, not that he deleted all 16 tools and 12,400 tokens."
+    },
+    {
+      "section": "builder",
+      "id": "d11",
+      "claim": "Anthropic shrinks Claude Code system prompt",
+      "source": "Anthropic cut over 80% of Claude Code\u2019s system prompt without a measurable drop on coding tests. Anthropic wants developers to take a fresh look at the code they\u2019ve wrapped around Claude and test which workarounds still",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic cut over 80% of Claude Code's system prompt."
+    },
+    {
+      "section": "builder",
+      "id": "d11",
+      "claim": "Anthropic cut over 80 percent of Claude Code's system prompt without seeing a measurable drop on coding benchmark tests.",
+      "source": "Anthropic cut over 80% of Claude Code\u2019s system prompt without a measurable drop on coding tests. Anthropic wants developers to take a fresh look at the code they\u2019ve wrapped around Claude and test which workarounds still",
+      "verdict": "partial",
+      "reason": "The source specifies 'coding tests' rather than specifically 'coding benchmark tests'."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "Building a bare-metal cloud provider with 48 people: Railway",
+      "source": "Building a bare-metal cloud provider with 48 people: Railway. Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "verdict": "supported",
+      "reason": "The claim matches the exact headline provided in the source."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "The newsletter highlights how Railway founder Jake Cooper built a remote bare-metal cloud provider with fewer than 50 people while giving engineers space to work with AI.",
+      "source": "Building a bare-metal cloud provider with 48 people: Railway. Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "verdict": "supported",
+      "reason": "The source directly supports how Railway founder Jake Cooper and a team of fewer than 50 built a remote bare-metal cloud and give engineers room to work with AI."
+    }
+  ]
+}
