@@ -1,0 +1,167 @@
+{
+  "glance": [
+    {
+      "id": "n3",
+      "summary": "Nvidia plans to retain ownership of cloud computer systems to combat chip smuggling.",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n2",
+      "summary": "Apple enabled HomeView users to chat with third-party AI assistants like ChatGPT and Claude.",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n7",
+      "summary": "Google launched two new audio transcription models directly inside the Gemini app.",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n5",
+      "summary": "Google engineer Jeff Klingner resigned over AI weapons work and rapid development pace.",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n3",
+      "headline": "Nvidia plans to retain ownership of cloud systems",
+      "teaser": "Nvidia fights chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang announced a compliance policy where the company will \"retain ownership\" of computer systems supplied to regional cloud providers to combat chip smuggling.",
+      "why": "Nvidia is changing how it supplies hardware to stop unauthorized chip diversion to restricted areas.",
+      "explain": {
+        "kid": "Nvidia builds computer systems. To stop people from sneaking them into places they should not be, Nvidia will keep owning the computers instead of selling them to cloud providers.",
+        "pm": "To combat chip smuggling, Nvidia will retain ownership of cloud systems provided to regional partners rather than transferring hardware ownership outright.",
+        "engineer": "Under a new compliance policy addressing chip diversion, Nvidia will retain ownership of hardware systems deployed to regional cloud infrastructure providers."
+      },
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n2",
+      "headline": "Apple HomeView update adds third-party AI assistants",
+      "teaser": "Chat with ChatGPT on HomeView",
+      "summary": "HomeView Software Version 27.3 lets smart display users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude directly on the device.",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n7",
+      "headline": "Google adds new Gemini transcription models to app",
+      "teaser": "New transcription models in Gemini",
+      "summary": "Google launched Gemini Transcribe Live 1 and Gemini Transcribe 1 in the Gemini app, offering higher accuracy and support for up to 1,000 custom terms.",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w7",
+      "headline": "GUESS creates shoppable looks with Amazon Bedrock",
+      "teaser": "Styling assistant for GUESS",
+      "summary": "GUESS built a virtual styling assistant using Amazon Bedrock to convert requests like \"a date night outfit that sparkles\" into shoppable catalog looks.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w1",
+      "headline": "Jamf builds IT assistant with Amazon Bedrock",
+      "teaser": "Managing Apple devices with AI",
+      "summary": "Jamf built an agentic AI assistant on AWS using Amazon Bedrock AgentCore, letting IT administrators query Apple device fleets using natural language.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Amazon plans to release mobile AI gadgets, including smart glasses in various form factors, in 2027.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n5",
+      "summary": "Google engineer Jeff Klingner resigned over AI weapons development and the company's \"reckless pace of AI development.\"",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n8",
+      "summary": "Gemini in Chrome can now automatically apply saved skills, build skills via chat, and use reference files.",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n13",
+      "summary": "Sunflower raised $4.2 million in seed funding for its AI email app designed to reduce inbox clutter.",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d5",
+        "label": "New compiler",
+        "headline": "Anthropic speeds up Claude Code",
+        "summary": "Anthropic began compiling Claude Code directly to machine code using an unreleased Bun compiler, speeding it up without rewriting in Rust.",
+        "link": "https://thenewstack.io/claude-code-bun-aot/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg"
+      },
+      {
+        "id": "d7",
+        "label": "Open source",
+        "headline": "Proton launches open-source Lumo Code",
+        "summary": "Proton released Lumo Code, a \"privacy-first\" open-source coding agent built to compete with tools like Anthropic's Claude Code.",
+        "link": "https://thenewstack.io/proton-lumo-code-privacy/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/39c7e8dc-angled-lumo-terminal-dashboard-1024x582.png"
+      }
+    ],
+    "concept": null
+  },
+  "long_read": {
+    "id": "l2",
+    "headline": "Anthropic & Microsoft teaming up to stop capable open models?",
+    "summary": "The newsletter argues that open models threaten the business models of leading closed AI companies, which are lobbying for strict regulations.",
+    "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!K2oW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee0f386-d5f4-493d-9a49-d7f440c09c27_1284x1036.png"
+  },
+  "number": 42,
+  "date_iso": "2026-12-10",
+  "date_long": "Thursday \u00b7 10 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-10",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}

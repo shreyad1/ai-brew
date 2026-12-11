@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-10",
+  "claims": 29,
+  "supported": 27,
+  "partial": 2,
+  "unsupported": 0,
+  "faithfulness": 0.966,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Nvidia is changing how it supplies hardware to stop unauthorized chip diversion to restricted areas.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "partial",
+      "reason": "The core of changing supply compliance for chip smuggling is supported, but the text does not specifically mention 'restricted areas'."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Nvidia builds computer systems.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states Nvidia supplies computer systems, but does not explicitly state that it builds them."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n3",
+      "claim": "Nvidia plans to retain ownership of cloud computer systems to combat chip smuggling.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "supported",
+      "reason": "The text directly states Nvidia will retain ownership of AI cloud systems to combat chip smuggling."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Apple enabled HomeView users to chat with third-party AI assistants like ChatGPT and Claude.",
+      "source": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude. Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Apple enabled HomeView users to chat with third-party AI chatbots like ChatGPT and Claude."
+    },
+    {
+      "section": "glance",
+      "id": "n7",
+      "claim": "Google launched two new audio transcription models directly inside the Gemini app.",
+      "source": "Google\u2019s new Gemini transcription models are built right into the app. Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Google is launching two new transcription models available inside the Gemini app."
+    },
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "Google engineer Jeff Klingner resigned over AI weapons work and rapid development pace.",
+      "source": "Google engineer resigns over \u2018reckless pace of AI development\u2019. After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "verdict": "supported",
+      "reason": "The source explicitly states Jeff Klingner resigned over AI weapons work and the reckless pace of AI development."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Nvidia plans to retain ownership of cloud systems",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly mentions Nvidia's plan to retain ownership of AI cloud systems."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Nvidia CEO Jensen Huang announced a compliance policy where the company will \"retain ownership\" of computer systems supplied to regional cloud providers to combat chip smuggling.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "supported",
+      "reason": "The text supports that Huang announced a new compliance policy to retain ownership of systems supplied to regional cloud providers to fight chip smuggling."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Nvidia is changing how it supplies hardware to stop unauthorized chip diversion to restricted areas.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "partial",
+      "reason": "The core of changing supply compliance for chip smuggling is supported, but the text does not specifically mention 'restricted areas'."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Nvidia builds computer systems.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states Nvidia supplies computer systems, but does not explicitly state that it builds them."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "To stop people from sneaking them into places they should not be, Nvidia will keep owning the computers instead of selling them to cloud providers.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "supported",
+      "reason": "The claim accurately paraphrases the source text's statement about retaining ownership of computer systems supplied to cloud providers to fight chip smuggling."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "To combat chip smuggling, Nvidia will retain ownership of cloud systems provided to regional partners rather than transferring hardware ownership outright.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms Nvidia will retain ownership of cloud systems supplied to regional cloud providers to combat chip smuggling."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Under a new compliance policy addressing chip diversion, Nvidia will retain ownership of hardware systems deployed to regional cloud infrastructure providers.",
+      "source": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling. Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "verdict": "supported",
+      "reason": "The text directly supports that Nvidia's new compliance policy involves retaining ownership of hardware systems supplied to regional cloud providers."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Apple HomeView update adds third-party AI assistants",
+      "source": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude. Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [\u2026]",
+      "verdict": "supported",
+      "reason": "The text confirms the HomeView software update lets users talk with third-party AI assistants."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "HomeView Software Version 27.3 lets smart display users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude directly on the device.",
+      "source": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude. Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [\u2026]",
+      "verdict": "supported",
+      "reason": "All details, including the version number, capabilities, and mentioned models, are directly stated in the source."
+    },
+    {
+      "section": "big_pour",
+      "id": "n7",
+      "claim": "Google adds new Gemini transcription models to app",
+      "source": "Google\u2019s new Gemini transcription models are built right into the app. Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Google is launching the new Gemini transcription models inside the app."
+    },
+    {
+      "section": "big_pour",
+      "id": "n7",
+      "claim": "Google launched Gemini Transcribe Live 1 and Gemini Transcribe 1 in the Gemini app, offering higher accuracy and support for up to 1,000 custom terms.",
+      "source": "Google\u2019s new Gemini transcription models are built right into the app. Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms the launch of both models in the Gemini app with higher accuracy and up to 1,000 custom terms."
+    },
+    {
+      "section": "office_blend",
+      "id": "w7",
+      "claim": "GUESS creates shoppable looks with Amazon Bedrock",
+      "source": "How GUESS builds shoppable looks with Amazon Bedrock. GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
+      "verdict": "supported",
+      "reason": "The headline and text in the source directly state that GUESS builds shoppable looks with Amazon Bedrock."
+    },
+    {
+      "section": "office_blend",
+      "id": "w7",
+      "claim": "GUESS built a virtual styling assistant using Amazon Bedrock to convert requests like \"a date night outfit that sparkles\" into shoppable catalog looks.",
+      "source": "How GUESS builds shoppable looks with Amazon Bedrock. GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
+      "verdict": "supported",
+      "reason": "The source explicitly states GUESS built a virtual styling assistant on Amazon Bedrock to turn requests like that into shoppable looks."
+    },
+    {
+      "section": "office_blend",
+      "id": "w1",
+      "claim": "Jamf builds IT assistant with Amazon Bedrock",
+      "source": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore. Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+      "verdict": "supported",
+      "reason": "The source confirms Jamf built an agentic AI assistant using Amazon Bedrock."
+    },
+    {
+      "section": "office_blend",
+      "id": "w1",
+      "claim": "Jamf built an agentic AI assistant on AWS using Amazon Bedrock AgentCore, letting IT administrators query Apple device fleets using natural language.",
+      "source": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore. Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+      "verdict": "supported",
+      "reason": "All facts in the claim are directly stated in the source text."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Amazon plans to release mobile AI gadgets, including smart glasses in various form factors, in 2027.",
+      "source": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.. Panos Panay hints at smart glasses and various form factors.",
+      "verdict": "supported",
+      "reason": "The source confirms Amazon will release mobile AI gadgets in 2027, with Panos Panay hinting at smart glasses and various form factors."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n5",
+      "claim": "Google engineer Jeff Klingner resigned over AI weapons development and the company's \"reckless pace of AI development.\"",
+      "source": "Google engineer resigns over \u2018reckless pace of AI development\u2019. After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "verdict": "supported",
+      "reason": "The source directly states Jeff Klingner resigned over Google's break with its stance on building AI weapons and its reckless pace of AI development."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n8",
+      "claim": "Gemini in Chrome can now automatically apply saved skills, build skills via chat, and use reference files.",
+      "source": "Gemini in Chrome can now automatically apply saved AI skills. You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "verdict": "supported",
+      "reason": "The source explicitly mentions all three capabilities for Gemini in Chrome."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n13",
+      "claim": "Sunflower raised $4.2 million in seed funding for its AI email app designed to reduce inbox clutter.",
+      "source": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place. With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "verdict": "supported",
+      "reason": "The source confirms Sunflower raised $4.2 million in seed funding for its AI email app designed to reduce clutter."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "Anthropic speeds up Claude Code",
+      "source": "Anthropic found a way to speed up Claude Code without a Rust rewrite. Anthropic has started compiling Claude Code straight to machine code, using a Bun compiler that isn\u2019t in any stable release",
+      "verdict": "supported",
+      "reason": "The source directly states Anthropic found a way to speed up Claude Code."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "Anthropic began compiling Claude Code directly to machine code using an unreleased Bun compiler, speeding it up without rewriting in Rust.",
+      "source": "Anthropic found a way to speed up Claude Code without a Rust rewrite. Anthropic has started compiling Claude Code straight to machine code, using a Bun compiler that isn\u2019t in any stable release",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms Anthropic sped up Claude Code by compiling directly to machine code via an unreleased Bun compiler rather than rewriting in Rust."
+    },
+    {
+      "section": "builder",
+      "id": "d7",
+      "claim": "Proton launches open-source Lumo Code",
+      "source": "Proton takes on Claude Code with Lumo Code, a \u201cprivacy-first\u201d open-source coding agent. If there\u2019s one thing the software development realm doesn\u2019t lack, it\u2019s AI coding agents. From Anthropic\u2019s Claude Code and OpenAI\u2019s",
+      "verdict": "supported",
+      "reason": "The source states that Proton is taking on Claude Code with Lumo Code, an open-source coding agent."
+    },
+    {
+      "section": "builder",
+      "id": "d7",
+      "claim": "Proton released Lumo Code, a \"privacy-first\" open-source coding agent built to compete with tools like Anthropic's Claude Code.",
+      "source": "Proton takes on Claude Code with Lumo Code, a \u201cprivacy-first\u201d open-source coding agent. If there\u2019s one thing the software development realm doesn\u2019t lack, it\u2019s AI coding agents. From Anthropic\u2019s Claude Code and OpenAI\u2019s",
+      "verdict": "supported",
+      "reason": "The source directly states Proton takes on Claude Code with Lumo Code, describing it as a privacy-first open-source coding agent."
+    },
+    {
+      "section": "long_read",
+      "id": "l2",
+      "claim": "Anthropic & Microsoft teaming up to stop capable open models?",
+      "source": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?. Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+      "verdict": "supported",
+      "reason": "The source headline includes this exact question verbatim."
+    },
+    {
+      "section": "long_read",
+      "id": "l2",
+      "claim": "The newsletter argues that open models threaten the business models of leading closed AI companies, which are lobbying for strict regulations.",
+      "source": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?. Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+      "verdict": "supported",
+      "reason": "The text directly states that open models threaten closed AI companies' business models and that those companies are lobbying for tough regulation."
+    }
+  ]
+}

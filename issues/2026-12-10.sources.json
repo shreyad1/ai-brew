@@ -1,0 +1,790 @@
+{
+  "generated_at": "2026-12-10T23:21:19.904984-06:00",
+  "warnings": [],
+  "failed_feeds": [
+    "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  ],
+  "sources": {
+    "n1": {
+      "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch",
+      "published": "2026-12-11T00:55:42+00:00",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "categories": [
+        "AI",
+        "TC",
+        "nvidia"
+      ],
+      "image": null
+    },
+    "n2": {
+      "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "published": "2026-12-10T21:59:56+00:00",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [\u2026]",
+      "categories": [
+        "AI",
+        "Apple",
+        "Gadgets",
+        "News",
+        "Smart Home",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n3": {
+      "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "published": "2026-12-10T21:28:16+00:00",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "categories": [
+        "AI",
+        "News",
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n4": {
+      "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T21:20:03+00:00",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "categories": [
+        "AI",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "image": null
+    },
+    "n5": {
+      "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T21:14:59+00:00",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "categories": [
+        "AI",
+        "ai safety",
+        "Google"
+      ],
+      "image": null
+    },
+    "n6": {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica",
+      "published": "2026-12-10T19:48:22+00:00",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "categories": [
+        "AI",
+        "Tech",
+        "Amazon",
+        "amazon alexa",
+        "generative ai"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
+    },
+    "n7": {
+      "title": "Google\u2019s new Gemini transcription models are built right into the app",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
+      "published": "2026-12-10T19:29:32+00:00",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [\u2026]",
+      "categories": [
+        "AI",
+        "Google",
+        "News",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n8": {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T18:49:39+00:00",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "categories": [
+        "AI",
+        "Apps",
+        "Chrome",
+        "Google",
+        "gemini"
+      ],
+      "image": null
+    },
+    "n9": {
+      "title": "Cryptography for normies",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "The Verge",
+      "published": "2026-12-10T17:37:01+00:00",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [\u2026]",
+      "categories": [
+        "AI",
+        "Security",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n10": {
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "source": "Ars Technica",
+      "published": "2026-12-10T17:25:57+00:00",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "categories": [
+        "AI",
+        "Google",
+        "Artificial Intelligence",
+        "gemini 4",
+        "gemini notebook",
+        "google"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg"
+    },
+    "n11": {
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T16:39:55+00:00",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "categories": [
+        "AI",
+        "Startups",
+        "ai agent",
+        "In Brief",
+        "instinct"
+      ],
+      "image": null
+    },
+    "n12": {
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "categories": [
+        "AI",
+        "Apps",
+        "Meta",
+        "muse"
+      ],
+      "image": null
+    },
+    "n13": {
+      "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T15:20:13+00:00",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "categories": [
+        "AI",
+        "Apps",
+        "Startups",
+        "email"
+      ],
+      "image": null
+    },
+    "n14": {
+      "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "source": "The Verge",
+      "published": "2026-12-10T15:00:00+00:00",
+      "summary": "Today, I\u2019m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic\u2019s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [\u2026]",
+      "categories": [
+        "AI",
+        "Anthropic",
+        "Business",
+        "Decoder",
+        "Podcasts",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n15": {
+      "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T14:58:02+00:00",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "categories": [
+        "AI",
+        "data centers",
+        "nvidia",
+        "Anthropic",
+        "nscale"
+      ],
+      "image": null
+    },
+    "n16": {
+      "title": "I wore Google\u2019s trendy new AI glasses for a week",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge",
+      "published": "2026-12-10T14:00:00+00:00",
+      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [\u2026]",
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Google",
+        "Hands-on",
+        "Reviews",
+        "Tech",
+        "Wearable"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n17": {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T13:00:00+00:00",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "categories": [
+        "AI",
+        "Startups",
+        "Exclusive",
+        "ICONIQ",
+        "Index Ventures",
+        "Palantir"
+      ],
+      "image": null
+    },
+    "w1": {
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-10T22:29:27+00:00",
+      "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Amazon Bedrock AgentCore",
+        "Customer Solutions"
+      ],
+      "image": null
+    },
+    "w2": {
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-10T21:29:28+00:00",
+      "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Interactive Video Service",
+        "Announcements"
+      ],
+      "image": null
+    },
+    "w3": {
+      "title": "AI strategy: 3 steps to build proprietary intelligence rivals can\u2019t rent",
+      "link": "https://www.cio.com/article/4259355/ai-strategy-3-steps-to-build-proprietary-intelligence-rivals-cant-rent.html",
+      "source": "CIO.com",
+      "published": "2026-12-10T20:19:20+00:00",
+      "summary": "As AI models and agents converge, they stop being a source of advantage. Any competitor can rent the same capabilities. What it can\u2019t rent is the way your business creates value. We call that proprietary intelligence: the rules, thresholds, exceptions, and judgments that make your business better than the standard, encoded so that agents can use them. In our recent Bain & Company article, \u201c What\u2019s Still Missing from Your AI Strategy? Proprietary Intelligence ,\u201d we explain how to build it. Why is",
+      "categories": [
+        "Artificial Intelligence"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4259355-0-70717200-1796933959-v1-2_CIO_ArticleImage_1200x800_ad4c14.png"
+    },
+    "w4": {
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-10T18:52:09+00:00",
+      "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
+      "categories": [
+        "Amazon SageMaker AI",
+        "Announcements",
+        "AWS Glue",
+        "Intermediate (200)",
+        "Generative AI",
+        "re:Invent"
+      ],
+      "image": null
+    },
+    "w5": {
+      "title": "As Shopping Goes AI, Brand Agents Step up as Stores\u2019 Star Associates",
+      "link": "https://www.salesforce.com/news/stories/ai-shopping-brand-agents/",
+      "source": "Salesforce News",
+      "published": "2026-12-10T18:30:00+00:00",
+      "summary": "Personal agents can automate the shopping list \u2014 but brands looking to provide a premium shopping experience need agents of their own.",
+      "categories": [
+        "Uncategorized"
+      ],
+      "image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/824_1126_T26_Cyber-Week-Results_a_v1_112326.jpg?w=1024"
+    },
+    "w6": {
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-10T17:02:23+00:00",
+      "summary": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Customer Solutions"
+      ],
+      "image": null
+    },
+    "w7": {
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-10T16:52:43+00:00",
+      "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Customer Solutions"
+      ],
+      "image": null
+    },
+    "w8": {
+      "title": "Why your AI agent permission model might fail, and how we rebuilt ours twice",
+      "link": "https://www.cio.com/article/4258618/why-your-ai-agent-permission-model-might-fail-and-how-we-rebuilt-ours-twice.html",
+      "source": "CIO.com",
+      "published": "2026-12-10T11:03:15+00:00",
+      "summary": "Microsoft clearly showed us last month at Ignite how it wants companies to manage AI agents. Every agent has a distinct identity, and some have user accounts with access to email and Teams. I know this design quite well, because we built it. It was the second of three permission models we built for our own agent in under a year. Most teams are familiar with only one of these three designs, so it\u2019s worth looking at where each works well and where it falls short. Version 1: An agent for each space",
+      "categories": [
+        "Access Control, Artificial Intelligence, Identity and Access Management, Security"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4238524-0-78675300-1792659814-mathieu-stern-tv7GF92ZWvs-unsplash.jpg?quality=50&strip=all"
+    },
+    "w9": {
+      "title": "IT leaders: Skip the AI context layer at your peril",
+      "link": "https://www.cio.com/article/4258822/it-leaders-skip-the-ai-context-layer-at-your-peril.html",
+      "source": "CIO.com",
+      "published": "2026-12-10T10:06:53+00:00",
+      "summary": "When it comes to AI implementations, IT leaders are increasingly finding that context is king. By adding a context layer to their AI tools, CIOs can better target their use toward specific business needs. The context layer , which provides a window into the organization\u2019s unique data, processes, and operations, becomes especially important as IT leaders deploy dozens or hundreds of AI agents that take action on the organization\u2019s behalf. But in a rush to deploy AI, many IT leaders skipped the vi",
+      "categories": [
+        "Access Control, Artificial Intelligence, Data Governance, Data Management, Enterprise Architecture, IT Operations, Security"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2025/12/4109202-0-61482200-1767175529-AI-universal-toggle-shutterstock_2705038003.jpg?quality=50&strip=all"
+    },
+    "w10": {
+      "title": "Who gets blamed for the agent?",
+      "link": "https://www.cio.com/article/4258615/who-gets-blamed-for-the-agent.html",
+      "source": "CIO.com",
+      "published": "2026-12-10T10:03:30+00:00",
+      "summary": "In January, at the National Retail Federation\u2019s annual show in New York , I heard about the first agents that had escaped the proof-of-concept stage. Every one of them was employee-facing. Nobody was ready to put an agent in front of a customer, but a few teams had one making their own people faster. Ten months later, I sat at another executive dinner in the same city, and the conversation had changed. Nobody at the table asked whether agents work. They asked who is allowed to build them, and wh",
+      "categories": [
+        "Artificial Intelligence, IT Leadership, IT Strategy"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4258615-0-10094400-1796897009-shutterstock_2330214811.jpg?quality=50&strip=all"
+    },
+    "w11": {
+      "title": "15 hottest AI skills for higher pay",
+      "link": "https://www.cio.com/article/4258425/15-hottest-ai-skills-for-higher-pay.html",
+      "source": "CIO.com",
+      "published": "2026-12-10T10:03:13+00:00",
+      "summary": "AI has shaken up every industry, and it\u2019s shifted the skills that organizations are willing to pay a premium for when hiring. These AI skills are earning IT and tech pros the highest salaries, based off a report from Foote Partners analyzing data shared by over 5,000 US and Canadian employers from July to October this year. The report reveals the AI skills netting IT and tech professionals an average cash pay bump of 9% across all 755 recorded non-certified IT skills. But for skills at the top o",
+      "categories": [
+        "Agriculture Industry, C-Suite, Careers, CIO, Industry, IT Skills and Training, Markets, Roles, Salaries"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2025/04/3964886-0-01021300-1745575345-cio-it-skills-that-pay-3200x1800px-unsplash-shutterstock.jpg?quality=50&strip=all"
+    },
+    "w12": {
+      "title": "AI sleeper agents: The most dangerous AI agent may be the one that works perfectly \u2014 until it doesn\u2019t",
+      "link": "https://www.cio.com/article/4258578/ai-sleeper-agents.html",
+      "source": "CIO.com",
+      "published": "2026-12-10T09:03:16+00:00",
+      "summary": "For decades, enterprise technology leaders have focused on preventing systems from failing. We built architectures for resilience, disaster recovery, cybersecurity and business continuity. We established code reviews, quality assurance, security testing and change management practices to identify vulnerabilities before applications reached production. What happens when an AI agent performs exactly as expected during development, testing and production, until a particular condition causes it to b",
+      "categories": [
+        "Application Security, Artificial Intelligence, Code Security, Security, Software Development"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4258578-0-05231400-1796893395-chris-yang-1tnS_BVy9Jk-unsplash.jpg?quality=50&strip=all"
+    },
+    "w13": {
+      "title": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
+      "link": "https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html",
+      "source": "CIO.com",
+      "published": "2026-12-10T03:14:46+00:00",
+      "summary": "Predictable per-seat software license is giving way to a more complicated scenario: Paying for AI agents according to how much work they actually do. Microsoft is embracing this shift by tying Copilot Credit consumption to task complexity in Dynamics 365. Under its current pricing structure, each action consumes a fixed number of credits, regardless of whether it involves a simple, single-step task or a complex, multi-step workflow. Beginning in January 2027, however, credit consumption by Dynam",
+      "categories": [
+        "Artificial Intelligence, Enterprise Applications, ERP Systems, Microsoft, Vendors and Providers"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2025/11/4096447-0-01516100-1764139254-microsoft-ai-agents-windows.jpg?quality=50&strip=all"
+    },
+    "w14": {
+      "title": "How reusable guardrails can help enterprises deploy AI agents faster",
+      "link": "https://www.cio.com/article/4258733/how-reusable-guardrails-can-help-enterprises-deploy-ai-agents-faster.html",
+      "source": "CIO.com",
+      "published": "2026-12-09T19:24:56+00:00",
+      "summary": "Setting guardrails might seem restrictive, but they can build the trust that enterprises need in order to deploy AI agents faster and give them more responsibility. When teams can reuse those guardrails for each new agent, the payoff is what the latest research from Salesforce calls the Trust Dividend. In the report, a security engineer describes an AI agent that blocks threats in customer environments. An exclusion list keeps it from blocking critical infrastructure. That list gives teams the c",
+      "categories": [
+        "Artificial Intelligence"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4258733-0-88747900-1796844336-shutterstock_4231183467.jpg?quality=50&strip=all"
+    },
+    "w15": {
+      "title": "3 decisions CIOs must make before deploying agentic AI",
+      "link": "https://www.cio.com/article/4258708/3-decisions-cios-must-make-before-deploying-agentic-ai.html",
+      "source": "CIO.com",
+      "published": "2026-12-09T18:37:46+00:00",
+      "summary": "IT leaders are moving quickly to deploy AI agents in business workflows, but governance and planning don\u2019t always keep up. A Salesforce study of more than 2,000 agentic AI decision-makers offers CIOs lessons from organizations that are already using agents. According to the State of Agentic AI in the Enterprise report , organizations with AI agents in production reached ROI in about eight months, reporting 53% adoption and a 29% improvement in customer satisfaction (CSAT). But many initiatives h",
+      "categories": [
+        "Artificial Intelligence"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4258708-0-75749600-1796841465-shutterstock_4204721827_74127b.jpg?quality=50&strip=all"
+    },
+    "u1": {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica",
+      "published": "2026-12-10T19:48:22+00:00",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "categories": [
+        "AI",
+        "Tech",
+        "Amazon",
+        "amazon alexa",
+        "generative ai"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+      "date_mentioned": null
+    },
+    "d1": {
+      "title": "Cloudflare now creates 500,000 Git repositories a day \u2014 and AI agents are driving the surge",
+      "link": "https://thenewstack.io/cloudflare-artifacts-git-repos/",
+      "source": "The New Stack",
+      "published": "2026-12-10T20:50:59+00:00",
+      "summary": "Git repositories tend to stick around for years, but some of the platforms built around AI coding agents are creating",
+      "categories": [
+        "AI Agents",
+        "AI Infrastructure",
+        "Cloud Services"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/683f19b4-ian-mikraz-hazzegjp-4k-unsplash-1024x588.jpg"
+    },
+    "d2": {
+      "title": "Grafana\u2019s new AI model is built to catch agents that quietly fail",
+      "link": "https://thenewstack.io/grafana-observability-ai-models/",
+      "source": "The New Stack",
+      "published": "2026-12-10T17:23:00+00:00",
+      "summary": "Small, dedicated AI models can be cheaper to run than general-purpose frontier models, especially when a company needs a model",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Observability"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/8c6ae365-igor-omilaev-hjfs6ufkhoy-unsplash-1024x683.jpg"
+    },
+    "d3": {
+      "title": "AI agents now drive 80% of documentation traffic \u2014 and it\u2019s changing how developers write",
+      "link": "https://thenewstack.io/mintlify-autopilot-docs-agents/",
+      "source": "The New Stack",
+      "published": "2026-12-10T17:18:26+00:00",
+      "summary": "Engineering teams have spent much of the past year figuring out how to ship code faster with AI agents, but",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Developer tools"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/3e8f7f78-barsrsind-lykcfveunnk-unsplash-1-1024x576.jpg"
+    },
+    "d4": {
+      "title": "AI is rewriting the rules of open source. Here\u2019s what 10 tech leaders told us.",
+      "link": "https://thenewstack.io/ai-rewriting-open-source/",
+      "source": "The New Stack",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California,",
+      "categories": [
+        "AI Agents",
+        "Open Source",
+        "Software Development"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/2a42fe9c-nigel-hoare-ovssegjvidm-unsplash-1024x576.jpg"
+    },
+    "d5": {
+      "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite",
+      "link": "https://thenewstack.io/claude-code-bun-aot/",
+      "source": "The New Stack",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Anthropic has started compiling Claude Code straight to machine code, using a Bun compiler that isn\u2019t in any stable release",
+      "categories": [
+        "AI Agents",
+        "Anthropic",
+        "Large Language Models"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg"
+    },
+    "d6": {
+      "title": "Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill",
+      "link": "https://thenewstack.io/qwen4-qwen38-coding-comparison/",
+      "source": "The New Stack",
+      "published": "2026-12-10T15:30:00+00:00",
+      "summary": "Alibaba released Qwen4-35B-A3B last week, announced Qwen3.8 in July, and released Qwen3.8-27B in August. Now the company says Qwen4-35B-A3B performs",
+      "categories": [
+        "AI Models",
+        "Large Language Models",
+        "Software Testing"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/63477dc9-point-normal-6fhd_eqhwjm-unsplash-1024x576.jpg"
+    },
+    "d7": {
+      "title": "Proton takes on Claude Code with Lumo Code, a \u201cprivacy-first\u201d open-source coding agent",
+      "link": "https://thenewstack.io/proton-lumo-code-privacy/",
+      "source": "The New Stack",
+      "published": "2026-12-10T11:00:00+00:00",
+      "summary": "If there\u2019s one thing the software development realm doesn\u2019t lack, it\u2019s AI coding agents. From Anthropic\u2019s Claude Code and OpenAI\u2019s",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Open Source"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/39c7e8dc-angled-lumo-terminal-dashboard-1024x582.png"
+    },
+    "d8": {
+      "title": "The same AI model used nearly 3x more tokens \u2014 and the model wasn\u2019t the reason",
+      "link": "https://thenewstack.io/minimax-harness-token-benchmark/",
+      "source": "The New Stack",
+      "published": "2026-12-09T19:42:00+00:00",
+      "summary": "MiniMax found that the same AI model consumed nearly three times as many tokens depending on which agent harness it",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Developer tools"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/69668be2-getty-images-s4vtelcp9yg-unsplash-1-1024x576.jpg"
+    },
+    "d9": {
+      "title": "A Google DeepMind engineer deleted 90% of his AI agent harness \u2014 and cut inference costs in half",
+      "link": "https://thenewstack.io/bash-only-agent-harness/",
+      "source": "The New Stack",
+      "published": "2026-12-09T18:43:12+00:00",
+      "summary": "Google DeepMind staff engineer Philipp Schmid reduced his coding agent from 16 tools and 12,400 tokens of system instructions and",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "AI Infrastructure"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/058d5be3-getty-images-87hn3jt9vuo-unsplash-1-1024x576.jpg"
+    },
+    "d10": {
+      "title": "Creative coding from algoraves to quantum computing",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub Blog",
+      "published": "2026-12-09T18:29:37+00:00",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.",
+      "categories": [
+        "AI & ML",
+        "Generative AI",
+        "GitHub Podcast"
+      ],
+      "image": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
+    },
+    "d11": {
+      "title": "Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.",
+      "link": "https://thenewstack.io/jetbrains-kite-slack-agent/",
+      "source": "The New Stack",
+      "published": "2026-12-09T16:58:32+00:00",
+      "summary": "JetBrains has unveiled its latest effort to make Air the hub for agentic software development across engineering teams, bringing AI",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Software Development"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/a5d333d6-stephen-phillips-hostreviews-co-uk-ae0ix-blcjc-unsplash-1024x683.jpg"
+    },
+    "d12": {
+      "title": "ServiceNow launches an open protocol for sharing AI agent lessons",
+      "link": "https://thenewstack.io/servicenow-craft-sharing-protocol/",
+      "source": "The New Stack",
+      "published": "2026-12-09T14:00:00+00:00",
+      "summary": "With the advent of agents, people are increasingly creating skills and using agent memory to teach their agents how they",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Strategy",
+        "Open Source"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/dcedc552-img_0795-edit-1024x608.jpg"
+    },
+    "l1": {
+      "title": "You Have No Idea How Little Time OpenAI Has Left",
+      "link": "https://www.thealgorithmicbridge.com/p/you-have-no-idea-how-little-time",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-10T19:41:52+00:00",
+      "summary": "The strange tragedy of the company that started it all",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!OqWp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29deb747-abf2-4008-a947-25c0a9d6824f_696x343.webp"
+    },
+    "l2": {
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-10T17:36:16+00:00",
+      "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!K2oW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee0f386-d5f4-493d-9a49-d7f440c09c27_1284x1036.png"
+    },
+    "l3": {
+      "title": "Angels and AI",
+      "link": "https://www.chinatalk.media/p/angels-and-ai",
+      "source": "ChinaTalk",
+      "published": "2026-12-10T11:02:42+00:00",
+      "summary": "\u201cWhen we refer to AI as \u2018divine,\u2019 we allow ourselves to continue living in a fantasy where we, its creators, may become anything, too.\u201c",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!nzrB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff354ff6-fb05-4a75-bec9-c9f393bcc73d_987x1024.jpeg"
+    },
+    "l4": {
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-09T16:27:02+00:00",
+      "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!UGrj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46ec67cf-a95b-4452-aab0-250084c1efcf_1600x140.png"
+    },
+    "l5": {
+      "title": "How Google Pulled Off an Impossible Comeback",
+      "link": "https://www.thealgorithmicbridge.com/p/how-google-pulled-off-an-impossible",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-08T17:19:23+00:00",
+      "summary": "It has figured out a counterintuitive secret",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!_Q7f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8062991e-7ad5-4fa0-8752-10d9583300a1_2000x1333.jpeg"
+    },
+    "l6": {
+      "title": "I dunno why I make some things",
+      "link": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+      "source": "Ben's Bites",
+      "published": "2026-12-08T14:02:42+00:00",
+      "summary": "But it\u2019s not procrastination....",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!PPkW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c70530e-2319-4765-937b-f438bbca879c_800x600.gif"
+    },
+    "l7": {
+      "title": "The Day After Cyber Pearl Harbor",
+      "link": "https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage",
+      "source": "ChinaTalk",
+      "published": "2026-12-08T10:54:28+00:00",
+      "summary": "David Cohen on encryption fears, industrial espionage, and AI",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!Xtme!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3413259c-dc27-4606-9ba8-cbd79f331e48_1920x1488.png"
+    },
+    "l8": {
+      "title": "RSI's human factors",
+      "link": "https://www.interconnects.ai/p/rsis-human-factors",
+      "source": "Interconnects",
+      "published": "2026-12-07T22:01:39+00:00",
+      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "categories": [],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png"
+    }
+  },
+  "llm_draft": {
+    "glance": [
+      {
+        "id": "n3",
+        "summary": "Nvidia plans to retain ownership of cloud computer systems to combat chip smuggling."
+      },
+      {
+        "id": "n2",
+        "summary": "Apple enabled HomeView users to chat with third-party AI assistants like ChatGPT and Claude."
+      },
+      {
+        "id": "n7",
+        "summary": "Google launched two new audio transcription models directly inside the Gemini app."
+      },
+      {
+        "id": "n5",
+        "summary": "Google engineer Jeff Klingner resigned over AI weapons work and rapid development pace."
+      }
+    ],
+    "big_pour": [
+      {
+        "id": "n3",
+        "headline": "Nvidia plans to retain ownership of cloud systems",
+        "teaser": "Nvidia fights chip smuggling",
+        "summary": "Nvidia CEO Jensen Huang announced a compliance policy where the company will \"retain ownership\" of computer systems supplied to regional cloud providers to combat chip smuggling.",
+        "why": "Nvidia is changing how it supplies hardware to stop unauthorized chip diversion to restricted areas.",
+        "explain": {
+          "kid": "Nvidia builds computer systems. To stop people from sneaking them into places they should not be, Nvidia will keep owning the computers instead of selling them to cloud providers.",
+          "pm": "To combat chip smuggling, Nvidia will retain ownership of cloud systems provided to regional partners rather than transferring hardware ownership outright.",
+          "engineer": "Under a new compliance policy addressing chip diversion, Nvidia will retain ownership of hardware systems deployed to regional cloud infrastructure providers."
+        }
+      },
+      {
+        "id": "n2",
+        "headline": "Apple HomeView update adds third-party AI assistants",
+        "teaser": "Chat with ChatGPT on HomeView",
+        "summary": "HomeView Software Version 27.3 lets smart display users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude directly on the device."
+      },
+      {
+        "id": "n7",
+        "headline": "Google adds new Gemini transcription models to app",
+        "teaser": "New transcription models in Gemini",
+        "summary": "Google launched Gemini Transcribe Live 1 and Gemini Transcribe 1 in the Gemini app, offering higher accuracy and support for up to 1,000 custom terms."
+      }
+    ],
+    "office_blend": [
+      {
+        "id": "w7",
+        "headline": "GUESS creates shoppable looks with Amazon Bedrock",
+        "teaser": "Styling assistant for GUESS",
+        "summary": "GUESS built a virtual styling assistant using Amazon Bedrock to convert requests like \"a date night outfit that sparkles\" into shoppable catalog looks."
+      },
+      {
+        "id": "w1",
+        "headline": "Jamf builds IT assistant with Amazon Bedrock",
+        "teaser": "Managing Apple devices with AI",
+        "summary": "Jamf built an agentic AI assistant on AWS using Amazon Bedrock AgentCore, letting IT administrators query Apple device fleets using natural language."
+      }
+    ],
+    "still_roasting": [
+      {
+        "id": "u1",
+        "summary": "Amazon plans to release mobile AI gadgets, including smart glasses in various form factors, in 2027."
+      }
+    ],
+    "quick_sips": [
+      {
+        "id": "n5",
+        "summary": "Google engineer Jeff Klingner resigned over AI weapons development and the company's \"reckless pace of AI development.\""
+      },
+      {
+        "id": "n8",
+        "summary": "Gemini in Chrome can now automatically apply saved skills, build skills via chat, and use reference files."
+      },
+      {
+        "id": "n13",
+        "summary": "Sunflower raised $4.2 million in seed funding for its AI email app designed to reduce inbox clutter."
+      }
+    ],
+    "builder": {
+      "stories": [
+        {
+          "id": "d5",
+          "label": "New compiler",
+          "headline": "Anthropic speeds up Claude Code",
+          "summary": "Anthropic began compiling Claude Code directly to machine code using an unreleased Bun compiler, speeding it up without rewriting in Rust."
+        },
+        {
+          "id": "d7",
+          "label": "Open source",
+          "headline": "Proton launches open-source Lumo Code",
+          "summary": "Proton released Lumo Code, a \"privacy-first\" open-source coding agent built to compete with tools like Anthropic's Claude Code."
+        }
+      ]
+    },
+    "long_read": {
+      "id": "l2",
+      "headline": "Anthropic & Microsoft teaming up to stop capable open models?",
+      "summary": "The newsletter argues that open models threaten the business models of leading closed AI companies, which are lobbying for strict regulations."
+    }
+  },
+  "first_check": {},
+  "dropped": [],
+  "explain_dropped": []
+}
