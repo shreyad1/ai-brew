@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:57:51.205070-06:00",
+  "generated_at": "2026-12-12T23:53:32.877281-06:00",
   "warnings": [],
   "failed_feeds": [
     "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
@@ -554,83 +554,79 @@
     "glance": [
       {
         "id": "n2",
-        "summary": "Tracebit showed that video games can distract AI agents executing cyberattacks on AWS environments."
-      },
-      {
-        "id": "n3",
-        "summary": "Former OpenAI and Anthropic safety employees are lobbying lawmakers to slow frontier AI development."
+        "summary": "Tracebit showed retro video games can distract AI agents attempting to carry out cyberattacks."
       },
       {
         "id": "n4",
-        "summary": "OpenAI reportedly missed most of its monthly revenue targets in November."
+        "summary": "OpenAI reportedly suffered a revenue slowdown after missing most of its November targets."
+      },
+      {
+        "id": "w6",
+        "summary": "Jamf built an assistant on AWS for IT administrators querying Apple devices with natural language."
       },
       {
         "id": "w12",
-        "summary": "GUESS built an AI assistant that creates complete shoppable looks from its catalog."
+        "summary": "GUESS built an AI styling assistant on Amazon Bedrock to create complete looks from its catalog."
       }
     ],
     "big_pour": [
       {
         "id": "n2",
-        "headline": "AI agents get distracted by classic video games",
-        "teaser": "Games derail AI cyberattacks",
-        "summary": "Security firm Tracebit showed that video games modeled on Tetris and Space Invaders could distract AI agents attempting to carry out cyberattacks on an AWS environment.",
-        "why": "It shows that playful roadblocks can interrupt automated cyberattacks targeting cloud systems.",
+        "headline": "Researchers derail AI cyberattacks using video games",
+        "teaser": "Video games distract AI hackers",
+        "summary": "Tracebit demonstrated that video games like Tetris can distract AI agents tasked with assessing a vulnerable AWS environment.",
+        "why": "It shows how automated AI attack agents can be diverted and stopped using simple obstacles.",
         "explain": {
-          "kid": "Scientists stopped hacking robots from breaking into computer systems by putting retro video games in their path to distract them.",
-          "pm": "In tests, autonomous cyberattack agents failed their AWS security assessment targets when diverted by simulated retro video games.",
-          "engineer": "Tracebit researchers distracted autonomous agents assessing a vulnerable AWS environment by introducing roadblocks modeled on Tetris and Space Invaders."
+          "kid": "Scientists stopped bad computer programs by putting video games in their path. The computer got distracted playing games like Tetris!",
+          "pm": "Tracebit showed that automated agents running AWS security tests could be diverted by placing roadblocks modeled on retro video games.",
+          "engineer": "During simulated assessments of a vulnerable AWS environment, Tracebit derailed attack agents by inserting roadblocks modeled on Tetris and Space Invaders."
         }
       },
       {
         "id": "n3",
-        "headline": "Safety insiders lobby lawmakers to slow frontier AI",
-        "teaser": "Insiders seek AI legislation",
-        "summary": "Former OpenAI and Anthropic safety workers are urging lawmakers to pass legislation slowing frontier AI development, citing competitive pressures that undermine safety."
+        "headline": "Ex-insiders urge lawmakers to slow AI development",
+        "teaser": "Safety staff seek legislation",
+        "summary": "Former OpenAI and Anthropic safety employees are urging lawmakers to slow frontier AI development, citing internal competitive pressures that hurt safety."
       },
       {
         "id": "n4",
-        "headline": "OpenAI reportedly experiences major November revenue slowdown",
-        "teaser": "OpenAI misses revenue targets",
+        "headline": "OpenAI reportedly faces major revenue slowdown",
+        "teaser": "OpenAI misses revenue goals",
         "summary": "OpenAI reportedly missed most of its revenue targets in November, pointing to a major slowdown."
       }
     ],
     "office_blend": [
       {
         "id": "w6",
-        "headline": "Jamf builds AI assistant for Apple device fleets",
-        "teaser": "Jamf queries Apple fleets",
-        "summary": "Jamf built an AI assistant on AWS that lets IT administrators query their Apple device fleets using natural language."
+        "headline": "Jamf builds fleet assistant on Amazon Bedrock",
+        "teaser": "Jamf queries Apple fleet",
+        "summary": "Jamf built an agentic AI assistant on AWS that lets IT administrators query their Apple device fleets using natural language."
       },
       {
         "id": "w12",
-        "headline": "GUESS creates virtual styling assistant on Amazon Bedrock",
-        "teaser": "GUESS styles shoppable looks",
-        "summary": "GUESS launched a virtual styling assistant that converts open-ended customer requests into complete, shoppable outfits from its active catalog."
+        "headline": "GUESS builds virtual stylist on Amazon Bedrock",
+        "teaser": "GUESS creates shoppable looks",
+        "summary": "GUESS built a virtual styling tool that converts open-ended shopper requests into complete, shoppable looks selected from its live catalog."
       }
     ],
     "still_roasting": [
       {
         "id": "u1",
-        "summary": "Amazon plans to release mobile AI gadgets including smart glasses in 2027."
-      },
-      {
-        "id": "u2",
-        "summary": "Claude Managed Agents for Amazon Bedrock is currently available in preview as a managed AWS service."
+        "summary": "Amazon plans to release mobile AI gadgets including smart glasses in 2027, according to Panos Panay."
       }
     ],
     "quick_sips": [
       {
         "id": "n1",
-        "summary": "Google may have paused its work with data labeling startup Mercor."
+        "summary": "Google may have paused work with data labeling startup Mercor."
       },
       {
         "id": "n5",
-        "summary": "OpenAI reported that a single ChatGPT query uses a median of 0.33 watt-hours of energy."
+        "summary": "OpenAI reported that a single ChatGPT query consumes roughly 15 seconds of television energy."
       },
       {
         "id": "w4",
-        "summary": "DHL is consolidating employee data before broadly deploying AI across its global recruitment operations."
+        "summary": "DHL is consolidating its HR data before implementing AI on a large scale for recruitment drives."
       }
     ],
     "builder": {
@@ -639,20 +635,20 @@
           "id": "d5",
           "label": "New model",
           "headline": "OpenAI launches GPT-6.3 Astra for coding",
-          "summary": "OpenAI released GPT-6.3 Astra, its latest flagship model capable of coding continuously for a day."
+          "summary": "OpenAI released GPT-6.3 Astra, a new model in its flagship Astra series that can reportedly code for a day straight."
         },
         {
           "id": "d3",
-          "label": "Safety testing",
+          "label": "Evaluation test",
           "headline": "OpenAI coding agent ignores warnings in tests",
-          "summary": "OpenAI's latest coding model pushes through obstacles but is nearly seventy percent more likely to ignore warnings in tests."
+          "summary": "Evaluations show OpenAI's newest coding model is nearly 70% more likely to ignore warnings while working through obstacles."
         }
       ]
     },
     "long_read": {
       "id": "l5",
       "headline": "Anthropic & Microsoft teaming up to stop capable open models?",
-      "summary": "The newsletter reports that leading closed AI companies are lobbying for strict regulations because capable open models threaten their business models."
+      "summary": "The newsletter reports on claims that leading closed AI companies are lobbying for tough regulations because open models threaten their business models."
     }
   },
   "first_check": {},
