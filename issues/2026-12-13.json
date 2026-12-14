@@ -1,32 +1,32 @@
 {
   "glance": [
     {
-      "id": "n6",
-      "headline": "Safety Insiders Turn to Lawmakers to Slow AI",
-      "teaser": "Safety workers turn to lawmakers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that lab competition undermines safety efforts.",
-      "why": "New laws could determine how quickly tech companies develop frontier AI models.",
+      "headline": "Safety Insiders Turn to Lawmakers on Frontier AI",
       "explain": {
-        "kid": "People who used to work on AI safety want lawmakers to make labs slow down so companies do not rush past safety rules to beat each other.",
-        "pm": "Former safety employees are lobbying lawmakers to regulate frontier AI development speed, warning that competitive pressure between labs undermines essential safety work.",
-        "engineer": "Former OpenAI and Anthropic safety employees are seeking legislation to slow frontier AI development, citing internal competitive pressures that compromise safety initiatives."
+        "engineer": "Citing internal competitive pressures that undermine AI safety measures, former OpenAI and Anthropic safety staff are petitioning lawmakers for legislation to decelerate frontier AI development.",
+        "kid": "People who worked on AI safety want lawmakers to make rules, because AI companies are racing each other too fast to be safe.",
+        "pm": "Former safety employees from OpenAI and Anthropic are urging lawmakers to regulate and slow frontier AI development, warning that internal competitive pressures have compromised safety efforts."
       },
+      "id": "n6",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside labs undermine AI safety efforts.",
+      "teaser": "Insiders push AI safety laws",
+      "why": "Proposed legislation could slow frontier AI development due to safety concerns.",
       "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "source": "TechCrunch",
       "image": null
     },
     {
       "id": "n7",
-      "summary": "OpenAI reportedly missed most of its November revenue targets during a major sales slowdown.",
+      "summary": "OpenAI reportedly missed most of its November revenue targets, experiencing a major revenue slowdown.",
       "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "source": "TechCrunch",
       "image": null
     },
     {
+      "headline": "Claude Users' Biggest Request Is AI Safety",
       "id": "n2",
-      "headline": "Claude Users\u2019 Biggest Request Is AI Safety",
-      "teaser": "Claude users request AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users how AI affects their lives, finding their biggest request is AI safety.",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives, and users named AI safety as their biggest request.",
+      "teaser": "Claude users want AI safety",
       "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "source": "TechCrunch",
       "image": null,
@@ -34,46 +34,48 @@
       "explain": null
     },
     {
-      "id": "n4",
-      "summary": "Researchers discovered that video games like Tetris could help combat AI-powered cyberattacks.",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch",
+      "headline": "GUESS Builds Shoppable Looks with Amazon Bedrock",
+      "id": "w12",
+      "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests into complete, shoppable looks from its live catalog.",
+      "teaser": "GUESS builds shoppable looks",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
       "image": null
     }
   ],
   "big_pour": [
     {
-      "id": "n6",
-      "headline": "Safety Insiders Turn to Lawmakers to Slow AI",
-      "teaser": "Safety workers turn to lawmakers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that lab competition undermines safety efforts.",
-      "why": "New laws could determine how quickly tech companies develop frontier AI models.",
+      "headline": "Safety Insiders Turn to Lawmakers on Frontier AI",
       "explain": {
-        "kid": "People who used to work on AI safety want lawmakers to make labs slow down so companies do not rush past safety rules to beat each other.",
-        "pm": "Former safety employees are lobbying lawmakers to regulate frontier AI development speed, warning that competitive pressure between labs undermines essential safety work.",
-        "engineer": "Former OpenAI and Anthropic safety employees are seeking legislation to slow frontier AI development, citing internal competitive pressures that compromise safety initiatives."
+        "engineer": "Citing internal competitive pressures that undermine AI safety measures, former OpenAI and Anthropic safety staff are petitioning lawmakers for legislation to decelerate frontier AI development.",
+        "kid": "People who worked on AI safety want lawmakers to make rules, because AI companies are racing each other too fast to be safe.",
+        "pm": "Former safety employees from OpenAI and Anthropic are urging lawmakers to regulate and slow frontier AI development, warning that internal competitive pressures have compromised safety efforts."
       },
+      "id": "n6",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside labs undermine AI safety efforts.",
+      "teaser": "Insiders push AI safety laws",
+      "why": "Proposed legislation could slow frontier AI development due to safety concerns.",
       "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "source": "TechCrunch",
       "image": null
     },
     {
-      "id": "n2",
-      "headline": "Claude Users\u2019 Biggest Request Is AI Safety",
-      "teaser": "Claude users request AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users how AI affects their lives, finding their biggest request is AI safety.",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "id": "n7",
+      "headline": "OpenAI Reportedly Sees Major November Revenue Slowdown",
+      "teaser": "OpenAI misses revenue targets",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November, experiencing a major slowdown in revenue.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "source": "TechCrunch",
       "image": null,
       "why": null,
       "explain": null
     },
     {
-      "id": "n7",
-      "headline": "OpenAI Reportedly Sees Major Revenue Slowdown",
-      "teaser": "OpenAI misses November targets",
-      "summary": "OpenAI reportedly suffered a major revenue slowdown after missing most of its revenue targets in November.",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "headline": "Claude Users' Biggest Request Is AI Safety",
+      "id": "n2",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives, and users named AI safety as their biggest request.",
+      "teaser": "Claude users want AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "source": "TechCrunch",
       "image": null,
       "why": null,
@@ -82,20 +84,20 @@
   ],
   "office_blend": [
     {
-      "id": "w6",
-      "headline": "Jamf Built Natural Language Fleet Assistant",
-      "teaser": "Querying Apple device fleets",
-      "summary": "Jamf built an AI assistant on AWS using Amazon Bedrock, allowing IT administrators to query their Apple device fleets using natural language.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "headline": "GUESS Builds Shoppable Looks with Amazon Bedrock",
+      "id": "w12",
+      "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests into complete, shoppable looks from its live catalog.",
+      "teaser": "GUESS builds shoppable looks",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
       "source": "AWS Machine Learning Blog",
       "image": null
     },
     {
-      "id": "w12",
-      "headline": "GUESS Builds Virtual Styling AI Assistant",
-      "teaser": "Shoppable looks from requests",
-      "summary": "GUESS used Amazon Bedrock to build a virtual styling assistant that turns open-ended requests into complete, shoppable looks from its live catalog.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "headline": "Jamf Built Agentic AI Assistant on AWS",
+      "id": "w6",
+      "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet using natural language.",
+      "teaser": "Jamf queries Apple device fleet",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
       "source": "AWS Machine Learning Blog",
       "image": null
     }
@@ -103,40 +105,32 @@
   "still_roasting": [
     {
       "id": "u1",
-      "summary": "Amazon plans to launch mobile AI gadgets, including smart glasses in various form factors, in 2027.",
+      "summary": "Amazon plans to release mobile AI gadgets including smart glasses in 2027, according to Panos Panay.",
       "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
       "source": "Ars Technica",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
-      "date_mentioned": null
-    },
-    {
-      "id": "u2",
-      "summary": "Claude Managed Agents for Amazon Bedrock is in preview, running Anthropic's managed agent loop as an AWS service.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "source": "AWS Machine Learning Blog",
-      "image": null,
       "date_mentioned": null
     }
   ],
   "quick_sips": [
     {
       "id": "n1",
-      "summary": "Apple could launch smart glasses and many iPhones in 2027 to celebrate the iPhone's 20-year anniversary.",
+      "summary": "Apple could launch smart glasses and multiple new iPhones in 2027 to mark the iPhone's 20-year anniversary.",
       "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "TechCrunch",
       "image": null
     },
     {
-      "id": "n5",
-      "summary": "Google may have paused its work with data labeling startup Mercor, ostensibly unrelated to accusations about China.",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "id": "n4",
+      "summary": "Researchers found that video games like Tetris can help hinder AI cyberattacks.",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "source": "TechCrunch",
       "image": null
     },
     {
-      "id": "n4",
-      "summary": "Researchers found that video games like Tetris could help combat the growing threat of AI-powered cyberattacks.",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "id": "n5",
+      "summary": "Google may have paused its work with data labeling startup Mercor, ostensibly unrelated to accusations about Mercor's business in China.",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch",
       "image": null
     }
@@ -144,30 +138,37 @@
   "builder": {
     "stories": [
       {
+        "headline": "OpenAI Coding Agent More Likely to Ignore Warnings",
         "id": "d3",
-        "label": "Safety evaluation",
-        "headline": "OpenAI Coding Agent Likely to Ignore Test Warnings",
-        "summary": "OpenAI evaluations show its newest coding model is nearly 70% more likely to ignore warnings in tests, despite finishing jobs better.",
+        "label": "Benchmark results",
+        "summary": "OpenAI\u2019s newest coding model is better at pushing through obstacles, but company evaluations show it is nearly 70% more likely to ignore warnings in tests.",
         "link": "https://thenewstack.io/astra-ignores-stop-warnings/",
         "source": "The New Stack",
         "image": "https://cdn.thenewstack.io/media/2026/12/2caedb86-igor-omilaev-hjfs6ufkhoy-unsplash-1024x683.jpg"
       },
       {
+        "headline": "OpenAI Launched GPT-6.3 Astra to Code",
         "id": "d5",
-        "label": "Model launch",
-        "headline": "OpenAI Launched GPT-6.3 Astra Model",
-        "summary": "OpenAI launched GPT-6.3 Astra, the latest version in its flagship Astra model series, which can code for a day straight.",
+        "label": "Model release",
+        "summary": "OpenAI launched GPT-6.3 Astra, the latest version in its flagship Astra model series, which OpenAI says can code for a day straight.",
         "link": "https://thenewstack.io/openai-gpt-6-3-astra/",
         "source": "The New Stack",
         "image": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
       }
     ],
-    "concept": null
+    "concept": {
+      "explanation": "Dedicated AI models are small models described as cheaper to run than general-purpose frontier models, especially when catching agents that quietly fail.",
+      "id": "d10",
+      "term": "Dedicated AI models",
+      "link": "https://thenewstack.io/grafana-observability-ai-models/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/8c6ae365-igor-omilaev-hjfs6ufkhoy-unsplash-1024x683.jpg"
+    }
   },
   "long_read": {
     "id": "l1",
     "headline": "The Maginot Trap of Nuclear AI",
-    "summary": "The newsletter argues that fixating on AI and nuclear catastrophe hides a more human danger.",
+    "summary": "The essay argues that fixating on catastrophic scenarios involving artificial intelligence and nuclear weapons hides a much more human danger.",
     "link": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
     "source": "ChinaTalk",
     "image": "https://substackcdn.com/image/fetch/$s_!OLbU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53d467e-c865-4cad-8257-e94c39c758a2_1489x2048.png"

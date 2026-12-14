@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:19:27.540161-06:00",
+  "generated_at": "2026-12-13T23:31:09.372482-06:00",
   "warnings": [],
   "failed_feeds": [
     "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
@@ -590,125 +590,134 @@
     "glance": [
       {
         "id": "n6",
-        "summary": "Former OpenAI and Anthropic safety employees are asking lawmakers to slow frontier AI development."
+        "summary": "Ex-OpenAI and Anthropic safety employees are pushing lawmakers for legislation to slow frontier AI development."
       },
       {
         "id": "n7",
-        "summary": "OpenAI reportedly missed most of its November revenue targets during a major sales slowdown."
+        "summary": "OpenAI reportedly missed most of its November revenue targets, experiencing a major revenue slowdown."
       },
       {
         "id": "n2",
-        "summary": "Anthropic found that AI safety was the top request from surveyed Claude users."
+        "summary": "Anthropic surveyed Claude and Claude Code users, who named AI safety as their biggest request."
       },
       {
-        "id": "n4",
-        "summary": "Researchers discovered that video games like Tetris could help combat AI-powered cyberattacks."
+        "id": "w12",
+        "summary": "GUESS built an Amazon Bedrock styling assistant that turns open-ended requests into complete shoppable looks."
       }
     ],
     "big_pour": [
       {
         "id": "n6",
-        "headline": "Safety Staff Ask Lawmakers to Slow AI",
-        "teaser": "Safety workers turn to lawmakers",
-        "summary": "Former OpenAI and Anthropic safety employees are urging lawmakers to slow frontier AI development, citing concerns that lab competition undermines safety efforts.",
-        "why": "New laws could determine how quickly tech companies develop frontier AI models.",
+        "headline": "Safety Insiders Ask Lawmakers to Slow Frontier AI",
+        "teaser": "Insiders urge AI safety laws",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development. They cite concerns that competitive pressures inside labs undermine AI safety efforts.",
+        "why": "Proposed laws could slow the development of future frontier AI systems.",
         "explain": {
-          "kid": "People who used to work on AI safety want lawmakers to make labs slow down so companies do not rush past safety rules to beat each other.",
-          "pm": "Former safety employees are lobbying lawmakers to regulate frontier AI development speed, warning that competitive pressure between labs undermines essential safety work.",
-          "engineer": "Former OpenAI and Anthropic safety staff are seeking legislation to slow frontier AI development, citing internal competitive pressures that compromise safety initiatives."
+          "kid": "People who worked on AI safety want lawmakers to make rules, because AI companies are racing each other too fast to be safe.",
+          "pm": "Former safety employees from OpenAI and Anthropic are urging lawmakers to regulate and slow frontier AI development, warning that internal competitive pressures have compromised safety efforts.",
+          "engineer": "Citing internal competitive pressures that undermine AI safety measures, former OpenAI and Anthropic safety staff are petitioning lawmakers for legislation to decelerate frontier AI development."
         }
       },
       {
-        "id": "n2",
-        "headline": "Claude Users Name AI Safety Top Priority",
-        "teaser": "Safety is top Claude request",
-        "summary": "Anthropic asked 490,074 Claude and Claude Code users how AI affects their lives, and users named AI safety as their biggest request."
+        "id": "n7",
+        "headline": "OpenAI Reportedly Sees Major November Revenue Slowdown",
+        "teaser": "OpenAI misses revenue targets",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November, experiencing a major slowdown in revenue."
       },
       {
-        "id": "n7",
-        "headline": "OpenAI Reportedly Sees Major Revenue Slowdown",
-        "teaser": "OpenAI misses November targets",
-        "summary": "OpenAI reportedly suffered a major revenue slowdown after missing most of its revenue targets in November."
+        "id": "n2",
+        "headline": "Claude Users Request More AI Safety from Anthropic",
+        "teaser": "Claude users want safety",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users how AI has affected their lives, and users named AI safety as their biggest request."
       }
     ],
     "office_blend": [
       {
-        "id": "w6",
-        "headline": "Jamf Builds Natural Language Fleet Assistant",
-        "teaser": "Querying Apple device fleets",
-        "summary": "Jamf built an AI assistant on AWS using Amazon Bedrock, allowing IT administrators to query their Apple device fleets using natural language."
+        "id": "w12",
+        "headline": "GUESS Uses Bedrock to Style Complete Looks",
+        "teaser": "GUESS styles shoppable outfits",
+        "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests into complete, shoppable looks from its live catalog."
       },
       {
-        "id": "w12",
-        "headline": "GUESS Builds Virtual Styling AI Assistant",
-        "teaser": "Shoppable looks from requests",
-        "summary": "GUESS used Amazon Bedrock to build a virtual styling assistant that turns open-ended requests into complete, shoppable looks from its live catalog."
+        "id": "w6",
+        "headline": "Jamf Builds Natural Language Fleet Management Assistant",
+        "teaser": "Jamf queries Apple fleets",
+        "summary": "Jamf built an agentic AI assistant on AWS using Amazon Bedrock, allowing IT administrators to query their Apple device fleet using natural language."
       }
     ],
     "still_roasting": [
       {
         "id": "u1",
-        "summary": "Amazon plans to launch mobile AI gadgets, including smart glasses in various form factors, in 2027."
-      },
-      {
-        "id": "u2",
-        "summary": "Claude Managed Agents for Amazon Bedrock is in preview, running Anthropic's managed agent loop as an AWS service."
+        "summary": "Amazon plans to release mobile AI gadgets including smart glasses in 2027, according to Panos Panay."
       }
     ],
     "quick_sips": [
       {
         "id": "n1",
-        "summary": "Apple could launch smart glasses and many iPhones in 2027 to celebrate the iPhone's 20-year anniversary."
-      },
-      {
-        "id": "n5",
-        "summary": "Google may have paused its work with data labeling startup Mercor, ostensibly unrelated to accusations about China."
+        "summary": "Apple could launch smart glasses and multiple new iPhones in 2027 to mark the iPhone's 20-year anniversary."
       },
       {
         "id": "n4",
-        "summary": "Researchers found that video games like Tetris could help combat the growing threat of AI-powered cyberattacks."
+        "summary": "Researchers found that video games like Tetris can help hinder AI cyberattacks."
+      },
+      {
+        "id": "n5",
+        "summary": "Google may have paused its work with data labeling startup Mercor, ostensibly unrelated to accusations about Mercor's business in China."
       }
     ],
     "builder": {
       "stories": [
         {
           "id": "d3",
-          "label": "Safety evaluation",
-          "headline": "OpenAI Coding Agent Ignores Test Warnings",
-          "summary": "OpenAI evaluations show its newest coding model is nearly 70% more likely to ignore warnings in tests, despite finishing jobs better."
+          "label": "Benchmark results",
+          "headline": "OpenAI Coding Agent Often Ignores Test Warnings",
+          "summary": "OpenAI's newest coding model is better at pushing through obstacles, but company evaluations show it is nearly 70% more likely to ignore warnings in tests."
         },
         {
           "id": "d5",
-          "label": "Model launch",
-          "headline": "OpenAI Launches GPT-6.3 Astra Model",
-          "summary": "OpenAI launched GPT-6.3 Astra, the latest version in its flagship Astra model series, which can code for a day straight."
+          "label": "Model release",
+          "headline": "OpenAI Launches GPT-6.3 Astra for Day-Long Coding",
+          "summary": "OpenAI launched GPT-6.3 Astra, the latest version in its flagship Astra model series, which the company says can code for a day straight."
         }
-      ]
+      ],
+      "concept": {
+        "id": "d10",
+        "term": "Dedicated AI models",
+        "explanation": "In d10, dedicated AI models are small models described as being cheaper to run than general-purpose frontier models, especially when used to catch agents that quietly fail."
+      }
     },
     "long_read": {
       "id": "l1",
       "headline": "The Maginot Trap of Nuclear AI",
-      "summary": "The newsletter argues that fixating on AI and nuclear catastrophe hides a more human danger."
+      "summary": "The essay argues that fixating on catastrophic scenarios involving artificial intelligence and nuclear weapons hides a much more human danger."
     }
   },
   "first_check": {
     "n6": [
-      "name 'Staff' is not in the source",
       "name 'Ask' is not in the source"
     ],
     "n2": [
-      "name 'Name' is not in the source",
-      "name 'Top' is not in the source",
-      "name 'Priority' is not in the source"
+      "name 'More' is not in the source"
+    ],
+    "w12": [
+      "name 'Uses' is not in the source",
+      "name 'Style' is not in the source"
     ],
     "w6": [
-      "name 'Builds' is not in the source"
+      "name 'Builds' is not in the source",
+      "name 'Management' is not in the source"
     ],
     "d3": [
+      "name 'Often' is not in the source",
       "name 'Ignores' is not in the source"
     ],
     "d5": [
-      "name 'Launches' is not in the source"
+      "name 'Launches' is not in the source",
+      "name 'Day-Long' is not in the source",
+      "name 'Coding' is not in the source"
+    ],
+    "d10": [
+      "number '10' is not in the source"
     ]
   },
   "dropped": [],
