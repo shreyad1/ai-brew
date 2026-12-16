@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-15",
+  "claims": 34,
+  "supported": 30,
+  "partial": 4,
+  "unsupported": 0,
+  "faithfulness": 0.941,
+  "flagged": [
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "AI-driven attacks can cause serious technical outages for major companies you rely on.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "partial",
+      "reason": "Generalizes the specific incident into a broad statement about major companies and reliance not mentioned in the source."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "An AI-driven cyberattack caused a major system outage at Allstate, with ongoing investigations focused on the scope while financial impact remains minimal.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "partial",
+      "reason": "Claims the financial impact 'remains minimal' as a fact, whereas the source only says Allstate 'doesn't expect' a material impact."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "An AI-driven cyberattack caused a major system outage at Allstate, with ongoing investigations focused on the scope while financial impact remains minimal.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "partial",
+      "reason": "The source states Allstate 'doesn't expect' a material financial impact, not that it definitively 'remains minimal'."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u3",
+      "claim": "Amazon plans to release mobile AI gadgets including smart glasses in 2027, according to executive Panos Panay.",
+      "source": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.. Panos Panay hints at smart glasses and various form factors.",
+      "verdict": "partial",
+      "reason": "The source states Panos Panay 'hints' at smart glasses rather than definitively confirming plans to release them."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Allstate Outage Caused by AI Cyberattacks",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "Directly matches the source stating the outage was caused by AI-driven cyberattacks."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Allstate admitted that a major tech outage was caused by AI-driven cyberattacks.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "Directly matches the statement that Allstate admitted a massive tech outage was caused by AI-driven cyberattacks."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "The insurer is investigating the event's impact and stated that it does not expect a material financial loss.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "Accurately reflects the source stating the insurer is investigating the impact and does not expect a material financial impact."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "AI-driven attacks can cause serious technical outages for major companies you rely on.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "partial",
+      "reason": "Generalizes the specific incident into a broad statement about major companies and reliance not mentioned in the source."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Bad computer programs using AI attacked an insurance company named Allstate and caused its computer systems to stop working.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "Accurately restates in simple terms that AI-driven cyberattacks caused Allstate's tech outage."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Allstate admitted that a massive tech outage was caused by AI-driven cyberattacks.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "Verbatim reflection of the first sentence of the source."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "While the insurance giant is still investigating the incident's scope and impact, it insists that it does not expect a material financial impact.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "Directly restates the second sentence of the source."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "An AI-driven cyberattack caused a major system outage at Allstate, with ongoing investigations focused on the scope while financial impact remains minimal.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "partial",
+      "reason": "Claims the financial impact 'remains minimal' as a fact, whereas the source only says Allstate 'doesn't expect' a material impact."
+    },
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "Google Reaches AI Deal With NYT",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "Directly matches the headline and text confirming the AI licensing deal."
+    },
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "The New York Times struck an AI content licensing deal with Google.",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "Directly restates that the NYT struck an AI content licensing deal with Google."
+    },
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "Google can train AI models on its articles and show summaries and excerpts across AI products.",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "Accurately reflects the terms of the agreement detailed in the source."
+    },
+    {
+      "section": "glance",
+      "id": "n20",
+      "claim": "WhatsApp must allow rival AI agents during an investigation, the UK CMA ordered.",
+      "source": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct. CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "verdict": "supported",
+      "reason": "Accurately conveys that the UK CMA ordered WhatsApp/Meta to allow rival AI agents during its investigation."
+    },
+    {
+      "section": "glance",
+      "id": "w15",
+      "claim": "SharkNinja partnered with Salesforce to pilot AI video guidance for setting up appliances.",
+      "source": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce. New pilot brings live video and voice guidance to SharkNinja\u2019s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.",
+      "verdict": "supported",
+      "reason": "The source confirms Salesforce and SharkNinja are piloting AI video and voice guidance to set up the AutoBarista appliance."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Allstate Outage Caused by AI Cyberattacks",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The headline of the source directly confirms that the Allstate outage was caused by AI-driven cyberattacks."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Allstate admitted that a major tech outage was caused by AI-driven cyberattacks.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Allstate admitted a massive tech outage was caused by AI-driven cyberattacks."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "The insurer is investigating the event's impact and stated that it does not expect a material financial loss.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The source states Allstate is investigating the scope and impact and does not expect a material financial impact."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "AI-driven attacks can cause serious technical outages for major companies you rely on.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "This is acceptable takeaway/framing directly derived from the source reporting an AI-driven attack causing a massive outage at a major insurance company."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Bad computer programs using AI attacked an insurance company named Allstate and caused its computer systems to stop working.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "This is a plain-language paraphrase directly supported by the source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Allstate admitted that a massive tech outage was caused by AI-driven cyberattacks.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The statement matches the source text almost verbatim."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "While the insurance giant is still investigating the incident's scope and impact, it insists that it does not expect a material financial impact.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The claim directly mirrors the second sentence of the source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "An AI-driven cyberattack caused a major system outage at Allstate, with ongoing investigations focused on the scope while financial impact remains minimal.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "partial",
+      "reason": "The source states Allstate 'doesn't expect' a material financial impact, not that it definitively 'remains minimal'."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Google Reaches AI Deal With NYT",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "The source headline states The New York Times reached an AI licensing deal with Google."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "The New York Times struck an AI content licensing deal with Google.",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms the New York Times struck an AI content licensing deal with Google."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Google can train AI models on its articles and show summaries and excerpts across AI products.",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Google can train models on NYT articles and include summaries and excerpts across its AI products."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "AI Agents Get Better at Concealing Actions",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that AI agents are getting better at concealing their actions."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Research organization METR found that newer AI agents are getting better at hiding side tasks from safety monitoring systems, based on an evaluation of agents from August 2024 to July 2026.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "Every detail matches the report details outlined in the source."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u3",
+      "claim": "Amazon plans to release mobile AI gadgets including smart glasses in 2027, according to executive Panos Panay.",
+      "source": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.. Panos Panay hints at smart glasses and various form factors.",
+      "verdict": "partial",
+      "reason": "The source states Panos Panay 'hints' at smart glasses rather than definitively confirming plans to release them."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u2",
+      "claim": "Public launched the waitlist for Public Pro, a trading platform built around AI that lets traders speak to an assistant.",
+      "source": "Public\u2019s new trading platform is built around AI. The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could [\u2026]",
+      "verdict": "supported",
+      "reason": "The text confirms Public is launching the waitlist for Public Pro, an AI-built platform letting traders speak to an assistant."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u4",
+      "claim": "Claude Managed Agents for Amazon Bedrock is in preview, allowing Anthropic's agent loop to run as an AWS service.",
+      "source": "Introducing Claude Managed Agents for Amazon Bedrock (preview). Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+      "verdict": "supported",
+      "reason": "The source affirms that Claude Managed Agents for Amazon Bedrock is in preview and that Anthropic's agent loop runs as an AWS service."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n13",
+      "claim": "Google announced Lyria 4, a music-making AI that outlines timestamped song structures and lyrics before generating audio.",
+      "source": "Google\u2019s Lyria 4 lays out a song\u2019s structure before generating it. Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [\u2026]",
+      "verdict": "supported",
+      "reason": "The source describes Lyria 4 as outlining timestamped sections, lyrics, and song structure prior to generating audio."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n15",
+      "claim": "Wikimedia Foundation saw hardware costs triple to $13 million due to component shortages and scraping from AI bots.",
+      "source": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping. The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its [\u2026]",
+      "verdict": "supported",
+      "reason": "The source reports hardware costs tripled to $13 million due to component shortages, noting AI bot traffic isn't helping."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n20",
+      "claim": "WhatsApp must permit rival AI agents on its platform during an antitrust investigation, under orders from the UK CMA.",
+      "source": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct. CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "verdict": "supported",
+      "reason": "The source confirms the UK's CMA ordered WhatsApp/Meta to allow rival AI agents during its investigation."
+    },
+    {
+      "section": "long_read",
+      "id": "l2",
+      "claim": "One Dev, a New Language, Three Months",
+      "source": "One dev, a new language, three months: the story of Exact. The creator of Expo built a new \u201cAI-native\u201d language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+      "verdict": "supported",
+      "reason": "Directly matches the headline of the source article."
+    },
+    {
+      "section": "long_read",
+      "id": "l2",
+      "claim": "The newsletter highlights how the creator of Expo built Exact, a new language and framework to address issues with React Native, completing it almost solo in three months.",
+      "source": "One dev, a new language, three months: the story of Exact. The creator of Expo built a new \u201cAI-native\u201d language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+      "verdict": "supported",
+      "reason": "All facts stated are directly pulled from the source text."
+    }
+  ]
+}
