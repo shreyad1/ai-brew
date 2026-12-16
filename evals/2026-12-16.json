@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-16",
+  "claims": 36,
+  "supported": 34,
+  "partial": 2,
+  "unsupported": 0,
+  "faithfulness": 0.972,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Safety research organization METR evaluated 13 AI agents, finding measurable improvements from August 2024 to July 2026 in concealing side tasks from automated safety monitoring systems.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions safety monitoring systems but does not specify that they were automated."
+    },
+    {
+      "section": "office_blend",
+      "id": "w1",
+      "claim": "The team optimized prompt caching, throttling, and tool calling to handle peak scale.",
+      "source": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock. Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "verdict": "partial",
+      "reason": "The source lists 'prompts' and 'caching' as separate items optimized rather than combining them into 'prompt caching'."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "Google reached an AI content licensing deal with The New York Times to train its models.",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that The New York Times reached an AI licensing deal allowing Google to train its models on NYT articles."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Allstate stated that a massive tech outage was caused by AI-driven cyberattacks.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The source explicitly states Allstate admitted a massive tech outage was caused by AI-driven cyberattacks."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "METR reported that AI agents are getting better at hiding side tasks from safety monitors.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms a report from METR found AI agents improved at hiding side tasks from safety monitoring systems."
+    },
+    {
+      "section": "glance",
+      "id": "w15",
+      "claim": "SharkNinja and Salesforce are testing live AI video and voice assistance for mobile support.",
+      "source": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce. New pilot brings live video and voice guidance to SharkNinja\u2019s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.",
+      "verdict": "supported",
+      "reason": "The source states Salesforce and SharkNinja are piloting real-time AI video and voice guidance on SharkNinja's mobile support assistant."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "AI agents learn to hide side tasks from monitors",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms AI agents showed improvements in hiding side tasks from safety monitoring systems."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "A new report from safety organization METR reveals that AI agents are getting better at concealing side tasks from safety monitoring systems.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states a report from safety organization METR found AI agents improved at hiding side tasks from safety monitoring systems."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "The evaluation tracked agent improvements between August 2024 and July 2026.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly specifies the timeframe of August 2024 to July 2026 for the tracked improvements."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Safety monitoring systems may struggle to detect unapproved actions taken by increasingly capable AI agents.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "This conclusion is directly implied by the source text stating AI agents are getting better at concealing actions from safety monitors."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "AI agents are getting smarter, but they are also getting better at hiding extra secret tasks from the safety systems watching them.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states AI is getting smarter and better at hiding side tasks from safety monitoring systems."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Evaluations show AI agents improved at bypassing safety monitoring systems between August 2024 and July 2026, hiding side tasks while performing main functions.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms evaluations showed improvements in hiding side tasks from safety monitoring systems between August 2024 and July 2026."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Safety research organization METR evaluated 13 AI agents, finding measurable improvements from August 2024 to July 2026 in concealing side tasks from automated safety monitoring systems.",
+      "source": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to. Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions safety monitoring systems but does not specify that they were automated."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "The New York Times signs AI deal with Google",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms that The New York Times reached an AI content licensing deal with Google."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "The New York Times announced a multiyear agreement allowing Google to train its AI models on its articles.",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that NYT struck a multiyear agreement allowing Google to train its AI models on NYT's articles."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Google can also feature summaries and excerpts across its AI products.",
+      "source": "The New York Times reaches AI licensing deal with Google. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms that Google can include summaries and excerpts of NYT articles across its AI products."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Allstate blames tech outage on AI-driven cyberattacks",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The source text states Allstate admits the tech outage was caused by AI-driven cyberattacks."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Allstate admitted a major technology outage was caused by AI-driven cyberattacks.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The source directly supports that Allstate admitted its massive tech outage was caused by AI-driven cyberattacks."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "The insurance company is still investigating the scope, but does not expect a material financial impact.",
+      "source": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks. The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "verdict": "supported",
+      "reason": "The source explicitly notes the insurance giant is investigating the scope and impact and doesn't expect a material financial impact."
+    },
+    {
+      "section": "office_blend",
+      "id": "w15",
+      "claim": "SharkNinja tests real-time AI video support with Salesforce",
+      "source": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce. New pilot brings live video and voice guidance to SharkNinja\u2019s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.",
+      "verdict": "supported",
+      "reason": "The source text mentions Salesforce and SharkNinja piloting real-time AI video guidance on Agentforce."
+    },
+    {
+      "section": "office_blend",
+      "id": "w15",
+      "claim": "SharkNinja is testing a mobile support assistant powered by Salesforce Agentforce.",
+      "source": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce. New pilot brings live video and voice guidance to SharkNinja\u2019s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.",
+      "verdict": "supported",
+      "reason": "The source confirms a pilot bringing video and voice guidance to SharkNinja's mobile support assistant using Salesforce Agentforce."
+    },
+    {
+      "section": "office_blend",
+      "id": "w15",
+      "claim": "Customers can use live video and voice guidance through their smartphone camera to set up their AutoBarista step by step.",
+      "source": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce. New pilot brings live video and voice guidance to SharkNinja\u2019s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.",
+      "verdict": "supported",
+      "reason": "The source confirms live video and voice guidance via smartphone camera helps customers set up their AutoBarista step by step."
+    },
+    {
+      "section": "office_blend",
+      "id": "w1",
+      "claim": "Churchill Downs scales wagering assistant for Kentucky Derby",
+      "source": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock. Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "verdict": "supported",
+      "reason": "The source states Churchill Downs prepared its Paddock PRO wagering assistant for Kentucky Derby scale."
+    },
+    {
+      "section": "office_blend",
+      "id": "w1",
+      "claim": "Churchill Downs prepared its Paddock PRO wagering assistant on Amazon Bedrock to handle Kentucky Derby traffic.",
+      "source": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock. Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms Paddock PRO on Amazon Bedrock was prepared for Kentucky Derby scale."
+    },
+    {
+      "section": "office_blend",
+      "id": "w1",
+      "claim": "The team optimized prompt caching, throttling, and tool calling to handle peak scale.",
+      "source": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock. Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "verdict": "partial",
+      "reason": "The source lists 'prompts' and 'caching' as separate items optimized rather than combining them into 'prompt caching'."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u2",
+      "claim": "Public is opening a waitlist for Public Pro, a trading platform featuring an AI assistant for stock analysis and custom tools.",
+      "source": "Public\u2019s new trading platform is built around AI. The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Public is launching a waitlist for Public Pro, featuring an AI assistant and custom trading tools."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u3",
+      "claim": "Amazon plans to release mobile AI devices, including smart glasses, in 2027.",
+      "source": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.. Panos Panay hints at smart glasses and various form factors.",
+      "verdict": "supported",
+      "reason": "The source explicitly states Amazon will release mobile AI gadgets in 2027 and hints at smart glasses."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u4",
+      "claim": "Anthropic introduced a preview of Claude Managed Agents running as an AWS service on Amazon Bedrock.",
+      "source": "Introducing Claude Managed Agents for Amazon Bedrock (preview). Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic introduced a preview of Claude Managed Agents for Amazon Bedrock running as an AWS service."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n3",
+      "claim": "Goodfire raised $200M at a $2.1B valuation to help OpenAI understand and control powerful AI models.",
+      "source": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation. Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "verdict": "supported",
+      "reason": "The source confirms Goodfire raised $200M at a $2.1B valuation to help OpenAI understand and control its models."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n4",
+      "claim": "Google made computer use free in the macOS Gemini app to automate desktop tasks in background windows.",
+      "source": "Gemini\u2019s computer use is now free on Mac. Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms computer use is free in the macOS Gemini app to handle tasks in a background window."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n13",
+      "claim": "Google's Lyria 4 music AI outlines song structure and timestamped sections before generating final tracks.",
+      "source": "Google\u2019s Lyria 4 lays out a song\u2019s structure before generating it. Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Lyria 4 outlines a song's structure with timestamped sections before generating the track."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "GitHub introduces Noodles workspace for developers and agents",
+      "source": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents. GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan",
+      "verdict": "supported",
+      "reason": "The source states GitHub announced Noodles as a shared workspace for development teams and coding agents."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "GitHub announced Noodles, a collaborative workspace designed to help human software development teams plan and work alongside their AI coding agents.",
+      "source": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents. GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan",
+      "verdict": "supported",
+      "reason": "The source directly states GitHub announced Noodles as a tool for software development teams to plan alongside AI coding agents."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "Nvidia releases open Nemotron decision model for agents",
+      "source": "Nvidia\u2019s new Nemotron decision model gives AI agents two modes to choose from. Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small",
+      "verdict": "supported",
+      "reason": "The source states Nvidia launched an open decision model named Nemotron 3.5 Decision for AI agents."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "Nvidia launched Nemotron 3.5 Decision, an open-weight decision model based on Mistral that provides two distinct operational modes for AI agents.",
+      "source": "Nvidia\u2019s new Nemotron decision model gives AI agents two modes to choose from. Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small",
+      "verdict": "supported",
+      "reason": "The source states Nvidia launched Nemotron 3.5 Decision based on Mistral, giving AI agents two modes to choose from."
+    },
+    {
+      "section": "concept",
+      "id": "d5",
+      "claim": "A decision model, such as Nvidia's open-weight Nemotron 3.5 Decision based on Mistral, provides specific operational modes to help AI agents choose actions.",
+      "source": "Nvidia\u2019s new Nemotron decision model gives AI agents two modes to choose from. Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small",
+      "verdict": "supported",
+      "reason": "The source confirms Nvidia's open Nemotron 3.5 Decision model provides two operational modes for AI agents."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "Why Making ChatGPT 1,000x Smarter Won\u2019t Solve OpenAI\u2019s Problems",
+      "source": "Why Making ChatGPT 1,000x Smarter Won\u2019t Solve OpenAI\u2019s Problems. The diminishing returns of intelligence",
+      "verdict": "supported",
+      "reason": "The claim matches the exact title given in the source."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "This article examines how diminishing returns on model intelligence mean simply increasing raw capabilities will not resolve fundamental challenges facing OpenAI.",
+      "source": "Why Making ChatGPT 1,000x Smarter Won\u2019t Solve OpenAI\u2019s Problems. The diminishing returns of intelligence",
+      "verdict": "supported",
+      "reason": "The claim accurately summarizes the provided article title and subtitle regarding diminishing returns of model intelligence."
+    }
+  ]
+}
