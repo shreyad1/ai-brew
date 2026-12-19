@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-19",
+  "claims": 38,
+  "supported": 35,
+  "partial": 3,
+  "unsupported": 0,
+  "faithfulness": 0.961,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n12",
+      "claim": "Google launches Gemini Helium model",
+      "source": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen. Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "verdict": "partial",
+      "reason": "The source confirms Gemini Helium launched today, but does not mention Google."
+    },
+    {
+      "section": "big_pour",
+      "id": "n12",
+      "claim": "Google released Gemini Helium, which replaces the month-old Gemini 4 Hydrogen.",
+      "source": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen. Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "verdict": "partial",
+      "reason": "The replacement of Gemini 4 Hydrogen is supported, but the source never mentions Google."
+    },
+    {
+      "section": "office_blend",
+      "id": "w13",
+      "claim": "GS Caltex and GS Neotek used an agent built on Claude Code and Amazon Bedrock to standardize their machine learning projects, reducing onboarding time from one week to 4.3 hours.",
+      "source": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2. GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "verdict": "partial",
+      "reason": "The source specifies the onboarding time dropped to a median of 4.3 hours, not a flat 4.3 hours, and standardization was achieved via a standard template and Jenkins pipeline rather than the agent itself."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "ChatGPT voice control arrives on Windows",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms that ChatGPT's Skydive voice control is now available on Windows."
+    },
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "OpenAI brought its Skydive voice control mode to the ChatGPT desktop app for Windows.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that OpenAI made its Skydive voice control mode available on the ChatGPT desktop app for Windows."
+    },
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "The company is also temporarily opening access to more affordable plans after initially launching for Pro plans.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The text confirms the company is temporarily opening access to more affordable plans after initially launching for Pro plans."
+    },
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "Windows users on cheaper ChatGPT plans can now try the new desktop voice control feature.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that Windows users and users of more affordable plans now have access to the feature."
+    },
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "You can now talk to ChatGPT on your Windows computer, and more people can try it on cheaper plans.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly supports that the feature is available on Windows and accessible to users on cheaper plans."
+    },
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "OpenAI expanded Skydive voice control to Windows and broadened access to more affordable ChatGPT plans beyond the initial Pro rollout.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The text confirms OpenAI brought Skydive to Windows and expanded access beyond the initial Pro plans to more affordable options."
+    },
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "OpenAI launched its Skydive voice control mode on the ChatGPT Windows desktop app, temporarily opening access to lower-tier plans beyond Pro.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms the launch of Skydive voice control on the Windows app and the temporary opening to more affordable plans."
+    },
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "FTC and DOJ now require antitrust reviews for deals where companies acquire both talent and technology.",
+      "source": "FTC and DOJ say that reverse acquihires need to go through antitrust review. Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states the FTC and DOJ issued a policy statement saying reverse acquihires involving talent and technology must go through antitrust review."
+    },
+    {
+      "section": "glance",
+      "id": "n12",
+      "claim": "Google released Gemini Helium, which performs better than the previous model while using fewer tokens.",
+      "source": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen. Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "verdict": "supported",
+      "reason": "The source verifies that Gemini Helium was released, outclasses the prior model, and uses fewer tokens."
+    },
+    {
+      "section": "glance",
+      "id": "n9",
+      "claim": "Anthropic faces pressure from Wall Street to accelerate development despite its own goals for pacing.",
+      "source": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.. Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic wants to pace development while Wall Street bets on acceleration and projects massive revenues."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "ChatGPT voice control arrives on Windows",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that ChatGPT's Skydive voice control is now on Windows."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "OpenAI brought its Skydive voice control mode to the ChatGPT desktop app for Windows.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that OpenAI made its Skydive voice control mode available on the ChatGPT desktop app for Windows."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "The company is also temporarily opening access to more affordable plans after initially launching for Pro plans.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that access is being opened to more affordable plans temporarily after starting with Pro plans."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Windows users on cheaper ChatGPT plans can now try the new desktop voice control feature.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms the desktop voice control feature is now on Windows and being opened to more affordable plans."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "You can now talk to ChatGPT on your Windows computer, and more people can try it on cheaper plans.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The text confirms voice control on the Windows app is expanding to users on more affordable plans."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "OpenAI expanded Skydive voice control to Windows and broadened access to more affordable ChatGPT plans beyond the initial Pro rollout.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source verifies expanding Skydive to Windows and broadening access to cheaper plans beyond the initial Pro rollout."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "OpenAI launched its Skydive voice control mode on the ChatGPT Windows desktop app, temporarily opening access to lower-tier plans beyond Pro.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The text explicitly mentions launching Skydive on the Windows desktop app and temporarily expanding access beyond Pro to more affordable plans."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Regulators target tech 'reverse acquihires'",
+      "source": "FTC and DOJ say that reverse acquihires need to go through antitrust review. Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states regulators (FTC and DOJ) issued a policy statement targeting reverse acquihires for antitrust review."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "The FTC and DOJ issued a policy statement declaring that deals where one company acquires both talent and technology from another must now undergo antitrust review.",
+      "source": "FTC and DOJ say that reverse acquihires need to go through antitrust review. Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+      "verdict": "supported",
+      "reason": "The source affirms that the FTC and DOJ issued a policy statement requiring reverse acquihire deals involving talent and technology to undergo antitrust review."
+    },
+    {
+      "section": "big_pour",
+      "id": "n12",
+      "claim": "Google launches Gemini Helium model",
+      "source": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen. Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "verdict": "partial",
+      "reason": "The source confirms Gemini Helium launched today, but does not mention Google."
+    },
+    {
+      "section": "big_pour",
+      "id": "n12",
+      "claim": "Google released Gemini Helium, which replaces the month-old Gemini 4 Hydrogen.",
+      "source": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen. Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "verdict": "partial",
+      "reason": "The replacement of Gemini 4 Hydrogen is supported, but the source never mentions Google."
+    },
+    {
+      "section": "big_pour",
+      "id": "n12",
+      "claim": "The new model offers better performance while using fewer tokens.",
+      "source": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen. Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "verdict": "supported",
+      "reason": "The source confirms that Gemini Helium outclasses Hydrogen while using fewer tokens."
+    },
+    {
+      "section": "office_blend",
+      "id": "w3",
+      "claim": "Amazon SageMaker adds numeric performance targets",
+      "source": "Set numeric targets in Amazon SageMaker AI inference recommendations. Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "verdict": "supported",
+      "reason": "The text confirms that Amazon SageMaker AI inference recommendations now support numeric performance targets."
+    },
+    {
+      "section": "office_blend",
+      "id": "w3",
+      "claim": "Amazon SageMaker AI inference recommendations now allow users to set specific numeric targets for latency, throughput, or cost to receive deployment-ready results.",
+      "source": "Set numeric targets in Amazon SageMaker AI inference recommendations. Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "verdict": "supported",
+      "reason": "The source directly states users can set exact latency, throughput, or cost numbers to receive ranked, deployment-ready recommendations."
+    },
+    {
+      "section": "office_blend",
+      "id": "w13",
+      "claim": "GS Caltex speeds up ML projects",
+      "source": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2. GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "verdict": "supported",
+      "reason": "The source explicitly states onboarding dropped from a week of work to a median of 4.3 hours."
+    },
+    {
+      "section": "office_blend",
+      "id": "w13",
+      "claim": "GS Caltex and GS Neotek used an agent built on Claude Code and Amazon Bedrock to standardize their machine learning projects, reducing onboarding time from one week to 4.3 hours.",
+      "source": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2. GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "verdict": "partial",
+      "reason": "The source specifies the onboarding time dropped to a median of 4.3 hours, not a flat 4.3 hours, and standardization was achieved via a standard template and Jenkins pipeline rather than the agent itself."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Thinking Machines has launched its real-time AI model in a limited preview.",
+      "source": "Thinking Machines launches its real-time AI model in limited preview. After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
+      "verdict": "supported",
+      "reason": "The headline and text directly state that Thinking Machines launched its real-time AI model in limited preview."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u2",
+      "claim": "Claude's desktop app now features a beta quick write tool that lets the AI type text directly into other apps as you speak.",
+      "source": "You can use Claude to dictate text in other apps and websites now. A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms the quick write beta feature in the Claude desktop app lets the AI type text directly in other apps as you speak."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n4",
+      "claim": "Martin Casado of Andreessen Horowitz stated that he is not concerned about cybersecurity risks regarding AI.",
+      "source": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse. Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "verdict": "supported",
+      "reason": "The source states that Martin Casado of Andreessen Horowitz says cybersecurity regarding AI doesn't scare him."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n7",
+      "claim": "The EFF released a browser extension that removes AI-generated summaries from Google and Bing search results.",
+      "source": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension. The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "verdict": "supported",
+      "reason": "The source confirms the EFF introduced a browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n11",
+      "claim": "Anthropic launched a program offering up to $100 million to scientists pursuing biology conjectures generated by Claude.",
+      "source": "Anthropic wants to solve biology. It needs scientists\u2019 help.. A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "verdict": "supported",
+      "reason": "The source states a new program by Anthropic offers up to $100 million to pursue Claude-generated biology conjectures."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Anthropic releases Rattle for code verification",
+      "source": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch. Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic released Rattle, a language incorporating formal verification to verify AI-generated code."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Anthropic introduced Rattle, a Rust-like programming language designed to incorporate formal verification into the build process for AI-generated code.",
+      "source": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch. Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering",
+      "verdict": "supported",
+      "reason": "The source states Anthropic built and released Rattle to verify AI-generated code by incorporating formal verification into the build process."
+    },
+    {
+      "section": "builder",
+      "id": "d11",
+      "claim": "OpenCode app moves to Rust",
+      "source": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster. OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of",
+      "verdict": "supported",
+      "reason": "The source confirms the OpenCode desktop application replaced Electron with Rust."
+    },
+    {
+      "section": "builder",
+      "id": "d11",
+      "claim": "OpenCode 2.6.0 replaced Electron with a native Rust desktop application built on Rune, claiming performance improvements of up to 100x.",
+      "source": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster. OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of",
+      "verdict": "supported",
+      "reason": "The source explicitly mentions all these details in the headline and text."
+    },
+    {
+      "section": "concept",
+      "id": "d1",
+      "claim": "Formal verification is a process incorporated into the build process via the Rattle language to verify AI-generated code.",
+      "source": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch. Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering",
+      "verdict": "supported",
+      "reason": "The source directly connects Rattle, formal verification in the build process, and verifying AI-generated code."
+    },
+    {
+      "section": "long_read",
+      "id": "l4",
+      "claim": "Building AI agents with Angie Jones",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "supported",
+      "reason": "The claim matches the title and core topic directly stated in the source text."
+    },
+    {
+      "section": "long_read",
+      "id": "l4",
+      "claim": "This newsletter notes that Agentic AI Foundation VP Angie Jones explains why AI adoption has not significantly increased shipping speed and how engineers can better build and secure agents.",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "supported",
+      "reason": "The claim accurately summarizes the information provided in the source text."
+    }
+  ]
+}

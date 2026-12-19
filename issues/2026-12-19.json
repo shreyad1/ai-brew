@@ -1,0 +1,190 @@
+{
+  "glance": [
+    {
+      "id": "n5",
+      "headline": "ChatGPT voice control arrives on Windows",
+      "teaser": "Voice control on Windows",
+      "summary": "OpenAI brought its Skydive voice control mode to the ChatGPT desktop app for Windows. The company is also temporarily opening access to more affordable plans after initially launching for Pro plans.",
+      "why": "Windows users on cheaper ChatGPT plans can now try the new desktop voice control feature.",
+      "explain": {
+        "kid": "You can now talk to ChatGPT on your Windows computer, and more people can try it on cheaper plans.",
+        "pm": "OpenAI expanded Skydive voice control to Windows and broadened access to more affordable ChatGPT plans beyond the initial Pro rollout.",
+        "engineer": "OpenAI launched its Skydive voice control mode on the ChatGPT Windows desktop app, temporarily opening access to lower-tier plans beyond Pro."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n6",
+      "summary": "FTC and DOJ now require antitrust reviews for deals where companies acquire both talent and technology.",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n12",
+      "summary": "Google released Gemini Helium, which performs better than the previous model while using fewer tokens.",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+    },
+    {
+      "id": "n9",
+      "summary": "Anthropic faces pressure from Wall Street to accelerate development despite its own goals for pacing.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n5",
+      "headline": "ChatGPT voice control arrives on Windows",
+      "teaser": "Voice control on Windows",
+      "summary": "OpenAI brought its Skydive voice control mode to the ChatGPT desktop app for Windows. The company is also temporarily opening access to more affordable plans after initially launching for Pro plans.",
+      "why": "Windows users on cheaper ChatGPT plans can now try the new desktop voice control feature.",
+      "explain": {
+        "kid": "You can now talk to ChatGPT on your Windows computer, and more people can try it on cheaper plans.",
+        "pm": "OpenAI expanded Skydive voice control to Windows and broadened access to more affordable ChatGPT plans beyond the initial Pro rollout.",
+        "engineer": "OpenAI launched its Skydive voice control mode on the ChatGPT Windows desktop app, temporarily opening access to lower-tier plans beyond Pro."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n6",
+      "headline": "Regulators target tech 'reverse acquihires'",
+      "teaser": "New antitrust review rules",
+      "summary": "The FTC and DOJ issued a policy statement declaring that deals where one company acquires both talent and technology from another must now undergo antitrust review.",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n12",
+      "headline": "Google launches Gemini Helium model",
+      "teaser": "New Gemini Helium model",
+      "summary": "Google released Gemini Helium, which replaces the month-old Gemini 4 Hydrogen. The new model offers better performance while using fewer tokens.",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w3",
+      "headline": "Amazon SageMaker adds numeric performance targets",
+      "teaser": "New performance targets",
+      "summary": "Amazon SageMaker AI inference recommendations now allow users to set specific numeric targets for latency, throughput, or cost to receive deployment-ready results.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w13",
+      "headline": "GS Caltex speeds up ML projects",
+      "teaser": "Faster machine learning",
+      "summary": "GS Caltex and GS Neotek used an agent built on Claude Code and Amazon Bedrock to standardize their machine learning projects, reducing onboarding time from one week to 4.3 hours.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Thinking Machines has launched its real-time AI model in a limited preview.",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "image": null,
+      "date_mentioned": null
+    },
+    {
+      "id": "u2",
+      "summary": "Claude's desktop app now features a beta quick write tool that lets the AI type text directly into other apps as you speak.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n4",
+      "summary": "Martin Casado of Andreessen Horowitz stated that he is not concerned about cybersecurity risks regarding AI.",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n7",
+      "summary": "The EFF released a browser extension that removes AI-generated summaries from Google and Bing search results.",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n11",
+      "summary": "Anthropic launched a program offering up to $100 million to scientists pursuing biology conjectures generated by Claude.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d1",
+        "label": "New language",
+        "headline": "Anthropic releases Rattle for code verification",
+        "summary": "Anthropic introduced Rattle, a Rust-like programming language designed to incorporate formal verification into the build process for AI-generated code.",
+        "link": "https://thenewstack.io/anthropic-rattle-verified-language/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg"
+      },
+      {
+        "id": "d11",
+        "label": "Performance update",
+        "headline": "OpenCode app moves to Rust",
+        "summary": "OpenCode 2.6.0 replaced Electron with a native Rust desktop application built on Rune, claiming performance improvements of up to 100x.",
+        "link": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/145c865c-getty-images-qpvue7pvgzi-unsplash-1-1024x576.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d1",
+      "term": "formal verification",
+      "explanation": "Formal verification is a process incorporated into the build process via the Rattle language to verify AI-generated code.",
+      "link": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg"
+    }
+  },
+  "long_read": {
+    "id": "l4",
+    "headline": "Building AI agents with Angie Jones",
+    "summary": "This newsletter notes that Agentic AI Foundation VP Angie Jones explains why AI adoption has not significantly increased shipping speed and how engineers can better build and secure agents.",
+    "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+  },
+  "number": 48,
+  "date_iso": "2026-12-19",
+  "date_long": "Saturday \u00b7 19 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-19",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}

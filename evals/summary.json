@@ -326,5 +326,13 @@
     "partial": 1,
     "unsupported": 0,
     "faithfulness": 0.986
+  },
+  {
+    "date": "2026-12-19",
+    "claims": 38,
+    "supported": 35,
+    "partial": 3,
+    "unsupported": 0,
+    "faithfulness": 0.961
   }
 ]
