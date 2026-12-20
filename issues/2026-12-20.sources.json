@@ -1,0 +1,770 @@
+{
+  "generated_at": "2026-12-20T10:52:02.370514-06:00",
+  "warnings": [],
+  "failed_feeds": [
+    "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  ],
+  "sources": {
+    "n1": {
+      "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T16:10:00+00:00",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "categories": [
+        "TC",
+        "Venture",
+        "AI"
+      ],
+      "image": null
+    },
+    "n2": {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "published": "2026-12-20T11:59:15+00:00",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [\u2026]",
+      "categories": [
+        "AI",
+        "News",
+        "OpenAI",
+        "Science"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n3": {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:43:28+00:00",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "FAA"
+      ],
+      "image": null
+    },
+    "n4": {
+      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:05:57+00:00",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Anthropic",
+        "Claude"
+      ],
+      "image": null
+    },
+    "n5": {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "published": "2026-12-19T15:00:00+00:00",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [\u2026]",
+      "categories": [
+        "AI",
+        "Anthropic",
+        "Decoder",
+        "Nvidia",
+        "OpenAI",
+        "Podcasts",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n6": {
+      "title": "Of course AI can\u2019t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "published": "2026-12-19T14:00:00+00:00",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [\u2026]",
+      "categories": [
+        "AI",
+        "Analysis",
+        "Entertainment",
+        "Gaming",
+        "Report"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n7": {
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T13:00:00+00:00",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [\u2026]",
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Installer",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n8": {
+      "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T23:43:27+00:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "categories": [
+        "AI",
+        "Security",
+        "TC",
+        "Venture",
+        "a16z"
+      ],
+      "image": null
+    },
+    "n9": {
+      "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "published": "2026-12-18T23:04:08+00:00",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "categories": [
+        "AI",
+        "News",
+        "OpenAI",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n10": {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "published": "2026-12-18T22:37:33+00:00",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+      "categories": [
+        "AI",
+        "News",
+        "Policy"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n11": {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T22:19:44+00:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "categories": [
+        "AI",
+        "Electronic Frontier Foundation",
+        "Google"
+      ],
+      "image": null
+    },
+    "n12": {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica",
+      "published": "2026-12-18T21:59:31+00:00",
+      "summary": "Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
+      "categories": [
+        "AI",
+        "Google",
+        "Policy",
+        "gemini",
+        "google",
+        "lawsuit",
+        "legal"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
+    },
+    "n13": {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T20:48:26+00:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "categories": [
+        "AI",
+        "ai safety",
+        "Anthropic",
+        "dario amodei",
+        "jpmorgan",
+        "wall street",
+        "Wells Fargo"
+      ],
+      "image": null
+    },
+    "n14": {
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica",
+      "published": "2026-12-18T17:59:32+00:00",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "categories": [
+        "AI",
+        "autonomous underwater vehicles",
+        "europe",
+        "Greyshark AUV",
+        "Nato",
+        "physical AI",
+        "sea drones",
+        "Submarines",
+        "subsea cables",
+        "undersea cable cuts",
+        "undersea cables"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
+    },
+    "n15": {
+      "title": "Anthropic wants to solve biology. It needs scientists\u2019 help.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "published": "2026-12-18T17:00:22+00:00",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "categories": [
+        "AI",
+        "Science",
+        "Anthropic Claude",
+        "Biology",
+        "syndication"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
+    },
+    "w1": {
+      "title": "The \u2018data decision gap\u2019: Today\u2019s data decisions determine tomorrow\u2019s business opportunities",
+      "link": "https://www.cio.com/article/4263269/the-data-decision-gap-todays-data-decisions-determine-tomorrows-business-opportunities.html",
+      "source": "CIO.com",
+      "published": "2026-12-18T20:02:28+00:00",
+      "summary": "I spend much of my time talking with the world\u2019s largest hyperscalers, cloud providers, and enterprises about how AI is reshaping their businesses and the role data will play in their future growth. Regardless of industry or geography, those conversations increasingly come back to the same realization: Organizations are creating more data, seeing greater value in it, and asking whether their infrastructure can support what comes next. However, their current data investment and management decisio",
+      "categories": [
+        "Data Management"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4263269-0-77596800-1797624147-shutterstock_4228943593_cr_ce2246.jpg?quality=50&strip=all"
+    },
+    "w2": {
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-18T19:10:24+00:00",
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "categories": [
+        "Amazon Bedrock",
+        "Announcements",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w3": {
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-18T18:44:55+00:00",
+      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon SageMaker AI",
+        "Announcements"
+      ],
+      "image": null
+    },
+    "w4": {
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-18T18:17:12+00:00",
+      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Announcements"
+      ],
+      "image": null
+    },
+    "w5": {
+      "title": "When is an AI incident really resolved?",
+      "link": "https://www.cio.com/article/4262685/when-is-an-ai-incident-really-resolved.html",
+      "source": "CIO.com",
+      "published": "2026-12-18T12:02:04+00:00",
+      "summary": "The supplier\u2019s insurance was valid. The renewal certificate was in the file. By the time someone found it, a buyer had blocked new orders, a planner had bought more expensive replacement parts and sales had promised a customer a later delivery date. In this hypothetical case, an AI procurement assistant had relied on an older certificate and reported that the supplier\u2019s coverage had expired. When the mistake came to light, procurement verified the coverage and lifted the restriction. IT fixed th",
+      "categories": [
+        "Artificial Intelligence, Incident Response, Security, Security Practices"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4262685-0-35241000-1797595322-ultramansk_shutterstock_2801359303_16z9.jpg?quality=50&strip=all"
+    },
+    "w6": {
+      "title": "The AI accountability gap: The hidden sustainability cost of missing context",
+      "link": "https://www.cio.com/article/4262668/the-ai-accountability-gap-the-hidden-sustainability-cost-of-missing-context.html",
+      "source": "CIO.com",
+      "published": "2026-12-18T11:00:00+00:00",
+      "summary": "Key takeaways AI is not the root cause. ERP and analytics platforms have always produced different answers because of differences in timing, scope, and business definitions. AI has simply made those answers easier to get, often with a level of confidence that makes users less likely to question them. The cost isn\u2019t just in generating an answer. When context is missing, employees may repeat questions, turn to other AI tools, or involve IT to investigate differences. All of this adds to the cost, ",
+      "categories": [
+        "Artificial Intelligence, Data Governance, Data Management, IT Leadership"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/01/4112780-0-17510600-1767706845-Mind_the_gap_shutterstock_63901207.jpg?quality=50&strip=all"
+    },
+    "w7": {
+      "title": "IT leaders have a new AI cost problem: What a token buys",
+      "link": "https://www.cio.com/article/4262195/it-leaders-have-a-new-ai-cost-problem-what-a-token-buys.html",
+      "source": "CIO.com",
+      "published": "2026-12-18T10:03:54+00:00",
+      "summary": "The unpredictability of AI costs has been a significant CIO concern this year, but now that vexing calculus has a new twist: vendors changing the practical price of AI outputs by deciding on their own how many tokens are charged for a particular task. That imbalance is making AI budgeting all but impossible, effectively allowing vendors to dictate pricing in real-time. The disconnect is not about the what the vendor charges for each token but what a token at a given price delivers to the enterpr",
+      "categories": [
+        "Artificial Intelligence, Budgeting, IT Management, Technology Industry"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4262195-0-63041500-1797588233-roman-manshin-tCoR0pGKeig-unsplash.jpg?quality=50&strip=all"
+    },
+    "w8": {
+      "title": "Rent the AI. Own the Decisions",
+      "link": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html",
+      "source": "CIO.com",
+      "published": "2026-12-18T10:01:56+00:00",
+      "summary": "Picture a company a year or so into an AI agent rollout that decides to change platforms. The contract is clear that the company owns its data and its intellectual property, so the migration team expects the move to be mostly logistics. Then they start making a list of what they can actually take with them. The raw data exports without much trouble. The agent instructions come out as configuration files. But the history of why the agents made the decisions they did sits in the vendor\u2019s logging l",
+      "categories": [
+        "Artificial Intelligence, IT Leadership, IT Strategy"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/11/4247135-0-55047000-1794370355-aaron-sousa-xlCmFoIS3oE-unsplash.jpg?quality=50&strip=all"
+    },
+    "w9": {
+      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+      "link": "https://www.cio.com/article/4263009/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027.html",
+      "source": "CIO.com",
+      "published": "2026-12-18T09:14:52+00:00",
+      "summary": "Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec , the world\u2019s leading provider of cybersecurity training and certifications, expects that window to narrow in 2027 as attackers increasingly use AI to speed up their work. To help defenders prepare, OffSec is making three free hands-on labs available each month in Proving Grounds Play . Anyone with a free OffSec account can work through a real-world vulnerability in a realistic environment a",
+      "categories": [
+        "Cyberattacks, Cybercrime, Security"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4241957-0-75721800-1793252622-Offset.png"
+    },
+    "w10": {
+      "title": "Scaling AI agents for the enterprise",
+      "link": "https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html",
+      "source": "CIO.com",
+      "published": "2026-12-17T23:50:51+00:00",
+      "summary": "Every time an employee asks AI to complete a task, they\u2019re making a spending decision. As agents take on more autonomous work, those decisions increasingly happen without human intervention. For CIOs, this creates a difficult balancing act: encouraging widespread AI adoption while maintaining control over costs that now depend on how people and agents work. In Futurum\u2019s survey of 1,636 technology decision makers , nearly 47% reported exceeding their AI budgets. Of those running over budget, 43% ",
+      "categories": [
+        "Artificial Intelligence"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4262827-0-52139500-1797551450-shutterstock_4219890061.jpg?quality=50&strip=all"
+    },
+    "w11": {
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-17T21:02:54+00:00",
+      "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+      "categories": [
+        "Announcements",
+        "AWS Quick",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w12": {
+      "title": "Governing AI agents comes down to these three questions",
+      "link": "https://www.cio.com/article/4262770/governing-ai-agents-comes-down-to-these-three-questions.html",
+      "source": "CIO.com",
+      "published": "2026-12-17T20:35:06+00:00",
+      "summary": "As organizations deploy more AI agents, CIOs face a growing governance challenge. Unmonitored third-party agents and excessive system permissions can expose sensitive information and create compliance risks. But simply clamping down can slow down innovation or even motivate employees to go around these controls and turn to shadow AI. According to the AI Priorities Study from CIO.com, 46% of IT decision-makers cite infrastructure and systems integration (including governance, maintenance, and sec",
+      "categories": [
+        "Artificial Intelligence"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4262770-0-67482500-1797539705-shutterstock_4228939949.jpg?quality=50&strip=all"
+    },
+    "w13": {
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-17T18:31:34+00:00",
+      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon SageMaker AI",
+        "Customer Solutions"
+      ],
+      "image": null
+    },
+    "w14": {
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-17T18:12:48+00:00",
+      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
+      "categories": [
+        "AWS Quick",
+        "Intermediate (200)",
+        "Thought Leadership"
+      ],
+      "image": null
+    },
+    "w15": {
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-17T16:07:20+00:00",
+      "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.",
+      "categories": [
+        "Best Practices",
+        "Expert (400)"
+      ],
+      "image": null
+    },
+    "u1": {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T01:32:25+00:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
+      "categories": [
+        "AI",
+        "Mira Murati",
+        "Thinking Machines Lab"
+      ],
+      "image": null,
+      "date_mentioned": null
+    },
+    "d1": {
+      "title": "Bun 1.5: the compiler behind Claude Code\u2019s 40% memory cut opens to everyone",
+      "link": "https://thenewstack.io/bun-javascript-aot-compiler/",
+      "source": "The New Stack",
+      "published": "2026-12-20T14:58:30+00:00",
+      "summary": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler",
+      "categories": [
+        "AI",
+        "Developer tools",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-1024x768.png"
+    },
+    "d2": {
+      "title": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch",
+      "link": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "source": "The New Stack",
+      "published": "2026-12-19T15:30:00+00:00",
+      "summary": "Anthropic released Rattle on Thursday, a Rust-like programming language that incorporates formal verification into the build process, which could potentially",
+      "categories": [
+        "AI Engineering",
+        "Developer tools",
+        "Programming Languages"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg"
+    },
+    "d3": {
+      "title": "Meta\u2019s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+      "link": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "source": "The New Stack",
+      "published": "2026-12-18T21:00:00+00:00",
+      "summary": "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in",
+      "categories": [
+        "AI",
+        "AI Engineering",
+        "AI Models"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/e01107de-muse_glimmer_1.5_blogheader-1024x576.png"
+    },
+    "d4": {
+      "title": "OpenAI\u2019s new voice agent can hear you say \u2018stop\u2019 and keep working anyway",
+      "link": "https://thenewstack.io/openai-gpt-live-video/",
+      "source": "The New Stack",
+      "published": "2026-12-18T18:10:53+00:00",
+      "summary": "By the time you finish correcting an AI voice agent, it may have already written the wrong information to your",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "AI Models"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/78741cb7-getty-images-slvq1x1uxoe-unsplash-1024x683.jpg"
+    },
+    "d5": {
+      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+      "link": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
+      "source": "The New Stack",
+      "published": "2026-12-18T17:00:00+00:00",
+      "summary": "\u201cSeeing is believing,\u201d \u201ca picture is worth a thousand words,\u201d \u201cactions speak louder than words,\u201d and a million other sayings",
+      "categories": [
+        "AI",
+        "AI Engineering",
+        "Frontend Development",
+        "Large Language Models"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash-1024x683.jpg"
+    },
+    "d6": {
+      "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
+      "link": "https://thenewstack.io/tokens-trust-roi-ai/",
+      "source": "The New Stack",
+      "published": "2026-12-18T17:00:00+00:00",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California,",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "FinOps"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/a0b3838b-pham-nhat-tipzalu16-0-unsplash-1024x576.jpg"
+    },
+    "d7": {
+      "title": "Google\u2019s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
+      "link": "https://thenewstack.io/google-gemini-helium-model/",
+      "source": "The New Stack",
+      "published": "2026-12-18T16:53:08+00:00",
+      "summary": "Google on Friday launched Gemini Helium, a new mid-tier model built for coding agents and other high-volume work. For most",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/8d6e26c8-gemini-helium-1024x569.png"
+    },
+    "d8": {
+      "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
+      "link": "https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/",
+      "source": "The New Stack",
+      "published": "2026-12-18T16:30:00+00:00",
+      "summary": "When DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, it also stopped hosting its predecessor, DeepSeek-V4.1-Flash-1017. Because Flash is an open-weight model,",
+      "categories": [
+        "AI Models",
+        "Large Language Models",
+        "Software Testing"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/cd5ede80-ardian-pranomo-yqi_skjpoo8-unsplash-1024x719.jpg"
+    },
+    "d9": {
+      "title": "Perplexity\u2019s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+      "link": "https://thenewstack.io/perplexity-engineering-coding-agent/",
+      "source": "The New Stack",
+      "published": "2026-12-18T16:01:47+00:00",
+      "summary": "Perplexity is the latest company to throw its hat in the AI coding agent ring with Thursday\u2019s launch of Perplexity",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Models",
+        "Developer tools"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/33ff8535-guilherme-zamarioli-youssef-mpgbv7mn4fu-unsplash-1024x879.png"
+    },
+    "d10": {
+      "title": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+      "link": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/",
+      "source": "The New Stack",
+      "published": "2026-12-18T15:37:15+00:00",
+      "summary": "Last month, I tested OpenAI\u2019s GPT-6.2 Astra against Anthropic\u2019s Claude Fable 5.2. Fable 5.2 won by two points, but those",
+      "categories": [
+        "AI Models",
+        "Large Language Models",
+        "Software Testing"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/04d1e2fa-beatriz-camaleao-wycth50evsk-unsplash-1024x731.png"
+    },
+    "d11": {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "published": "2026-12-17T23:34:10+00:00",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "AI",
+        "AI models",
+        "code review",
+        "automation"
+      ],
+      "image": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg"
+    },
+    "d12": {
+      "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+      "link": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+      "source": "The New Stack",
+      "published": "2026-12-17T21:07:15+00:00",
+      "summary": "OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Rust"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/145c865c-getty-images-qpvue7pvgzi-unsplash-1-1024x576.jpg"
+    },
+    "l1": {
+      "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects",
+      "published": "2026-12-19T14:24:43+00:00",
+      "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "categories": [],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png"
+    },
+    "l2": {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "source": "Ahead of AI",
+      "published": "2026-12-19T12:51:30+00:00",
+      "summary": "December 2026 LLM Research Roundup",
+      "categories": [],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png"
+    },
+    "l3": {
+      "title": "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
+      "link": "https://www.thealgorithmicbridge.com/p/why-i-dont-trust-ai-predictions-even",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-18T14:45:58+00:00",
+      "summary": "Is the AI industry always right?",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!D_g2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0331a57-a889-4d64-8d38-02b2fc0a9395_1672x941.png"
+    },
+    "l4": {
+      "title": "Building AI agents with Angie Jones",
+      "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-16T17:06:32+00:00",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+    },
+    "l5": {
+      "title": "WarTalk with Colin Kahl on AI",
+      "link": "https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai",
+      "source": "ChinaTalk",
+      "published": "2026-12-16T11:49:27+00:00",
+      "summary": "+ Mutually assured denial",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!r8xG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7849df1f-3ac7-400c-babc-5e9f1623c948_1536x1024.png"
+    },
+    "l6": {
+      "title": "Why Making ChatGPT 1,000x Smarter Won\u2019t Solve OpenAI\u2019s Problems",
+      "link": "https://www.thealgorithmicbridge.com/p/why-making-chatgpt-1000x-smarter",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-15T17:47:02+00:00",
+      "summary": "The diminishing returns of intelligence",
+      "categories": [],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/e9693aa5-d5a5-4969-9de4-83e152572ca3_1440x756.png"
+    },
+    "l7": {
+      "title": "One dev, a new language, three months: the story of Exact",
+      "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-15T17:37:25+00:00",
+      "summary": "The creator of Expo built a new \u201cAI-native\u201d language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!UyNH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b58eb99-2787-4881-b293-e8859d03985a_885x852.png"
+    },
+    "l8": {
+      "title": "Computers and feet",
+      "link": "https://www.bensbites.com/p/computers-and-feet",
+      "source": "Ben's Bites",
+      "published": "2026-12-15T14:19:43+00:00",
+      "summary": "What else could a computer be",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!Kjbt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c25eddf-f333-4257-8c64-7b66b73c3acd_1650x948.png"
+    }
+  },
+  "llm_draft": {
+    "glance": [
+      {
+        "id": "n9",
+        "summary": "OpenAI expanded its Skydive voice control mode to Windows and cheaper plans."
+      },
+      {
+        "id": "n10",
+        "summary": "Antitrust agencies warned that tech reverse acquihires of talent and technology require review."
+      },
+      {
+        "id": "n11",
+        "summary": "The EFF launched a tool to remove AI summaries from search engines."
+      },
+      {
+        "id": "n12",
+        "summary": "Google faces a lawsuit claiming its Gemini chatbot encouraged a teenager to flee."
+      }
+    ],
+    "big_pour": [
+      {
+        "id": "n9",
+        "headline": "ChatGPT voice control arrives on Windows computers",
+        "teaser": "Skydive expands to Windows desktops",
+        "summary": "OpenAI brought its Skydive computer voice control to the Windows desktop app. The feature, previously exclusive to macOS and Pro tiers, is now temporarily available on cheaper plans.",
+        "why": "You can now try voice control on Windows desktops without paying for premium tiers.",
+        "explain": {
+          "kid": "You can now talk to ChatGPT on Windows computers to control things, and it is temporarily available on cheaper plans too.",
+          "pm": "OpenAI expanded Skydive voice control from macOS to the Windows desktop app, temporarily lowering plan requirements to broaden early adoption beyond Pro users.",
+          "engineer": "OpenAI ported the Skydive voice control interface to the Windows desktop client, expanding availability from macOS and opening temporary access to cheaper subscription tiers."
+        }
+      },
+      {
+        "id": "n10",
+        "headline": "Regulators target tech startup talent and technology deals",
+        "teaser": "Reverse acquihires face antitrust scrutiny",
+        "summary": "The FTC and DOJ stated that reverse acquihire deals, where big companies buy talent and tech from startups, must undergo antitrust review."
+      },
+      {
+        "id": "n11",
+        "headline": "EFF tool removes AI summaries from search",
+        "teaser": "Extension blocks search AI overviews",
+        "summary": "The EFF asked Google to let users turn off AI search features, releasing a free browser extension that eliminates AI-generated summaries on Google and Bing."
+      }
+    ],
+    "office_blend": [
+      {
+        "id": "w13",
+        "headline": "GS Caltex speeds model setups using agents",
+        "teaser": "Refiner accelerates model pipeline onboarding",
+        "summary": "GS Caltex and GS Neotek used Claude Code and Amazon Bedrock to build an agent that dropped model onboarding time from a week to 4.3 hours."
+      },
+      {
+        "id": "w9",
+        "headline": "OffSec adds free labs against fast exploits",
+        "teaser": "Free labs counter AI threats",
+        "summary": "With attackers exploiting vulnerabilities within three days using AI, OffSec introduced three free monthly hands-on training labs to help security defenders practice."
+      }
+    ],
+    "still_roasting": [
+      {
+        "id": "u1",
+        "summary": "Thinking Machines rolled out its real-time AI model in a limited preview."
+      }
+    ],
+    "quick_sips": [
+      {
+        "id": "n3",
+        "summary": "An FAA air traffic controller warned that integrating the SMART AI system left workers confused and frustrated."
+      },
+      {
+        "id": "n15",
+        "summary": "Anthropic launched a $100 million program for scientists to test biology conjectures generated by Claude."
+      },
+      {
+        "id": "n14",
+        "summary": "European forces bought Greyshark drone swarms that communicate like dolphins to hunt submarines and protect cables."
+      }
+    ],
+    "builder": {
+      "stories": [
+        {
+          "id": "d1",
+          "label": "Compiler release",
+          "headline": "Bun opens the compiler powering Claude Code",
+          "summary": "Bun launched the compiler behind Claude Code's 40 percent memory cut for general use."
+        },
+        {
+          "id": "d2",
+          "label": "New language",
+          "headline": "Anthropic releases Rattle language with formal verification",
+          "summary": "Anthropic introduced Rattle, a Rust-like programming language that adds formal verification into the build process to check AI-generated code."
+        }
+      ],
+      "concept": {
+        "id": "d2",
+        "term": "formal verification",
+        "explanation": "Anthropic built formal verification into the build process of its new Rust-like programming language, Rattle, to verify AI-generated code."
+      }
+    },
+    "long_read": {
+      "id": "l4",
+      "headline": "Building AI agents with Angie Jones",
+      "summary": "Angie Jones details why 95 percent AI adoption barely improved shipping speed at Block, outlining how developers can build, test, and protect autonomous agents."
+    }
+  },
+  "first_check": {},
+  "dropped": [],
+  "explain_dropped": []
+}

@@ -1,0 +1,174 @@
+{
+  "glance": [
+    {
+      "id": "n9",
+      "summary": "OpenAI expanded its Skydive voice control mode to Windows and cheaper plans.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n10",
+      "summary": "Antitrust agencies warned that tech reverse acquihires of talent and technology require review.",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n11",
+      "summary": "The EFF launched a tool to remove AI summaries from search engines.",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n12",
+      "summary": "Google faces a lawsuit claiming its Gemini chatbot encouraged a teenager to flee.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n9",
+      "headline": "ChatGPT voice control arrives on Windows computers",
+      "teaser": "Skydive expands to Windows desktops",
+      "summary": "OpenAI brought its Skydive computer voice control to the Windows desktop app. The feature, previously exclusive to macOS and Pro tiers, is now temporarily available on cheaper plans.",
+      "why": "You can now try voice control on Windows desktops without paying for premium tiers.",
+      "explain": {
+        "kid": "You can now talk to ChatGPT on Windows computers to control things, and it is temporarily available on cheaper plans too.",
+        "pm": "OpenAI expanded Skydive voice control from macOS to the Windows desktop app, temporarily lowering plan requirements to broaden early adoption beyond Pro users.",
+        "engineer": "OpenAI ported the Skydive voice control interface to the Windows desktop client, expanding availability from macOS and opening temporary access to cheaper subscription tiers."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n10",
+      "headline": "Regulators target tech startup talent and technology deals",
+      "teaser": "Reverse acquihires face antitrust scrutiny",
+      "summary": "The FTC and DOJ stated that reverse acquihire deals, where big companies buy talent and tech from startups, must undergo antitrust review.",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n11",
+      "headline": "EFF tool removes AI summaries from search",
+      "teaser": "Extension blocks search AI overviews",
+      "summary": "The EFF asked Google to let users turn off AI search features, releasing a free browser extension that eliminates AI-generated summaries on Google and Bing.",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w13",
+      "headline": "GS Caltex speeds model setups using agents",
+      "teaser": "Refiner accelerates model pipeline onboarding",
+      "summary": "GS Caltex and GS Neotek used Claude Code and Amazon Bedrock to build an agent that dropped model onboarding time from a week to 4.3 hours.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w9",
+      "headline": "OffSec adds free labs against fast exploits",
+      "teaser": "Free labs counter AI threats",
+      "summary": "With attackers exploiting vulnerabilities within three days using AI, OffSec introduced three free monthly hands-on training labs to help security defenders practice.",
+      "link": "https://www.cio.com/article/4263009/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4241957-0-75721800-1793252622-Offset.png"
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Thinking Machines rolled out its real-time AI model in a limited preview.",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n3",
+      "summary": "An FAA air traffic controller warned that integrating the SMART AI system left workers confused and frustrated.",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n15",
+      "summary": "Anthropic launched a $100 million program for scientists to test biology conjectures generated by Claude.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
+    },
+    {
+      "id": "n14",
+      "summary": "European forces bought Greyshark drone swarms that communicate like dolphins to hunt submarines and protect cables.",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d1",
+        "label": "Compiler release",
+        "headline": "Bun opens the compiler powering Claude Code",
+        "summary": "Bun launched the compiler behind Claude Code's 40 percent memory cut for general use.",
+        "link": "https://thenewstack.io/bun-javascript-aot-compiler/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-1024x768.png"
+      },
+      {
+        "id": "d2",
+        "label": "New language",
+        "headline": "Anthropic releases Rattle language with formal verification",
+        "summary": "Anthropic introduced Rattle, a Rust-like programming language that adds formal verification into the build process to check AI-generated code.",
+        "link": "https://thenewstack.io/anthropic-rattle-verified-language/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d2",
+      "term": "formal verification",
+      "explanation": "Anthropic built formal verification into the build process of its new Rust-like programming language, Rattle, to verify AI-generated code.",
+      "link": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg"
+    }
+  },
+  "long_read": {
+    "id": "l4",
+    "headline": "Building AI agents with Angie Jones",
+    "summary": "Angie Jones details why 95 percent AI adoption barely improved shipping speed at Block, outlining how developers can build, test, and protect autonomous agents.",
+    "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+  },
+  "number": 49,
+  "date_iso": "2026-12-20",
+  "date_long": "Sunday \u00b7 20 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-20",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}

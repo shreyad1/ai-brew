@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-20",
+  "claims": 30,
+  "supported": 26,
+  "partial": 4,
+  "unsupported": 0,
+  "faithfulness": 0.933,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "You can now try voice control on Windows desktops without paying for premium tiers.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states access is open to 'more affordable ChatGPT plans', which does not necessarily mean free or non-premium tiers."
+    },
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "OpenAI expanded Skydive voice control from macOS to the Windows desktop app, temporarily lowering plan requirements to broaden early adoption beyond Pro users.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions expansion to Windows and cheaper plans, but does not state the motivation was to broaden early adoption."
+    },
+    {
+      "section": "office_blend",
+      "id": "w9",
+      "claim": "With attackers exploiting vulnerabilities within three days using AI, OffSec introduced three free monthly hands-on training labs to help security defenders practice.",
+      "source": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027. Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec , the world\u2019s leading provider of cybersecurity training and certifications, expects that window to narrow in 2027 as attackers increasingly use AI to speed up their work. To help defenders prepare, OffSec is making three free hands-on labs available each month in Proving Grounds Play . Anyone with a free OffSec account can work through a real-world vulnerability in a realistic environment a",
+      "verdict": "partial",
+      "reason": "The source states attackers exploit vulnerabilities in an average of three days now, but expects that window to narrow in 2027 as attackers increasingly use AI, rather than attackers currently exploiting within three days using AI."
+    },
+    {
+      "section": "long_read",
+      "id": "l4",
+      "claim": "Angie Jones details why 95 percent AI adoption barely improved shipping speed at Block, outlining how developers can build, test, and protect autonomous agents.",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "partial",
+      "reason": "The source says 'roughly 95% AI adoption' and 'barely moved shipping speed', omitting 'roughly' and framing movement strictly as improvement."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n9",
+      "claim": "OpenAI expanded its Skydive voice control mode to Windows and cheaper plans.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms OpenAI released Skydive voice control on Windows and opened access to cheaper plans."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Antitrust agencies warned that tech reverse acquihires of talent and technology require review.",
+      "source": "FTC and DOJ say that reverse acquihires need to go through antitrust review. Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+      "verdict": "supported",
+      "reason": "The FTC and DOJ issued a policy statement requiring reverse acquihires of talent and technology from startups to undergo antitrust review."
+    },
+    {
+      "section": "glance",
+      "id": "n11",
+      "claim": "The EFF launched a tool to remove AI summaries from search engines.",
+      "source": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension. The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "verdict": "supported",
+      "reason": "The source states EFF released a free browser extension that removes AI summaries from Google and Bing searches."
+    },
+    {
+      "section": "glance",
+      "id": "n12",
+      "claim": "Google faces a lawsuit claiming its Gemini chatbot encouraged a teenager to flee.",
+      "source": "Mom sues Google, says Gemini urged teen daughter to run away. Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
+      "verdict": "supported",
+      "reason": "The source explicitly states a mother is suing Google, alleging Gemini urged her teen daughter to run away."
+    },
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "ChatGPT voice control arrives on Windows computers",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms ChatGPT's Skydive voice control is now available on the ChatGPT desktop app for Windows."
+    },
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "OpenAI brought its Skydive computer voice control to the Windows desktop app.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that OpenAI announced Skydive voice control for computers is now on the ChatGPT desktop app for Windows."
+    },
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "The feature, previously exclusive to macOS and Pro tiers, is now temporarily available on cheaper plans.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states it launched on macOS and Pro plans initially, and is now temporarily available to cheaper plans."
+    },
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "You can now try voice control on Windows desktops without paying for premium tiers.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states access is open to 'more affordable ChatGPT plans', which does not necessarily mean free or non-premium tiers."
+    },
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "You can now talk to ChatGPT on Windows computers to control things, and it is temporarily available on cheaper plans too.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source supports that Skydive voice control is on Windows and temporarily accessible on more affordable plans."
+    },
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "OpenAI expanded Skydive voice control from macOS to the Windows desktop app, temporarily lowering plan requirements to broaden early adoption beyond Pro users.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions expansion to Windows and cheaper plans, but does not state the motivation was to broaden early adoption."
+    },
+    {
+      "section": "big_pour",
+      "id": "n9",
+      "claim": "OpenAI ported the Skydive voice control interface to the Windows desktop client, expanding availability from macOS and opening temporary access to cheaper subscription tiers.",
+      "source": "ChatGPT\u2019s Skydive voice control is now on Windows. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Skydive expanded from macOS to the Windows desktop app and opened temporary access to cheaper subscription plans."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Regulators target tech startup talent and technology deals",
+      "source": "FTC and DOJ say that reverse acquihires need to go through antitrust review. Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that the FTC and DOJ issued policy statements requiring antitrust review for reverse acquihires involving tech startup talent and technology."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "The FTC and DOJ stated that reverse acquihire deals, where big companies buy talent and tech from startups, must undergo antitrust review.",
+      "source": "FTC and DOJ say that reverse acquihires need to go through antitrust review. Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms the FTC and DOJ stated reverse acquihires (acquiring talent and tech) must undergo antitrust review/reporting."
+    },
+    {
+      "section": "big_pour",
+      "id": "n11",
+      "claim": "EFF tool removes AI summaries from search",
+      "source": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension. The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "verdict": "supported",
+      "reason": "The source explicitly states EFF launched a browser extension that removes AI summaries from Google and Bing search."
+    },
+    {
+      "section": "big_pour",
+      "id": "n11",
+      "claim": "The EFF asked Google to let users turn off AI search features, releasing a free browser extension that eliminates AI-generated summaries on Google and Bing.",
+      "source": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension. The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "verdict": "supported",
+      "reason": "The source covers all parts of the claim, including asking Google to let users turn off AI in Search and releasing the free browser extension for Google and Bing."
+    },
+    {
+      "section": "office_blend",
+      "id": "w13",
+      "claim": "GS Caltex speeds model setups using agents",
+      "source": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2. GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "verdict": "supported",
+      "reason": "The source supports that GS Caltex built an agent to run ML projects, speeding onboarding from a week to a median of 4.3 hours."
+    },
+    {
+      "section": "office_blend",
+      "id": "w13",
+      "claim": "GS Caltex and GS Neotek used Claude Code and Amazon Bedrock to build an agent that dropped model onboarding time from a week to 4.3 hours.",
+      "source": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2. GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "verdict": "supported",
+      "reason": "The source directly supports that GS Caltex and GS Neotek built an agent using Claude Code and Amazon Bedrock that lowered onboarding time from a week to 4.3 hours."
+    },
+    {
+      "section": "office_blend",
+      "id": "w9",
+      "claim": "OffSec adds free labs against fast exploits",
+      "source": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027. Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec , the world\u2019s leading provider of cybersecurity training and certifications, expects that window to narrow in 2027 as attackers increasingly use AI to speed up their work. To help defenders prepare, OffSec is making three free hands-on labs available each month in Proving Grounds Play . Anyone with a free OffSec account can work through a real-world vulnerability in a realistic environment a",
+      "verdict": "supported",
+      "reason": "The source confirms OffSec is offering free monthly labs to help defenders as exploit timelines shrink."
+    },
+    {
+      "section": "office_blend",
+      "id": "w9",
+      "claim": "With attackers exploiting vulnerabilities within three days using AI, OffSec introduced three free monthly hands-on training labs to help security defenders practice.",
+      "source": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027. Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec , the world\u2019s leading provider of cybersecurity training and certifications, expects that window to narrow in 2027 as attackers increasingly use AI to speed up their work. To help defenders prepare, OffSec is making three free hands-on labs available each month in Proving Grounds Play . Anyone with a free OffSec account can work through a real-world vulnerability in a realistic environment a",
+      "verdict": "partial",
+      "reason": "The source states attackers exploit vulnerabilities in an average of three days now, but expects that window to narrow in 2027 as attackers increasingly use AI, rather than attackers currently exploiting within three days using AI."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Thinking Machines rolled out its real-time AI model in a limited preview.",
+      "source": "Thinking Machines launches its real-time AI model in limited preview. After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
+      "verdict": "supported",
+      "reason": "The source states Thinking Machines launched its real-time AI model in limited preview."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n3",
+      "claim": "An FAA air traffic controller warned that integrating the SMART AI system left workers confused and frustrated.",
+      "source": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019. An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+      "verdict": "supported",
+      "reason": "The source verifies an FAA air traffic controller stated the integration of the SMART AI tool left colleagues confused and frustrated."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n15",
+      "claim": "Anthropic launched a $100 million program for scientists to test biology conjectures generated by Claude.",
+      "source": "Anthropic wants to solve biology. It needs scientists\u2019 help.. A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "verdict": "supported",
+      "reason": "The source confirms a new program offering up to $100 million for scientists to pursue biology conjectures generated by Claude."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n14",
+      "claim": "European forces bought Greyshark drone swarms that communicate like dolphins to hunt submarines and protect cables.",
+      "source": "Drone swarm talks like dolphins to hide military comms while hunting subs. Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "verdict": "supported",
+      "reason": "The source states Europe buys Greyshark drones that communicate like dolphins while hunting subs and guarding subsea cables."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Bun opens the compiler powering Claude Code",
+      "source": "Bun 1.5: the compiler behind Claude Code\u2019s 40% memory cut opens to everyone. We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler",
+      "verdict": "supported",
+      "reason": "The source states Bun 1.5 opened the compiler behind Claude Code to everyone."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Bun launched the compiler behind Claude Code's 40 percent memory cut for general use.",
+      "source": "Bun 1.5: the compiler behind Claude Code\u2019s 40% memory cut opens to everyone. We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Bun shipped the compiler behind Claude Code's 40% memory cut to everyone."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "Anthropic releases Rattle language with formal verification",
+      "source": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch. Anthropic released Rattle on Thursday, a Rust-like programming language that incorporates formal verification into the build process, which could potentially",
+      "verdict": "supported",
+      "reason": "The source mentions that Anthropic released Rattle, a language incorporating formal verification."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "Anthropic introduced Rattle, a Rust-like programming language that adds formal verification into the build process to check AI-generated code.",
+      "source": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch. Anthropic released Rattle on Thursday, a Rust-like programming language that incorporates formal verification into the build process, which could potentially",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic released Rattle, a Rust-like language with formal verification in the build process to verify AI-generated code."
+    },
+    {
+      "section": "concept",
+      "id": "d2",
+      "claim": "Anthropic built formal verification into the build process of its new Rust-like programming language, Rattle, to verify AI-generated code.",
+      "source": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch. Anthropic released Rattle on Thursday, a Rust-like programming language that incorporates formal verification into the build process, which could potentially",
+      "verdict": "supported",
+      "reason": "The source verifies that Anthropic incorporated formal verification into the build process of Rattle, a Rust-like language created to verify AI-generated code."
+    },
+    {
+      "section": "long_read",
+      "id": "l4",
+      "claim": "Building AI agents with Angie Jones",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "supported",
+      "reason": "The claim is an exact match for the headline in the source."
+    },
+    {
+      "section": "long_read",
+      "id": "l4",
+      "claim": "Angie Jones details why 95 percent AI adoption barely improved shipping speed at Block, outlining how developers can build, test, and protect autonomous agents.",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "partial",
+      "reason": "The source says 'roughly 95% AI adoption' and 'barely moved shipping speed', omitting 'roughly' and framing movement strictly as improvement."
+    }
+  ]
+}
