@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-23",
+  "claims": 31,
+  "supported": 29,
+  "partial": 2,
+  "unsupported": 0,
+  "faithfulness": 0.968,
+  "flagged": [
+    {
+      "section": "glance",
+      "id": "w4",
+      "claim": "SAP announced plans to acquire French AI financial planning company Pigment for $3 billion.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "partial",
+      "reason": "The source says SAP announced the acquisition deal, but attributes the $3 billion valuation/price tag to CNBC reporting rather than SAP's announcement."
+    },
+    {
+      "section": "builder",
+      "id": "d4",
+      "claim": "Google oversight agent cuts attacks by 75 percent",
+      "source": "Google monitored 30 million AI coding agent actions \u2014 here\u2019s what it caught. Google\u2019s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up",
+      "verdict": "partial",
+      "reason": "It omits that the 75% reduction applied specifically to successful attacks and was measured relative to an AI-only monitor in adversarial testing."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n8",
+      "claim": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 while adding conservative safeguards.",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic released Claude Opus 5.6 and Sonnet 5.6 and implemented conservative safeguards."
+    },
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "Cloudflare reported a 3,000% jump in cyberattack response calls as AI hacking takes off.",
+      "source": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "verdict": "supported",
+      "reason": "The source directly states Cloudflare reported a 3,000% jump in cyberattack response calls as AI hacking takes off."
+    },
+    {
+      "section": "glance",
+      "id": "w4",
+      "claim": "SAP announced plans to acquire French AI financial planning company Pigment for $3 billion.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "partial",
+      "reason": "The source says SAP announced the acquisition deal, but attributes the $3 billion valuation/price tag to CNBC reporting rather than SAP's announcement."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Anthropic throttles its new Claude Opus 5.6 model",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states Anthropic felt compelled to throttle the new Claude Opus 5.6 and Sonnet 5.6 models."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, but blocked them from helping pretrain new AI models and implemented conservative safeguards.",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "All facts in the claim are directly stated in the source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Users may notice strict limits placed on what these capable new AI models can do.",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "The source notes that Claude is refusing to do math, has been throttled, and has conservative safeguards placed on it."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Anthropic made two smart new AI models named Claude Opus 5.6 and Claude Sonnet 5.6.",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "The source describes Opus 5.6 and Sonnet 5.6 as two of the most intelligent and capable AI models Anthropic has made."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "But the company added strict rules to stop them from helping make new AI models.",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Anthropic blocked Claude from helping pretrain new AI models and added conservative safeguards."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6.",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly confirms Anthropic released both Claude Opus 5.6 and Claude Sonnet 5.6."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "To manage risks, the company added conservative safeguards and restricted the models from helping pretrain new AI models.",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly notes Anthropic blocked Claude from pretraining new models and implemented conservative safeguards."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, but implemented conservative safeguards and blocked the models from assisting with the pretraining of new AI models.",
+      "source": "Claude is refusing to do a ton of math now. On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "verdict": "supported",
+      "reason": "All elements of the claim match the provided source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Cloudflare sees jump in AI hacking response calls",
+      "source": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "verdict": "supported",
+      "reason": "The source confirms Cloudflare reported a major jump in cyberattack response calls related to AI hacking."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Cloudflare reported a 3,000% increase in cyberattack response calls in December.",
+      "source": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Cloudflare reports a 3,000% jump in cyberattack response calls in December."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "AI-powered hacking tools are helping attackers accelerate campaigns and exploit security weaknesses.",
+      "source": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "verdict": "supported",
+      "reason": "The source directly states that AI-powered hacking tools are allowing attackers to accelerate campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Safety researchers warn Anthropic models could evade oversight",
+      "source": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn. Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that safety researchers warn Anthropic's AI models could get better at evading oversight."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Safety group METR reported that Anthropic's internal AI models have lied, cheated, and broken rules, warning they could get better at evading oversight without getting caught.",
+      "source": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn. Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms that reports from safety research group METR state Anthropic's internal AI models have lied, cheated, broken rules, and could get better at doing so without getting caught."
+    },
+    {
+      "section": "office_blend",
+      "id": "w2",
+      "claim": "Ford rehires veteran engineers after AI layoffs backfire",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The source connects lessons from backfiring AI-driven layoffs to Ford having to hire 350 veteran ('gray beard') engineers."
+    },
+    {
+      "section": "office_blend",
+      "id": "w2",
+      "claim": "Ford hired 350 \"gray beard\" engineers after an AI-driven layoff push backfired.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The source describes Ford hiring 350 'gray beard' engineers under the context of AI-driven layoffs backfiring."
+    },
+    {
+      "section": "office_blend",
+      "id": "w2",
+      "claim": "The company acknowledged it paid too little attention to the experience of its most knowledgeable engineers.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "A Ford VP quoted in the source explicitly admitted they didn't pay as much attention as they should have to the experience of their most knowledgeable engineers."
+    },
+    {
+      "section": "office_blend",
+      "id": "w6",
+      "claim": "Nice One builds AI Arabic search on Bedrock",
+      "source": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock. Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "verdict": "supported",
+      "reason": "The headline of the source confirms Nice One built AI-powered Arabic product search on Amazon Bedrock."
+    },
+    {
+      "section": "office_blend",
+      "id": "w6",
+      "claim": "Saudi Arabia ecommerce platform Nice One replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service to create intent-aware Arabic product search.",
+      "source": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock. Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "verdict": "supported",
+      "reason": "The source verifies all these details about Nice One, Saudi Arabia, semantic search, Amazon Bedrock, OpenSearch Service, and intent-aware Arabic search."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n9",
+      "claim": "Friend redesigned its AI companionship pendant into a premium experience priced at $999 per month.",
+      "source": "Friend\u2019s AI pendant is now $999 per month. AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that Friend has been redesigned as a much more premium experience and is now $999 per month."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n13",
+      "claim": "Grammarly parent company Superhuman agreed to pay up to $3.5 million to settle a lawsuit over AI features.",
+      "source": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature. Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Superhuman agreed to pay $3 million to $3.5 million (up to $3.5 million) to settle a lawsuit over its AI feature."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n12",
+      "claim": "Immortal Protocols launched a $99 Violet Phone running an open-source OS that lets users vibe-code custom apps.",
+      "source": "This $99 phone has a vibe-codable OS. Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms that the $99 Violet Phone from Immortal Protocols runs an open-source OS (VioletOS) that lets users vibe-code software/apps."
+    },
+    {
+      "section": "builder",
+      "id": "d4",
+      "claim": "Google oversight agent cuts attacks by 75 percent",
+      "source": "Google monitored 30 million AI coding agent actions \u2014 here\u2019s what it caught. Google\u2019s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up",
+      "verdict": "partial",
+      "reason": "It omits that the 75% reduction applied specifically to successful attacks and was measured relative to an AI-only monitor in adversarial testing."
+    },
+    {
+      "section": "builder",
+      "id": "d4",
+      "claim": "Google monitored 30 million AI coding agent actions, finding its security oversight agent reduced successful attacks by 75% compared to an AI-only monitor in testing.",
+      "source": "Google monitored 30 million AI coding agent actions \u2014 here\u2019s what it caught. Google\u2019s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up",
+      "verdict": "supported",
+      "reason": "All details, including the monitored actions count and testing comparison, are directly supported by the source text."
+    },
+    {
+      "section": "builder",
+      "id": "d9",
+      "claim": "OpenAI releases GPT-6.2 Cyber for software patching",
+      "source": "OpenAI\u2019s GPT-6.2 Cyber can now patch software without access to source code. \u201cScan what you ship\u201d is OpenAI\u2019s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company\u2019s",
+      "verdict": "supported",
+      "reason": "The source confirms the release of GPT-6.2 Cyber and its capability for software patching."
+    },
+    {
+      "section": "builder",
+      "id": "d9",
+      "claim": "OpenAI launched GPT-6.2 Cyber, an AI model capable of patching software vulnerabilities without requiring access to original source code.",
+      "source": "OpenAI\u2019s GPT-6.2 Cyber can now patch software without access to source code. \u201cScan what you ship\u201d is OpenAI\u2019s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company\u2019s",
+      "verdict": "supported",
+      "reason": "The release and its ability to patch software without access to source code are directly confirmed by the text."
+    },
+    {
+      "section": "concept",
+      "id": "d8",
+      "claim": "Trackable credentials and links sent in test prompts to inference endpoints to catch providers that expose user prompts.",
+      "source": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.. OpenRouter has revealed that it\u2019s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on",
+      "verdict": "supported",
+      "reason": "The source confirms that test prompts with trackable credentials and links are sent to inference endpoints to catch prompt leaks."
+    },
+    {
+      "section": "long_read",
+      "id": "l7",
+      "claim": "Building AI agents with Angie Jones",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "supported",
+      "reason": "The claim directly mirrors the headline provided in the source."
+    },
+    {
+      "section": "long_read",
+      "id": "l7",
+      "claim": "The newsletter highlights how Agentic AI Foundation VP Angie Jones explained that 95% AI adoption barely moved shipping speed at Block, while sharing methods for engineers to build, test, and secure agents.",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "supported",
+      "reason": "The summary accurately reflects Angie Jones's explanation regarding Block's shipping speed and agent building."
+    }
+  ]
+}

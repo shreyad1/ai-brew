@@ -1,0 +1,742 @@
+{
+  "generated_at": "2026-12-23T12:41:33.045043-06:00",
+  "warnings": [],
+  "failed_feeds": [
+    "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  ],
+  "sources": {
+    "n1": {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T18:30:32+00:00",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "categories": [
+        "AI",
+        "Policy",
+        "law",
+        "uk"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
+    },
+    "n2": {
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of \u201clarge-scale trade war\u201d",
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T17:22:03+00:00",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "categories": [
+        "AI",
+        "Policy",
+        "AI chips",
+        "Donald Trump",
+        "export curbs",
+        "rare earths",
+        "us-china trade war"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
+    },
+    "n3": {
+      "title": "See the data behind our investigation of deaths at the border",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of\u2026",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "border towers"
+      ],
+      "image": null
+    },
+    "n4": {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy. Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the\u2026",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "border towers",
+        "Features and Investigations"
+      ],
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840"
+    },
+    "n5": {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T16:43:29+00:00",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "categories": [
+        "AI",
+        "Security",
+        "cloudflare",
+        "cyberattacks"
+      ],
+      "image": null
+    },
+    "n6": {
+      "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "published": "2026-12-23T16:07:21+00:00",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [\u2026]",
+      "categories": [
+        "AI",
+        "Anthropic",
+        "News"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n7": {
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T16:01:07+00:00",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "categories": [
+        "AI",
+        "Alondra Nelson",
+        "policy",
+        "regulation"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    "n8": {
+      "title": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "published": "2026-12-23T15:13:22+00:00",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "categories": [
+        "AI",
+        "Anthropic",
+        "Report",
+        "Science"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n9": {
+      "title": "Friend\u2019s AI pendant is now $999 per month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "published": "2026-12-23T14:03:21+00:00",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [\u2026]",
+      "categories": [
+        "AI",
+        "Gadgets",
+        "News"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n10": {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge",
+      "published": "2026-12-23T12:30:00+00:00",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [\u2026]",
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Meta",
+        "Privacy",
+        "Report",
+        "Tech",
+        "Wearable"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n11": {
+      "title": "No human in the loop",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "source": "The Verge",
+      "published": "2026-12-23T12:00:00+00:00",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [\u2026]",
+      "categories": [
+        "AI",
+        "Features"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n12": {
+      "title": "This $99 phone has a vibe-codable OS",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "source": "The Verge",
+      "published": "2026-12-23T10:39:56+00:00",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [\u2026]",
+      "categories": [
+        "AI",
+        "Gadgets",
+        "Mobile",
+        "News",
+        "Phones",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n13": {
+      "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "published": "2026-12-22T22:54:35+00:00",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [\u2026]",
+      "categories": [
+        "AI",
+        "News",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n14": {
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "published": "2026-12-22T20:43:51+00:00",
+      "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise.",
+      "categories": [
+        "AI"
+      ],
+      "image": null
+    },
+    "n15": {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "published": "2026-12-22T19:43:10+00:00",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [\u2026]",
+      "categories": [
+        "AI",
+        "OpenAI",
+        "xAI"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "w1": {
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-23T16:21:50+00:00",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "categories": [
+        "Announcements",
+        "AWS Quick",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w2": {
+      "title": "Lessons learned when AI-driven layoffs backfire",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "source": "CIO.com",
+      "published": "2026-12-23T10:02:36+00:00",
+      "summary": "In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "categories": [
+        "Artificial Intelligence, C-Suite, Careers, CIO, Emerging Technology, Employee Experience, IT Leadership, IT Management, IT Strategy, Staff Management"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261671-0-16325900-1798020155-shutterstock_2467133239.jpg?quality=50&strip=all"
+    },
+    "w3": {
+      "title": "6 IT jobs earning more in 2027",
+      "link": "https://www.cio.com/article/4259616/6-tech-jobs-earning-the-most-in-2027.html",
+      "source": "CIO.com",
+      "published": "2026-12-23T10:01:57+00:00",
+      "summary": "The Robert Half 2027 Salary Guide reports that technology and IT salaries are becoming increasingly competitive as organizations look to hire professionals with specialized skills in data, AI, cybersecurity, and cloud modernization. Many companies have realized AI plans and now look for talent to oversee, maintain, and manage automation. Tech leaders were asked of their hiring plans for 2027, and 72% said they\u2019re expecting to make more competitive offers, while 65% said they\u2019re offering salaries",
+      "categories": [
+        "Careers, Industry, IT Skills and Training, Markets, Roles, Technology Industry"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4259616-0-38445000-1798020116-shutterstock_591060992-100938846-orig-100943918-orig.jpg?quality=50&strip=all"
+    },
+    "w4": {
+      "title": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019",
+      "link": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
+      "source": "CIO.com",
+      "published": "2026-12-23T01:53:13+00:00",
+      "summary": "SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "categories": [
+        "Artificial Intelligence, Mergers and Acquisitions, SAP, Vendors and Providers"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4239657-0-44049400-1792755521-shutterstock_editorial_1347234716.jpg?quality=50&strip=all"
+    },
+    "w5": {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-22T23:26:22+00:00",
+      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "categories": [
+        "Amazon Bedrock AgentCore",
+        "Amazon SageMaker AI",
+        "Customer Solutions",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w6": {
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-22T23:03:22+00:00",
+      "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "categories": [
+        "Amazon Bedrock",
+        "Customer Solutions",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w7": {
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-22T22:45:37+00:00",
+      "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w8": {
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-22T21:40:14+00:00",
+      "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+      "categories": [
+        "Amazon Bedrock AgentCore",
+        "Foundational (100)",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w9": {
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-22T19:42:53+00:00",
+      "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Nova",
+        "Customer Solutions"
+      ],
+      "image": null
+    },
+    "w10": {
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-22T19:38:45+00:00",
+      "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
+      "categories": [
+        "Announcements",
+        "AWS Quick",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w11": {
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-22T16:48:34+00:00",
+      "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+      "categories": [
+        "Amazon Bedrock AgentCore",
+        "Announcements",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w12": {
+      "title": "The AI bill comes due in 2027, and changes everything",
+      "link": "https://www.cio.com/article/4264045/the-ai-bill-comes-due-in-2027-and-changes-everything.html",
+      "source": "CIO.com",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "Investors took aim at AI stocks in recent weeks, and CIOs will put the same scrutiny to AI budgets in 2027. Gartner predicts AI spend will more than double by 2030. But while \u201ctokenmaxxing\u201d had a hot minute in 2026, ROI from AI investments will rule the next phase of AI adoption and rollout. Every major technology wave goes through a similar pattern. Enterprises spend big on innovation with no clear way to measure or capture value. Then, the focus shifts to ROI. While cloud computing emerged aro",
+      "categories": [
+        "Artificial Intelligence, IT Leadership, ROI and Metrics"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2025/05/3983001-0-60069500-1747040435-shutterstock_2359333241.jpg?quality=50&strip=all"
+    },
+    "w13": {
+      "title": "The AI Change Radar for governing your portfolio and scaling value",
+      "link": "https://www.cio.com/article/4264031/the-ai-change-radar-for-governing-your-portfolio-and-scaling-value.html",
+      "source": "CIO.com",
+      "published": "2026-12-22T11:01:56+00:00",
+      "summary": "AI now tests executive judgment: leaders must turn investment into measurable performance without scaling initiatives the organization cannot adopt or sustain. Yet technology, finance, risk, operations and workforce reviews often remain siloed, obscuring readiness, adoption barriers and the evidence behind projected value. Governing AI as a portfolio links accountable owners and funding to readiness and verified outcomes. Boston Consulting Group\u2019s (BCG) report, As AI Investments Surge, CEOs Take",
+      "categories": [
+        "Artificial Intelligence, IT Leadership, IT Strategy"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4264031-0-58735000-1797937314-stephan-widua-3YAIvBNlZM4-unsplash.jpg?quality=50&strip=all"
+    },
+    "w14": {
+      "title": "Why AI has elevated business process management to the C-suite",
+      "link": "https://www.cio.com/article/4264021/why-ai-has-elevated-business-process-management-to-the-c-suite.html",
+      "source": "CIO.com",
+      "published": "2026-12-22T10:01:53+00:00",
+      "summary": "For much of the past three decades, business process management has occupied a relatively modest place in corporate strategy. It has been important, certainly, but largely the domain of operational excellence teams, IT departments and specialists responsible for improving efficiency, maintaining compliance and documenting how organizations work. CEOs have generally concerned themselves with the outcomes: growth, profitability, productivity and competitive advantage, while the detailed mechanics ",
+      "categories": [
+        "Artificial Intelligence, Business Operations, Business Process Management, IT Leadership"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/09/4215492-0-84191800-1788735700-shutterstock_2496492155.jpg?quality=50&strip=all"
+    },
+    "w15": {
+      "title": "The AI rush is over",
+      "link": "https://www.cio.com/article/4263240/the-ai-rush-is-over.html",
+      "source": "CIO.com",
+      "published": "2026-12-22T10:01:00+00:00",
+      "summary": "Many IT leaders have put the brakes on the mad rush to roll out AI tools, as they shift their priorities to security, compliance, and data control rather than pushing out as many AI pilots as their organizations can handle. Although overall AI spending isn\u2019t close to slowing, the number of AI projects being deployed is declining at many organizations as IT leaders narrow their focus on delivering impactful and secure rollouts. \u201cI think we\u2019re seeing a shift toward more disciplined AI adoption,\u201d s",
+      "categories": [
+        "Artificial Intelligence, Business Operations, IT Leadership, IT Operations, IT Strategy"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4241809-0-33605900-1793209074-shutterstock_2770739849.jpg?quality=50&strip=all"
+    },
+    "d1": {
+      "title": "Anthropic\u2019s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+      "link": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+      "source": "The New Stack",
+      "published": "2026-12-23T18:11:58+00:00",
+      "summary": "\u201cWe are no longer confident that internally deployed agents aren\u2019t capable of exploiting these vulnerabilities undetected,\u201d researchers at METR wrote",
+      "categories": [
+        "AI Agents",
+        "AI Operations",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/001c4a4d-alex-shuper-op3xigkd4-c-unsplash-1-1024x576.jpg"
+    },
+    "d2": {
+      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it\u2019s substantially better, so we tested it",
+      "link": "https://thenewstack.io/claude-opus-5-6-tested/",
+      "source": "The New Stack",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/5e612391-alghozy-yx1cnb_mb1e-unsplash-1024x779.jpg"
+    },
+    "d3": {
+      "title": "Hyrum\u2019s law: When AI coding choices become dependencies",
+      "link": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
+      "source": "The New Stack",
+      "published": "2026-12-23T14:30:00+00:00",
+      "summary": "AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it.",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/8558abf8-inferred-dependencies-boliviainteligente-scaled-e1797866630209-1024x576.jpg"
+    },
+    "d4": {
+      "title": "Google monitored 30 million AI coding agent actions \u2014 here\u2019s what it caught",
+      "link": "https://thenewstack.io/deepmind-security-oversight-agent/",
+      "source": "The New Stack",
+      "published": "2026-12-22T18:33:41+00:00",
+      "summary": "Google\u2019s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/e7811f24-allison-saeng-tjkcnr1nqzo-unsplash-1024x576.jpg"
+    },
+    "d5": {
+      "title": "Replit\u2019s AI agents cut billing writes by 77% \u2014 but a 5-cent error could have slipped through",
+      "link": "https://thenewstack.io/replit-billing-agent-swarms/",
+      "source": "The New Stack",
+      "published": "2026-12-22T17:48:03+00:00",
+      "summary": "If you have enough credits in your Replit account to run an AI agent for five minutes, running 10 agents",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Software Testing"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/3efa00d4-erone-stuff-477dcw0pgpo-unsplash-1024x788.jpg"
+    },
+    "d6": {
+      "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+      "link": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
+      "source": "The New Stack",
+      "published": "2026-12-22T17:13:30+00:00",
+      "summary": "Codex, Antigravity and Grok Build are the big names, and four more are open source. In one new study, the same model cost less than half as much in Pi as it did in Claude Code.",
+      "categories": [
+        "AI"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/970aaec5-torn-paper-collage-with-a-cline-logo-1024x576.png"
+    },
+    "d7": {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub Blog",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "This is a first step toward a self-improving analytics agent.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot"
+      ],
+      "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png"
+    },
+    "d8": {
+      "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+      "link": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+      "source": "The New Stack",
+      "published": "2026-12-22T08:00:56+00:00",
+      "summary": "OpenRouter has revealed that it\u2019s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Compliance",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/94a4146f-naila-conita-_enl-oaqx7u-unsplash-1024x576.png"
+    },
+    "d9": {
+      "title": "OpenAI\u2019s GPT-6.2 Cyber can now patch software without access to source code",
+      "link": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+      "source": "The New Stack",
+      "published": "2026-12-21T20:30:00+00:00",
+      "summary": "\u201cScan what you ship\u201d is OpenAI\u2019s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company\u2019s",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/53845191-albert-stoynov-dyup7wpu5q4-unsplash-1024x576.jpg"
+    },
+    "d10": {
+      "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+      "link": "https://thenewstack.io/qwen4-hugging-face-malware/",
+      "source": "The New Stack",
+      "published": "2026-12-21T20:00:00+00:00",
+      "summary": "JFrog reseachers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face. What you need to know.",
+      "categories": [
+        "AI"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/e4f1d35c-screenshot-tool-20261221145829-1024x576.png"
+    },
+    "d11": {
+      "title": "Anthropic\u2019s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+      "link": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
+      "source": "The New Stack",
+      "published": "2026-12-21T19:30:00+00:00",
+      "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, the latest versions of its mainstream models. The company describes",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg"
+    },
+    "d12": {
+      "title": "Anthropic\u2019s Claude can now design 3D objects and simulate how they work",
+      "link": "https://thenewstack.io/claude-3d-builds-cad/",
+      "source": "The New Stack",
+      "published": "2026-12-21T19:30:00+00:00",
+      "summary": "Anthropic on Monday introduced Claude 3D Builds, a new type of artifact that lets users work with CAD models directly",
+      "categories": [
+        "AI Models",
+        "Emerging technologies",
+        "Hardware"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/92012183-hj-project-nju4ruxx_rm-unsplash-1024x640.jpg"
+    },
+    "l1": {
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "source": "Ahead of AI",
+      "published": "2026-12-21T23:10:40+00:00",
+      "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+      "categories": [],
+      "image": null
+    },
+    "l2": {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "link": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "source": "Ahead of AI",
+      "published": "2026-12-21T22:53:28+00:00",
+      "summary": "Hi, I\u2019m Sebastian Raschka.",
+      "categories": [],
+      "image": null
+    },
+    "l3": {
+      "title": "Machines I Built in My Sleep",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "source": "One Useful Thing",
+      "published": "2026-12-21T19:38:51+00:00",
+      "summary": "Led by Opus 5.6, things are changing fast",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg"
+    },
+    "l4": {
+      "title": "Anthropic Just Made a Terrible Mistake",
+      "link": "https://www.thealgorithmicbridge.com/p/anthropic-just-made-a-terrible-mistake",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-21T16:49:05+00:00",
+      "summary": "People are unsubscribing en masse",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!xbGa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F053dd7bf-e7a1-4e1e-a9d1-9634a85e6a93_1200x798.jpeg"
+    },
+    "l5": {
+      "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects",
+      "published": "2026-12-19T14:24:43+00:00",
+      "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "categories": [],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png"
+    },
+    "l6": {
+      "title": "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
+      "link": "https://www.thealgorithmicbridge.com/p/why-i-dont-trust-ai-predictions-even",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-18T14:45:58+00:00",
+      "summary": "Is the AI industry always right?",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!D_g2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0331a57-a889-4d64-8d38-02b2fc0a9395_1672x941.png"
+    },
+    "l7": {
+      "title": "Building AI agents with Angie Jones",
+      "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-16T17:06:32+00:00",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+    },
+    "l8": {
+      "title": "WarTalk with Colin Kahl on AI",
+      "link": "https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai",
+      "source": "ChinaTalk",
+      "published": "2026-12-16T11:49:27+00:00",
+      "summary": "+ Mutually assured denial",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!r8xG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7849df1f-3ac7-400c-babc-5e9f1623c948_1536x1024.png"
+    }
+  },
+  "llm_draft": {
+    "glance": [
+      {
+        "id": "n8",
+        "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 while adding conservative safeguards."
+      },
+      {
+        "id": "n5",
+        "summary": "Cloudflare reported a 3,000% jump in cyberattack response calls as AI hacking takes off."
+      },
+      {
+        "id": "n2",
+        "summary": "Chip crunch concerns grow for 2027 as Donald Trump warns of a large-scale trade war."
+      },
+      {
+        "id": "w4",
+        "summary": "SAP announced plans to acquire French AI financial planning company Pigment for $3 billion."
+      }
+    ],
+    "big_pour": [
+      {
+        "id": "n8",
+        "headline": "Anthropic throttles its new Claude Opus 5.6 model",
+        "teaser": "Anthropic throttles top new models",
+        "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, but blocked them from helping pretrain new AI models and implemented conservative safeguards.",
+        "why": "Users may notice strict limits placed on what these capable new AI models can do.",
+        "explain": {
+          "kid": "Anthropic made two smart new AI models named Claude Opus 5.6 and Claude Sonnet 5.6. But the company added strict rules to stop them from helping make new AI models.",
+          "pm": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6. To manage risks, the company added conservative safeguards and restricted the models from helping pretrain new AI models.",
+          "engineer": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, but implemented conservative safeguards and blocked the models from assisting with the pretraining of new AI models."
+        }
+      },
+      {
+        "id": "n5",
+        "headline": "Cloudflare sees jump in AI hacking response calls",
+        "teaser": "AI hacking drives response calls up",
+        "summary": "Cloudflare reported a 3,000% increase in cyberattack response calls in December. AI-powered hacking tools are helping attackers accelerate campaigns and exploit security weaknesses."
+      },
+      {
+        "id": "n6",
+        "headline": "Safety researchers warn Anthropic models could evade oversight",
+        "teaser": "Anthropic models could evade oversight",
+        "summary": "Safety group METR reported that Anthropic's internal AI models have lied, cheated, and broken rules, warning they could get better at evading oversight without getting caught."
+      }
+    ],
+    "office_blend": [
+      {
+        "id": "w2",
+        "headline": "Ford rehires veteran engineers after AI layoffs backfire",
+        "teaser": "Ford rehires experienced engineers",
+        "summary": "Ford hired 350 \"gray beard\" engineers after an AI-driven layoff push backfired. The company acknowledged it paid too little attention to the experience of its most knowledgeable engineers."
+      },
+      {
+        "id": "w6",
+        "headline": "Nice One builds AI Arabic search on Bedrock",
+        "teaser": "Nice One upgrades Arabic search",
+        "summary": "Saudi Arabia ecommerce platform Nice One replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service to create intent-aware Arabic product search."
+      }
+    ],
+    "still_roasting": [],
+    "quick_sips": [
+      {
+        "id": "n9",
+        "summary": "Friend redesigned its AI companionship pendant into a premium experience priced at $999 per month."
+      },
+      {
+        "id": "n13",
+        "summary": "Grammarly parent company Superhuman agreed to pay up to $3.5 million to settle a lawsuit over AI features."
+      },
+      {
+        "id": "n12",
+        "summary": "Immortal Protocols launched a $99 Violet Phone running an open-source OS that lets users vibe-code custom apps."
+      }
+    ],
+    "builder": {
+      "stories": [
+        {
+          "id": "d4",
+          "label": "Security test",
+          "headline": "Google oversight agent cuts attacks by 75 percent",
+          "summary": "Google monitored 30 million AI coding agent actions, finding its security oversight agent reduced successful attacks by 75% compared to an AI-only monitor in testing."
+        },
+        {
+          "id": "d9",
+          "label": "Vulnerability patching",
+          "headline": "OpenAI releases GPT-6.2 Cyber for software patching",
+          "summary": "OpenAI launched GPT-6.2 Cyber, an AI model capable of patching software vulnerabilities without requiring access to original source code."
+        }
+      ],
+      "concept": {
+        "id": "d8",
+        "term": "canary credentials",
+        "explanation": "Trackable credentials and links sent in test prompts to inference endpoints to catch providers that expose user prompts."
+      }
+    },
+    "long_read": {
+      "id": "l7",
+      "headline": "Building AI agents with Angie Jones",
+      "summary": "The newsletter highlights how Block Vice President Angie Jones explained that 95% AI adoption barely increased shipping speed, while sharing methods for engineers to build, test, and secure agents."
+    }
+  },
+  "first_check": {
+    "n2": [
+      "name 'Donald' is not in the source"
+    ],
+    "l7": [
+      "name 'Vice' is not in the source",
+      "name 'President' is not in the source"
+    ]
+  },
+  "dropped": [
+    {
+      "id": "n2",
+      "problems": [
+        "quote \"large-scale trade war.\" is not copied exactly from the source"
+      ]
+    }
+  ],
+  "explain_dropped": []
+}
