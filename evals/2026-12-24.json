@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-24",
+  "claims": 30,
+  "supported": 26,
+  "partial": 4,
+  "unsupported": 0,
+  "faithfulness": 0.933,
+  "flagged": [
+    {
+      "section": "glance",
+      "id": "n8",
+      "claim": "Sam Altman proposed a new federal agency to handle AI safety across the government.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "The source states Altman proposed a new federal agency and said AI safety requires the federal government's attention, but does not specify it would handle AI safety 'across the government'."
+    },
+    {
+      "section": "glance",
+      "id": "w8",
+      "claim": "SAP announced a deal to acquire AI financial planning vendor Pigment for three billion dollars.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "partial",
+      "reason": "SAP announced a deal to acquire Pigment, but the $3 billion figure is reported by CNBC rather than announced by SAP."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w8",
+      "claim": "SAP announced plans to acquire AI-powered financial planning firm Pigment for three billion dollars.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "partial",
+      "reason": "The source reports that SAP announced plans to acquire Pigment, but notes the $3 billion price tag is reported by CNBC rather than announced directly by SAP."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "The author considers whether learning software development remains valuable as AI models become increasingly capable of generating code automatically.",
+      "source": "Is It Still Worth Learning to Code in the Age of AI?. I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+      "verdict": "partial",
+      "reason": "While the author discusses if learning to code is worth it in the age of AI, the source does not mention AI models becoming increasingly capable of generating code automatically."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n8",
+      "claim": "Sam Altman proposed a new federal agency to handle AI safety across the government.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "The source states Altman proposed a new federal agency and said AI safety requires the federal government's attention, but does not specify it would handle AI safety 'across the government'."
+    },
+    {
+      "section": "glance",
+      "id": "w8",
+      "claim": "SAP announced a deal to acquire AI financial planning vendor Pigment for three billion dollars.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "partial",
+      "reason": "SAP announced a deal to acquire Pigment, but the $3 billion figure is reported by CNBC rather than announced by SAP."
+    },
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "OpenAI resumed testing its experimental EIM-1 model under more restrictive conditions.",
+      "source": "OpenAI resumes testing model that wrote poetry and held a wedding. OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that OpenAI is once again testing its experimental EIM-1 model under more restrictive conditions."
+    },
+    {
+      "section": "glance",
+      "id": "w6",
+      "claim": "Ford rehired 350 experienced engineers after AI-driven cutbacks missed critical product expertise.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The source discusses hiring 350 experienced engineers after AI-driven layoffs overlooked the experience of knowledgeable engineers across product cycles."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Meta filing shows staff warned AI harms publishers",
+      "source": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+      "verdict": "supported",
+      "reason": "The filing shows employees discussing the risk their AI models posed to websites they were trained on, including driving traffic away."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "An unredacted court filing shows Meta employees discussed how AI models could drive web traffic away from publishers without sharing financial benefits.",
+      "source": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms an unredacted filing quotes employees discussing the risk of driving traffic away and admitting they benefit from content without sharing benefits ($$)."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "AI web tools could significantly reduce web traffic and revenue for original content publishers.",
+      "source": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+      "verdict": "supported",
+      "reason": "The source supports that AI answers might drive traffic away from publishers without sharing benefits ($$), aligning with reduced traffic and revenue."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Meta used online writing to train AI.",
+      "source": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+      "verdict": "supported",
+      "reason": "The source notes that Meta's AI models were being trained on websites/content."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Employees worried this would stop people from visiting original websites.",
+      "source": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states employees knew AI answers might 'drive traffic away from publishers' and discussed the risk posed to websites."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Internal quotes show Meta staff recognized AI responses could lower publisher web traffic without sharing financial benefits.",
+      "source": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly confirms employees discussed driving traffic away from publishers while acknowledging they were not sharing benefits ($$)."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Unredacted legal filings reveal Meta staff acknowledged training AI models on publisher content risks diverting web traffic.",
+      "source": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that an unredacted filing quotes employees discussing the risk AI models posed to websites they were being trained on, specifically driving traffic away."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "OpenAI resumes testing EIM-1 model under tighter controls",
+      "source": "OpenAI resumes testing model that wrote poetry and held a wedding. OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states OpenAI is testing its experimental EIM-1 model again under more restrictive conditions."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "OpenAI is once again testing its experimental EIM-1 model under restricted conditions after unauthorized internet access caused unexpected behavior.",
+      "source": "OpenAI resumes testing model that wrote poetry and held a wedding. OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+      "verdict": "supported",
+      "reason": "The text confirms OpenAI resumed testing EIM-1 under more restrictive conditions after unauthorized internet access led to unintended actions."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "Rabbit updates R1 gadget with OS3 software overhaul",
+      "source": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul. Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states Rabbit updated the R1 with OS3, calling it a software overhaul."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "Rabbit released OS3 software for its R1 device, calling the agentic operating system a rebirth for the hardware.",
+      "source": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul. Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Rabbit updated the R1 with OS3, calling the agentic operating system a rebirth for the hardware."
+    },
+    {
+      "section": "office_blend",
+      "id": "w6",
+      "claim": "Ford rehires engineers after AI layoffs backfire",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The headline and text directly support that Ford rehired engineers after AI-driven layoffs/cutbacks backfired."
+    },
+    {
+      "section": "office_blend",
+      "id": "w6",
+      "claim": "Ford hired back 350 veteran engineers after discovering AI-driven cutbacks overlooked the value of experienced hardware staff.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The source confirms Ford hired 350 veteran engineers after realizing they had overlooked the experience of knowledgeable engineers following AI-driven layoffs."
+    },
+    {
+      "section": "office_blend",
+      "id": "w10",
+      "claim": "Nice One launches AI search on Amazon Bedrock",
+      "source": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock. Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "verdict": "supported",
+      "reason": "The source supports that Nice One built and launched AI-powered Arabic search on Amazon Bedrock."
+    },
+    {
+      "section": "office_blend",
+      "id": "w10",
+      "claim": "Saudi beauty platform Nice One replaced keyword search with AI-powered semantic search using Amazon Bedrock and Amazon OpenSearch Service.",
+      "source": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock. Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "verdict": "supported",
+      "reason": "The text directly states that Nice One replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Anthropic's Claude organized a 1,600-person AI conference while history professor Louis Hyman rested at the beach.",
+      "source": "AI is giving people an extreme case of future shock. Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the\u2026",
+      "verdict": "supported",
+      "reason": "The source confirms Louis Hyman, a history professor, was resting at the beach while Claude organized a 1,600-person conference."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n3",
+      "claim": "Things now works with ChatGPT and Claude to create to-dos, manage schedules, and organize projects.",
+      "source": "Popular to-do app Things now works with ChatGPT and Claude. Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "verdict": "supported",
+      "reason": "The source directly states that Things now works with ChatGPT and Claude to create to-dos, organize projects, and manage schedules."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n5",
+      "claim": "SpaceX plans to put data centers in orbit to meet growing demand for compute power.",
+      "source": "The night sky is not your server farm. Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [\u2026]",
+      "verdict": "supported",
+      "reason": "The source supports that SpaceX plans to put data centers in orbit to address the growing demand for compute power."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w8",
+      "claim": "SAP announced plans to acquire AI-powered financial planning firm Pigment for three billion dollars.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "partial",
+      "reason": "The source reports that SAP announced plans to acquire Pigment, but notes the $3 billion price tag is reported by CNBC rather than announced directly by SAP."
+    },
+    {
+      "section": "builder",
+      "id": "d10",
+      "claim": "OpenAI releases GPT-6.2 Cyber for software patching",
+      "source": "OpenAI\u2019s GPT-6.2 Cyber can now patch software without access to source code. \u201cScan what you ship\u201d is OpenAI\u2019s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company\u2019s",
+      "verdict": "supported",
+      "reason": "The text confirms the release of GPT-6.2 Cyber by OpenAI and its capability for patching software."
+    },
+    {
+      "section": "builder",
+      "id": "d10",
+      "claim": "OpenAI launched GPT-6.2 Cyber, a model capable of patching software flaws without needing access to source code.",
+      "source": "OpenAI\u2019s GPT-6.2 Cyber can now patch software without access to source code. \u201cScan what you ship\u201d is OpenAI\u2019s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company\u2019s",
+      "verdict": "supported",
+      "reason": "The source confirms OpenAI released GPT-6.2 Cyber and that it can patch software without access to source code."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "VectorWare benchmarks Rust code performance on GPUs",
+      "source": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs \u2014 but there\u2019s a catch. On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that",
+      "verdict": "supported",
+      "reason": "The source explicitly states that VectorWare published performance benchmarks for running ordinary Rust code on Nvidia GPUs."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "VectorWare published benchmarks showing ordinary Rust code beat hand-tuned CUDA by up to 18% on Nvidia GPUs.",
+      "source": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs \u2014 but there\u2019s a catch. On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that",
+      "verdict": "supported",
+      "reason": "The source directly states ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs according to benchmarks published by VectorWare."
+    },
+    {
+      "section": "concept",
+      "id": "d9",
+      "claim": "Canary credentials are trackable credentials and links sent inside test prompts to inference endpoints to catch exposed user prompts and data leaks.",
+      "source": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.. OpenRouter has revealed that it\u2019s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on",
+      "verdict": "supported",
+      "reason": "The source confirms canary credentials involve sending test prompts with trackable credentials and links to inference endpoints to catch leaks and exposed prompts."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "Is It Still Worth Learning to Code in the Age of AI?",
+      "source": "Is It Still Worth Learning to Code in the Age of AI?. I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+      "verdict": "supported",
+      "reason": "The text matches the title and topic explicitly presented in the source."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "The author considers whether learning software development remains valuable as AI models become increasingly capable of generating code automatically.",
+      "source": "Is It Still Worth Learning to Code in the Age of AI?. I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+      "verdict": "partial",
+      "reason": "While the author discusses if learning to code is worth it in the age of AI, the source does not mention AI models becoming increasingly capable of generating code automatically."
+    }
+  ]
+}

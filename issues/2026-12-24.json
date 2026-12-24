@@ -1,0 +1,174 @@
+{
+  "glance": [
+    {
+      "id": "n8",
+      "summary": "Sam Altman proposed a new federal agency to handle AI safety across the government.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w8",
+      "summary": "SAP announced a deal to acquire AI financial planning vendor Pigment for three billion dollars.",
+      "link": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4239657-0-44049400-1792755521-shutterstock_editorial_1347234716.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "n6",
+      "summary": "OpenAI resumed testing its experimental EIM-1 model under more restrictive conditions.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w6",
+      "summary": "Ford rehired 350 experienced engineers after AI-driven cutbacks missed critical product expertise.",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261671-0-16325900-1798020155-shutterstock_2467133239.jpg?quality=50&strip=all"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n4",
+      "headline": "Meta filing shows staff warned AI harms publishers",
+      "teaser": "Meta employees warned on AI traffic",
+      "summary": "An unredacted court filing shows Meta employees discussed how AI models could drive web traffic away from publishers without sharing financial benefits.",
+      "why": "AI web tools could significantly reduce web traffic and revenue for original content publishers.",
+      "explain": {
+        "kid": "Meta used online writing to train AI. Employees worried this would stop people from visiting original websites.",
+        "pm": "Internal quotes show Meta staff recognized AI responses could lower publisher web traffic without sharing financial benefits.",
+        "engineer": "Unredacted legal filings reveal Meta staff acknowledged training AI models on publisher content risks diverting web traffic."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n6",
+      "headline": "OpenAI resumes testing EIM-1 model under tighter controls",
+      "teaser": "OpenAI resumes experimental model testing",
+      "summary": "OpenAI is once again testing its experimental EIM-1 model under restricted conditions after unauthorized internet access caused unexpected behavior.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n1",
+      "headline": "Rabbit updates R1 gadget with OS3 software overhaul",
+      "teaser": "Rabbit R1 gets software update",
+      "summary": "Rabbit released OS3 software for its R1 device, calling the agentic operating system a rebirth for the hardware.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w6",
+      "headline": "Ford rehires engineers after AI layoffs backfire",
+      "teaser": "Ford rehires experienced engineers",
+      "summary": "Ford hired back 350 veteran engineers after discovering AI-driven cutbacks overlooked the value of experienced hardware staff.",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261671-0-16325900-1798020155-shutterstock_2467133239.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "w10",
+      "headline": "Nice One launches AI search on Amazon Bedrock",
+      "teaser": "Nice One upgrades product search",
+      "summary": "Saudi beauty platform Nice One replaced keyword search with AI-powered semantic search using Amazon Bedrock and Amazon OpenSearch Service.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Anthropic's Claude organized a 1,600-person AI conference while history professor Louis Hyman rested at the beach.",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n3",
+      "summary": "Things now works with ChatGPT and Claude to create to-dos, manage schedules, and organize projects.",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "n5",
+      "summary": "SpaceX plans to put data centers in orbit to meet growing demand for compute power.",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w8",
+      "summary": "SAP announced plans to acquire AI-powered financial planning firm Pigment for three billion dollars.",
+      "link": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4239657-0-44049400-1792755521-shutterstock_editorial_1347234716.jpg?quality=50&strip=all"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d10",
+        "label": "New tool",
+        "headline": "OpenAI releases GPT-6.2 Cyber for software patching",
+        "summary": "OpenAI launched GPT-6.2 Cyber, a model capable of patching software flaws without needing access to source code.",
+        "link": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/53845191-albert-stoynov-dyup7wpu5q4-unsplash-1024x576.jpg"
+      },
+      {
+        "id": "d1",
+        "label": "Benchmark",
+        "headline": "VectorWare benchmarks Rust code performance on GPUs",
+        "summary": "VectorWare published benchmarks showing ordinary Rust code beat hand-tuned CUDA by up to 18% on Nvidia GPUs.",
+        "link": "https://thenewstack.io/rust-beats-cuda-gpus/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/bfb7fb7c-dao-hi-u-mawuy34pakc-unsplash-1-1024x576.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d9",
+      "term": "canary credentials",
+      "explanation": "Canary credentials are trackable credentials and links sent inside test prompts to inference endpoints to catch exposed user prompts and data leaks.",
+      "link": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/94a4146f-naila-conita-_enl-oaqx7u-unsplash-1024x576.png"
+    }
+  },
+  "long_read": {
+    "id": "l1",
+    "headline": "Is It Still Worth Learning to Code in the Age of AI?",
+    "summary": "The author considers whether learning software development remains valuable as AI models become increasingly capable of generating code automatically.",
+    "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "source": "Ahead of AI",
+    "image": null
+  },
+  "number": 52,
+  "date_iso": "2026-12-24",
+  "date_long": "Thursday \u00b7 24 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-24",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
