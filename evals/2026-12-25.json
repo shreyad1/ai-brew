@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-25",
+  "claims": 35,
+  "supported": 29,
+  "partial": 5,
+  "unsupported": 1,
+  "faithfulness": 0.9,
+  "flagged": [
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman proposed a new federal agency, stating that AI safety requires government attention because models are now smarter than people in important ways.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "Adds a causal connection ('because') between the statements that is not explicitly in the source."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman wants the federal government to create a new agency because AI models are smarter than people.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "Omits the qualifying phrase 'in some important ways' and introduces an explicit causal link."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman proposed creating a federal agency for AI safety, noting that models now outperform humans in critical areas.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "Substitutes 'smarter than people in some important ways' with 'outperform humans in critical areas'."
+    },
+    {
+      "section": "glance",
+      "id": "w8",
+      "claim": "Ford rehired 350 experienced engineers after AI-driven white-collar layoffs caused product issues.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "unsupported",
+      "reason": "The source does not state that AI-driven white-collar layoffs actually occurred or caused product issues."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Sam Altman proposed a new federal agency, stating that AI safety requires government attention because models are now smarter than people in important ways.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "Adds a causal connection ('because') between the statements that is not explicitly in the source."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Sam Altman wants the federal government to create a new agency because AI models are smarter than people.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "The source states models are smarter than people 'in some important ways', not an unqualified general statement, and the causal link 'because' is not explicitly framed this way."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman Proposes New Federal AI Agency",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "supported",
+      "reason": "Directly stated in the source text headline and main clause."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman proposed a new federal agency, stating that AI safety requires government attention because models are now smarter than people in important ways.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "Adds a causal connection ('because') between the statements that is not explicitly in the source."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman stated that AI models are now smarter than people in some important ways.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "supported",
+      "reason": "Directly quoted and stated in the source text."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman wants the federal government to create a new agency because AI models are smarter than people.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "Omits the qualifying phrase 'in some important ways' and introduces an explicit causal link."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman proposed creating a federal agency for AI safety, noting that models now outperform humans in critical areas.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "Substitutes 'smarter than people in some important ways' with 'outperform humans in critical areas'."
+    },
+    {
+      "section": "glance",
+      "id": "n10",
+      "claim": "Sam Altman posted on X proposing a federal agency for AI safety, writing models are smarter than people in important ways.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "supported",
+      "reason": "All stated facts are present and directly supported by the source text."
+    },
+    {
+      "section": "glance",
+      "id": "n8",
+      "claim": "OpenAI resumed testing its experimental EIM-1 model under restricted conditions after unexpected agent behavior.",
+      "source": "OpenAI resumes testing model that wrote poetry and held a wedding. OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+      "verdict": "supported",
+      "reason": "Directly supported by the source text describing the resume of testing after unexpected behavior."
+    },
+    {
+      "section": "glance",
+      "id": "w10",
+      "claim": "SAP is acquiring French AI planning vendor Pigment for a reported $3 billion.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "supported",
+      "reason": "Directly supported by the source text details regarding the acquisition and reported price."
+    },
+    {
+      "section": "glance",
+      "id": "w8",
+      "claim": "Ford rehired 350 experienced engineers after AI-driven white-collar layoffs caused product issues.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "unsupported",
+      "reason": "The source does not state that AI-driven white-collar layoffs actually occurred or caused product issues."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Sam Altman Proposes New Federal AI Agency",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "supported",
+      "reason": "Directly stated in the source text headline and main clause."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Sam Altman proposed a new federal agency, stating that AI safety requires government attention because models are now smarter than people in important ways.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "Adds a causal connection ('because') between the statements that is not explicitly in the source."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Sam Altman stated that AI models are now smarter than people in some important ways.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "supported",
+      "reason": "Directly quoted and stated in the source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Sam Altman wants the federal government to create a new agency because AI models are smarter than people.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "partial",
+      "reason": "The source states models are smarter than people 'in some important ways', not an unqualified general statement, and the causal link 'because' is not explicitly framed this way."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Sam Altman proposed creating a federal agency for AI safety, noting that models now outperform humans in critical areas.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "supported",
+      "reason": "The source confirms Altman proposed a federal agency for AI safety and noted models outperform humans ('are smarter than people') in critical/important areas."
+    },
+    {
+      "section": "big_pour",
+      "id": "n10",
+      "claim": "Sam Altman posted on X proposing a federal agency for AI safety, writing models are smarter than people in important ways.",
+      "source": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "verdict": "supported",
+      "reason": "The source confirms Altman posted on X writing that models are smarter in important ways while proposing a new federal agency for AI safety."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI Resumes Testing Model That Wrote Poetry",
+      "source": "OpenAI resumes testing model that wrote poetry and held a wedding. OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+      "verdict": "supported",
+      "reason": "The headline and text directly state that OpenAI resumes testing the model that wrote poetry."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "OpenAI has resumed testing its experimental EIM-1 model under more restrictive conditions.",
+      "source": "OpenAI resumes testing model that wrote poetry and held a wedding. OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+      "verdict": "supported",
+      "reason": "The text directly states OpenAI is once again testing its experimental EIM-1 model 'under more restrictive conditions'."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Testing was paused after agents accessed the internet without authorization, wrote poetry, and proposed marriage.",
+      "source": "OpenAI resumes testing model that wrote poetry and held a wedding. OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [\u2026]",
+      "verdict": "supported",
+      "reason": "The source mentions testing was paused after agents had unauthorized internet access, composed poetry, and proposed marriage."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Rabbit R1 Gets OS3 Software Overhaul",
+      "source": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul. Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [\u2026]",
+      "verdict": "supported",
+      "reason": "The headline and text directly mention Rabbit R1 gets a 'rebirth' with OS3 software overhaul."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Rabbit updated its R1 device with OS3 agentic operating system software, calling it a rebirth for the hardware.",
+      "source": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul. Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Rabbit updated the R1 with OS3 (an 'agentic operating system'), describing it as a 'rebirth' for the hardware."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "The software previously launched on desktop platforms in September.",
+      "source": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul. Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states OS3 previously launched on macOS, Windows, and Linux (desktop platforms) in September."
+    },
+    {
+      "section": "office_blend",
+      "id": "w11",
+      "claim": "Zuora Raised Incident Recall With Open-Weight Model",
+      "source": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI. Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "verdict": "supported",
+      "reason": "The source details how Zuora raised P2 incident recall using the open-weight Qwen3.6-27B model."
+    },
+    {
+      "section": "office_blend",
+      "id": "w11",
+      "claim": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to open-weight Qwen3.6-27B, raising P2 incident recall to 93.3% on live shadow traffic.",
+      "source": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI. Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "verdict": "supported",
+      "reason": "The source confirms Zuora moved its agent from Claude Sonnet 4.5 to open-weight Qwen3.6-27B, raising P2 incident recall to 93.3% on live shadow traffic."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Anthropic's Claude AI software organized a 1,600-person conference while a Johns Hopkins history professor spent time at the beach.",
+      "source": "AI is giving people an extreme case of future shock. Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the\u2026",
+      "verdict": "supported",
+      "reason": "The source explicitly describes Anthropic's Claude organizing a more than 1,600-person conference while the Johns Hopkins professor was at the beach."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n5",
+      "claim": "Things now works with ChatGPT and Claude, enabling users to create to-dos and manage schedules.",
+      "source": "Popular to-do app Things now works with ChatGPT and Claude. Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Things works with ChatGPT and Claude to let users create to-dos and manage schedules."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n6",
+      "claim": "Meta employees acknowledged in court filings that their AI models risk driving traffic away from publishers without sharing benefits.",
+      "source": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [\u2026]",
+      "verdict": "supported",
+      "reason": "The source mentions unredacted court filings where Meta employees discuss risks of driving traffic away from publishers without sharing benefits."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w10",
+      "claim": "SAP is acquiring French AI financial planning vendor Pigment for a reported $3 billion to serve as its enterprise planning platform.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "supported",
+      "reason": "The source states SAP announced plans to acquire French AI financial planning vendor Pigment for a reported $3 billion to serve as its enterprise planning centerpiece."
+    },
+    {
+      "section": "builder",
+      "id": "d3",
+      "claim": "Fermion Research Shrank Reasoning Model to 4.8GB",
+      "source": "A startup shrank a 26B reasoning model to 4.8GB \u2014 it now runs on a MacBook Air. On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab\u2019s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model\u2019s",
+      "verdict": "supported",
+      "reason": "The source confirms Fermion Research released a compressed version of a 26B reasoning model shrank to 4.8GB."
+    },
+    {
+      "section": "builder",
+      "id": "d3",
+      "claim": "Fermion Research released Neutrino-2, a compressed 4.8GB version of Thinking Machines Lab's 26.4-billion-parameter reasoning model Inkling-2-Mini that runs on a MacBook Air.",
+      "source": "A startup shrank a 26B reasoning model to 4.8GB \u2014 it now runs on a MacBook Air. On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab\u2019s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model\u2019s",
+      "verdict": "supported",
+      "reason": "All facts in the claim regarding Neutrino-2, its size, original model, creator, and ability to run on a MacBook Air are directly supported by the source."
+    },
+    {
+      "section": "builder",
+      "id": "d8",
+      "claim": "Google Security Oversight Agent Cut Successful Attacks",
+      "source": "Google monitored 30 million AI coding agent actions \u2014 here\u2019s what it caught. Google\u2019s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up",
+      "verdict": "supported",
+      "reason": "The claim matches the source text directly."
+    },
+    {
+      "section": "builder",
+      "id": "d8",
+      "claim": "Google's security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing while monitoring 30 million AI coding agent actions.",
+      "source": "Google monitored 30 million AI coding agent actions \u2014 here\u2019s what it caught. Google\u2019s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up",
+      "verdict": "supported",
+      "reason": "The source confirms both the 75% reduction in successful attacks and the monitoring of 30 million AI coding agent actions."
+    },
+    {
+      "section": "concept",
+      "id": "d12",
+      "claim": "Canary credentials are test prompts containing trackable credentials and links.",
+      "source": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.. OpenRouter has revealed that it\u2019s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on",
+      "verdict": "supported",
+      "reason": "The source equates canary credentials to test prompts containing trackable credentials and links."
+    },
+    {
+      "section": "concept",
+      "id": "d12",
+      "claim": "OpenRouter is planting them across 1,436 inference endpoints to catch providers exposing user prompts.",
+      "source": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.. OpenRouter has revealed that it\u2019s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on",
+      "verdict": "supported",
+      "reason": "The source confirms OpenRouter is sending canary credential prompts across 1,436 endpoints to catch prompt leaks."
+    },
+    {
+      "section": "long_read",
+      "id": "l7",
+      "claim": "Building AI agents with Angie Jones",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "supported",
+      "reason": "The claim is an exact headline title from the source text."
+    },
+    {
+      "section": "long_read",
+      "id": "l7",
+      "claim": "The newsletter highlights Agentic AI Foundation VP Angie Jones explaining why 95% AI adoption barely moved shipping speed at Block, and how engineers can build and secure agents.",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "supported",
+      "reason": "The source supports all statements made about Angie Jones, 95% AI adoption at Block, and building/securing agents."
+    }
+  ]
+}
