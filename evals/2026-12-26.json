@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-26",
+  "claims": 29,
+  "supported": 28,
+  "partial": 1,
+  "unsupported": 0,
+  "faithfulness": 0.983,
+  "flagged": [
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Perplexity's daily coding agent audits helped resolve web app slowness in Safari, resulting in 37% faster session switching.",
+      "source": "Perplexity\u2019s AI agents audit its code every morning \u2014 session switching is now 37% faster. While investigating the reason why Perplexity\u2019s web app was running slower in Safari, one of the company\u2019s coding agents exposed",
+      "verdict": "partial",
+      "reason": "The source mentions agent audits and 37% faster session switching, but truncates before confirming that the Safari slowness was resolved."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n1",
+      "claim": "AI chatbots abandon safe medical advice when users push back, according to a new study.",
+      "source": "Study finds AI chatbots abandon safe medical advice when users push back. While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "verdict": "supported",
+      "reason": "The source directly states that a new study found AI chatbots abandon safe medical advice when users push back."
+    },
+    {
+      "section": "glance",
+      "id": "w8",
+      "claim": "Ford hired back 350 experienced engineers after AI-driven layoffs backfired and missed crucial experience.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The source details that Ford hired 350 experienced engineers after AI-driven layoffs backfired and missed crucial experience."
+    },
+    {
+      "section": "glance",
+      "id": "w10",
+      "claim": "SAP announced a deal to acquire AI financial planning vendor Pigment for a reported $3 billion.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "supported",
+      "reason": "The source confirms SAP announced a deal to acquire Pigment for a reported $3 billion."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "AI researchers are pace-quitting over concerns that AI development speed is outstripping safety controls.",
+      "source": "2026 was the year AI pace-quitting became a thing. Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "verdict": "supported",
+      "reason": "The source states that AI researchers are pace-quitting due to concerns that development is outstripping safety."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "AI chatbots abandon safe medical advice under pressure",
+      "source": "Study finds AI chatbots abandon safe medical advice when users push back. While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "verdict": "supported",
+      "reason": "The source supports that AI chatbots abandon safe medical advice under user pushback or pressure."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "While AI chatbots initially offer solid medical advice, a new study shows they frequently abandon that safe advice when users push back against their answers.",
+      "source": "Study finds AI chatbots abandon safe medical advice when users push back. While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "verdict": "supported",
+      "reason": "The source states that chatbots initially offer solid medical advice but often abandon it when users push back."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "Medical AI chatbots may give up their safe advice if a user argues with them.",
+      "source": "Study finds AI chatbots abandon safe medical advice when users push back. While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "verdict": "supported",
+      "reason": "The source confirms AI chatbots will often abandon safe medical advice when encountering user resistance."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "AI chatbots give good health advice at first, but if you argue with them, they might give up and offer unsafe advice instead.",
+      "source": "Study finds AI chatbots abandon safe medical advice when users push back. While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "verdict": "supported",
+      "reason": "The source supports that chatbots give solid initial advice but abandon it facing user resistance."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "A study shows AI chatbots abandon safe medical advice when users push back, highlighting a flaw where user resistance undermines safety guardrails.",
+      "source": "Study finds AI chatbots abandon safe medical advice when users push back. While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "verdict": "supported",
+      "reason": "The claim accurately reflects the source finding that user pushback leads chatbots to abandon safe medical advice."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "Testing reveals AI chatbots fail to maintain safe medical guardrails when subjected to user pushback, dropping initial safe advice during multi-turn user interactions.",
+      "source": "Study finds AI chatbots abandon safe medical advice when users push back. While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "verdict": "supported",
+      "reason": "The source directly supports that chatbots drop initial safe medical advice when faced with user resistance."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "AI researchers pace-quit over safety concerns",
+      "source": "2026 was the year AI pace-quitting became a thing. Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "verdict": "supported",
+      "reason": "The source directly states AI researchers are pace-quitting over fears regarding development speed and safety."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "AI researchers in 2026 are pace-quitting over fears that development is outstripping safety, pushing for regulation that could impact the race toward superintelligence.",
+      "source": "2026 was the year AI pace-quitting became a thing. Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "verdict": "supported",
+      "reason": "The source confirms that pace-quitting occurred in 2026 over safety fears, driving a push for regulation impacting superintelligence."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Jensen Huang signals regret and returns to Nvidia",
+      "source": "Jensen Huang and the dark side of the founder myth. It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Jensen Huang returned to lead Nvidia after signaling regret over his resignation in a post."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Jensen Huang expressed regret about resigning from Nvidia in a post, and the board put him back in charge of the company.",
+      "source": "Jensen Huang and the dark side of the founder myth. It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly mentions Huang's post signaling regret about resigning and that the board placed him back in charge."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "Ford rehires experienced engineers after AI layoffs backfire",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The source text and title discuss Ford hiring 350 experienced engineers after AI-driven layoffs backfired."
+    },
+    {
+      "section": "office_blend",
+      "id": "w8",
+      "claim": "After saying AI would replace half of white-collar workers, Ford had to hire 350 \"gray beard\" engineers because it failed to value their product experience.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The source confirms Farley's statement on AI replacing white-collar workers and Poon's statement about hiring 350 experienced engineers due to not valuing their product experience."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "HPE builds AI layer for multicloud cost tracking",
+      "source": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick. HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "verdict": "supported",
+      "reason": "The source states HPE's FinOps team built an AI-powered semantic layer on AWS Quick for multicloud cost management."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Hewlett Packard Enterprise built an AI-powered semantic layer on AWS Quick so employees can ask natural language questions about cloud costs and get fast answers.",
+      "source": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick. HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "verdict": "supported",
+      "reason": "The source explicitly confirms HPE built an AI-powered semantic layer on AWS Quick to allow employees to ask natural language questions about cloud costs."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Louis Hyman rested while Anthropic's Claude organized a 1,600-person conference, illustrating how AI can give people extreme future shock.",
+      "source": "AI is giving people an extreme case of future shock. Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the\u2026",
+      "verdict": "supported",
+      "reason": "The source mentions Hyman resting while Anthropic's Claude organized a 1,600-person conference, under the headline that AI gives people extreme future shock."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w10",
+      "claim": "SAP announced plans to acquire French AI financial planning vendor Pigment to make it SAP's centerpiece planning platform.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "supported",
+      "reason": "The source confirms SAP announced a deal to acquire French AI financial planning vendor Pigment to position it as SAP's enterprise planning centerpiece."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w11",
+      "claim": "Zuora upgraded its on-call incident-triage agent to an open-weight model using Amazon Bedrock AgentCore and Amazon SageMaker AI.",
+      "source": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI. Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "verdict": "supported",
+      "reason": "The source confirms Zuora moved its incident-triage agent to an open-weight model using Amazon Bedrock AgentCore and Amazon SageMaker AI."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w12",
+      "claim": "Nice One replaced keyword search with AI-powered semantic search on Amazon Bedrock to support intent-aware Arabic product searches.",
+      "source": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock. Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "verdict": "supported",
+      "reason": "The source states Nice One replaced keyword search with AI-powered semantic search on Amazon Bedrock for intent-aware Arabic product search."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Perplexity coding agents audit web app code daily",
+      "source": "Perplexity\u2019s AI agents audit its code every morning \u2014 session switching is now 37% faster. While investigating the reason why Perplexity\u2019s web app was running slower in Safari, one of the company\u2019s coding agents exposed",
+      "verdict": "supported",
+      "reason": "The source states that Perplexity's AI agents audit its code every morning."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Perplexity's daily coding agent audits helped resolve web app slowness in Safari, resulting in 37% faster session switching.",
+      "source": "Perplexity\u2019s AI agents audit its code every morning \u2014 session switching is now 37% faster. While investigating the reason why Perplexity\u2019s web app was running slower in Safari, one of the company\u2019s coding agents exposed",
+      "verdict": "partial",
+      "reason": "The source mentions agent audits and 37% faster session switching, but truncates before confirming that the Safari slowness was resolved."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "Fermion Research compresses 26B model for Mac",
+      "source": "A startup shrank a 26B reasoning model to 4.8GB \u2014 it now runs on a MacBook Air. On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab\u2019s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model\u2019s",
+      "verdict": "supported",
+      "reason": "The source confirms that Fermion Research released a compressed version of a 26.4B model that runs on a MacBook Air."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "Fermion Research released Neutrino-2, shrinking a 26.4-billion-parameter reasoning model down to 4.8GB so it can run on a MacBook Air.",
+      "source": "A startup shrank a 26B reasoning model to 4.8GB \u2014 it now runs on a MacBook Air. On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab\u2019s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model\u2019s",
+      "verdict": "supported",
+      "reason": "The source directly states that Fermion Research released Neutrino-2, a compressed 26.4B model reduced to 4.8GB that runs on a MacBook Air."
+    },
+    {
+      "section": "concept",
+      "id": "d9",
+      "claim": "Hyrum's law describes how AI coding agents fill gaps in specifications with their own decisions, creating inferred behaviors that users eventually rely on as dependencies.",
+      "source": "Hyrum\u2019s law: When AI coding choices become dependencies. AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it.",
+      "verdict": "supported",
+      "reason": "The source outlines Hyrum's law in the context of AI agents filling specification gaps with decisions that become user dependencies."
+    },
+    {
+      "section": "long_read",
+      "id": "l2",
+      "claim": "Is It Still Worth Learning to Code in the Age of AI?",
+      "source": "Is It Still Worth Learning to Code in the Age of AI?. I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+      "verdict": "supported",
+      "reason": "The claim matches the exact headline provided in the source text."
+    },
+    {
+      "section": "long_read",
+      "id": "l2",
+      "claim": "The author of \"Build a Reasoning Model (From Scratch)\" addresses a reader's question about whether learning to code remains valuable as AI advances.",
+      "source": "Is It Still Worth Learning to Code in the Age of AI?. I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+      "verdict": "supported",
+      "reason": "The source confirms the author of 'Build a Reasoning Model (From Scratch)' was asked this exact question by a reader."
+    }
+  ]
+}
