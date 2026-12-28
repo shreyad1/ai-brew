@@ -1,0 +1,570 @@
+{
+  "generated_at": "2026-12-28T15:59:34.858765-06:00",
+  "warnings": [],
+  "failed_feeds": [
+    "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  ],
+  "sources": {
+    "n1": {
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:27:00+00:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+      "categories": [
+        "AI",
+        "OpenAI",
+        "Anthropic",
+        "ai safety"
+      ],
+      "image": null
+    },
+    "n2": {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T20:33:01+00:00",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "categories": [
+        "AI",
+        "Startups",
+        "OpenAI",
+        "TechCrunch Disrupt",
+        "TechCrunch Disrupt 2026"
+      ],
+      "image": null
+    },
+    "n3": {
+      "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "published": "2026-12-28T15:13:10+00:00",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
+      "categories": [
+        "AI",
+        "News",
+        "Policy",
+        "Politics"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n4": {
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "published": "2026-12-28T13:00:38+00:00",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "categories": [
+        "AI",
+        "Biz & IT",
+        "Security",
+        "exploits",
+        "security",
+        "vulnerabilities"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
+    },
+    "n5": {
+      "title": "I\u2019m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "published": "2026-12-28T13:00:00+00:00",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [\u2026]",
+      "categories": [
+        "AI",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n6": {
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "published": "2026-12-28T12:30:00+00:00",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [\u2026]",
+      "categories": [
+        "AI",
+        "Analysis",
+        "Report",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n7": {
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [\u2026]",
+      "categories": [
+        "AI",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n8": {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T22:15:00+00:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "chip export controls",
+        "Donald Trump",
+        "In Brief"
+      ],
+      "image": null
+    },
+    "w1": {
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-28T18:05:17+00:00",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "categories": [
+        "Amazon Bedrock",
+        "Amazon Bedrock AgentCore",
+        "Customer Solutions"
+      ],
+      "image": null
+    },
+    "w2": {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-28T17:08:11+00:00",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "categories": [
+        "Amazon Bedrock",
+        "Intermediate (200)",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w3": {
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-28T16:30:45+00:00",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Foundation models",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w4": {
+      "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+      "link": "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html",
+      "source": "CIO.com",
+      "published": "2026-12-28T14:12:16+00:00",
+      "summary": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn\u2019t necessarily mean fixing them before attackers strike. In 2026, several AI-assisted discoveries were followed by real-world exploitation, sometimes within days of disclosure. Here are 12 cases that show how quickly a security breakthrough can become an attack opportunity. Fortinet FortiWeb: Attackers steal credentials and create rogue admin accounts Fort",
+      "categories": [
+        "Artificial Intelligence, Risk Management, Security"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/09/4218257-0-02031300-1788519783-shutterstock_2545849245.jpg?quality=50&strip=all"
+    },
+    "w5": {
+      "title": "If AI speeds up coding, why don\u2019t companies see real benefits?",
+      "link": "https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html",
+      "source": "CIO.com",
+      "published": "2026-12-28T10:02:04+00:00",
+      "summary": "One of AI\u2019s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it\u2019s easy to double-check the work. The answer is either right or it isn\u2019t. As a result, it\u2019s possible to generate an infinite amount of training data, and give AIs an unlimited number of machine-speed learning opportunities. Coding is almost like that. An AI can write the code, and then it can be run through all the traditional checks to see if it works or not, and if it passes the test",
+      "categories": [
+        "Artificial Intelligence, Business IT Alignment, C-Suite, Careers, CIO, Digital Transformation, Emerging Technology, IT Leadership, IT Management, IT Strategy, ROI and Metrics"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261682-0-55205300-1798452123-original.jpg?quality=50&strip=all"
+    },
+    "w6": {
+      "title": "Making AI intelligence a collective effort",
+      "link": "https://www.cio.com/article/4263166/making-ai-intelligence-a-collective-effort.html",
+      "source": "CIO.com",
+      "published": "2026-12-25T10:01:51+00:00",
+      "summary": "The next real gains in tech will come from collective intelligence where multiple specialized and independently built agents can collaborate, negotiate, and reason together. And as we look ahead, the practical question is how to move from individual model capacity to the system-level dynamics of agent collectives. That means a change in systems architecture, not just better models. From connected silos to coordinated collectives The tech industry has made rapid progress on foundational connectiv",
+      "categories": [
+        "Artificial Intelligence, Emerging Technology, IT Leadership, IT Management, IT Strategy"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/08/4213902-0-63479300-1787707194-Artificial-intelligence-AI-chip-on-a-circuit-board-illustration.webp"
+    },
+    "w7": {
+      "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
+      "link": "https://www.cio.com/article/4265171/ai-is-embedding-intelligence-and-efficiency-into-the-it-operations-landscape-at-lower-costs.html",
+      "source": "CIO.com",
+      "published": "2026-12-25T08:43:53+00:00",
+      "summary": "Enterprise technology architectures have undergone significant change over the last decade as core technology hardware infrastructure adapted to the cloud, \u2018software-defined\u2019 protocols became prevalent, applications became modular & agile with microservices and technology access was routed via multiple interfaces. This has 2 implications for CIOs \u2013 One, the complexity of managing IT architecture has increased and two, the demands on what technology should deliver to business have also increased.",
+      "categories": [
+        "Artificial Intelligence, Machine Learning"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4265171-0-53024000-1798188232-ML.png"
+    },
+    "w8": {
+      "title": "What IT leaders should know about open-weight AI models",
+      "link": "https://www.cio.com/article/4263241/what-it-leaders-should-know-about-open-weight-ai-models.html",
+      "source": "CIO.com",
+      "published": "2026-12-24T10:02:51+00:00",
+      "summary": "Open-weight AI models are making rapid inroads into the enterprise of late as IT leaders increasingly look for flexibility and control that proprietary closed-weight models such as ChatGPT and Claude often can\u2019t provide. In contrast to many popular LLMs, an open-weight model\u2019s trained weights and biases are publicly accessible, enabling IT teams to run the model on local infrastructure and fine-tune it for an organization\u2019s specific needs. Open-weight neural networks have existed for years, even",
+      "categories": [
+        "Artificial Intelligence, IT Operations, IT Strategy"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4263241-0-99392700-1798106570-luke-hales-fN3HqYX3MBg-unsplash.jpg?quality=50&strip=all"
+    },
+    "w9": {
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-24T01:38:04+00:00",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Announcements"
+      ],
+      "image": null
+    },
+    "w10": {
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-23T23:54:25+00:00",
+      "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "categories": [
+        "AWS Quick",
+        "Customer Solutions"
+      ],
+      "image": null
+    },
+    "w11": {
+      "title": "Seattle\u2019s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-23T21:52:19+00:00",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "categories": [
+        "AWS Quick",
+        "Foundational (100)",
+        "Thought Leadership"
+      ],
+      "image": null
+    },
+    "w12": {
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-23T16:21:50+00:00",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "categories": [
+        "Announcements",
+        "AWS Quick",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w13": {
+      "title": "Lessons learned when AI-driven layoffs backfire",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "source": "CIO.com",
+      "published": "2026-12-23T10:02:36+00:00",
+      "summary": "In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "categories": [
+        "Artificial Intelligence, C-Suite, Careers, CIO, Emerging Technology, Employee Experience, IT Leadership, IT Management, IT Strategy, Staff Management"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261671-0-16325900-1798020155-shutterstock_2467133239.jpg?quality=50&strip=all"
+    },
+    "w14": {
+      "title": "6 IT jobs earning more in 2027",
+      "link": "https://www.cio.com/article/4259616/6-tech-jobs-earning-the-most-in-2027.html",
+      "source": "CIO.com",
+      "published": "2026-12-23T10:01:57+00:00",
+      "summary": "The Robert Half 2027 Salary Guide reports that technology and IT salaries are becoming increasingly competitive as organizations look to hire professionals with specialized skills in data, AI, cybersecurity, and cloud modernization. Many companies have realized AI plans and now look for talent to oversee, maintain, and manage automation. Tech leaders were asked of their hiring plans for 2027, and 72% said they\u2019re expecting to make more competitive offers, while 65% said they\u2019re offering salaries",
+      "categories": [
+        "Careers, Industry, IT Skills and Training, Markets, Roles, Technology Industry"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4259616-0-38445000-1798020116-shutterstock_591060992-100938846-orig-100943918-orig.jpg?quality=50&strip=all"
+    },
+    "w15": {
+      "title": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019",
+      "link": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
+      "source": "CIO.com",
+      "published": "2026-12-23T01:53:13+00:00",
+      "summary": "SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "categories": [
+        "Artificial Intelligence, Mergers and Acquisitions, SAP, Vendors and Providers"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4239657-0-44049400-1792755521-shutterstock_editorial_1347234716.jpg?quality=50&strip=all"
+    },
+    "u1": {
+      "title": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the\u2026",
+      "categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence"
+      ],
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "date_mentioned": null
+    },
+    "u2": {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-28T17:08:11+00:00",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "categories": [
+        "Amazon Bedrock",
+        "Intermediate (200)",
+        "Technical How-to"
+      ],
+      "image": null,
+      "date_mentioned": null
+    },
+    "d1": {
+      "title": "OpenSSH packed more than a year\u2019s worth of changes into 10 weeks \u2014 with help from AI",
+      "link": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
+      "source": "The New Stack",
+      "published": "2026-12-28T18:44:24+00:00",
+      "summary": "In the nearly three months since OpenSSH 10.6 came out, the project\u2019s maintainers say they\u2019ve committed more changes to the",
+      "categories": [
+        "AI",
+        "Open Source",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/9e53026f-allison-saeng-p41rhm6ivjo-unsplash-1-1024x576.jpg"
+    },
+    "d2": {
+      "title": "Human code review may not survive 2027",
+      "link": "https://thenewstack.io/human-code-review-2027/",
+      "source": "The New Stack",
+      "published": "2026-12-28T16:01:00+00:00",
+      "summary": "AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building.",
+      "categories": [
+        "AI"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/d5021721-tai-bui-grcmd1fvucy-unsplash-1024x683.jpg"
+    },
+    "d3": {
+      "title": "Perplexity\u2019s AI agents audit its code every morning \u2014 session switching is now 37% faster",
+      "link": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+      "source": "The New Stack",
+      "published": "2026-12-26T15:00:00+00:00",
+      "summary": "While investigating the reason why Perplexity\u2019s web app was running slower in Safari, one of the company\u2019s coding agents exposed",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Frontend Development"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/f5e03689-getty-images-gqt9thjodyc-unsplash-1024x559.jpg"
+    },
+    "d4": {
+      "title": "An AI coding agent was asked to debug a failing Ruby test \u2014 it debugged the wrong program instead",
+      "link": "https://thenewstack.io/ruby-ai-agent-debugger/",
+      "source": "The New Stack",
+      "published": "2026-12-25T20:09:27+00:00",
+      "summary": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent\u2019s shell tool waits for",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Programming Languages"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/5db329e1-alex-shuper-qsunqxc4age-unsplash-1024x576.jpg"
+    },
+    "d5": {
+      "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+      "link": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+      "source": "The New Stack",
+      "published": "2026-12-25T16:16:42+00:00",
+      "summary": "Earendil\u2019s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing.",
+      "categories": [
+        "AI Agents",
+        "Developer tools"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/25f183b8-screenshot-tool-20261225112757-1024x576.png"
+    },
+    "l1": {
+      "title": "Silicon Valley Found the First Alien Civilization",
+      "link": "https://www.thealgorithmicbridge.com/p/silicon-valley-found-the-first-alien",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-26T15:15:51+00:00",
+      "summary": "It was hiding here, on Earth!",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!Or01!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76bcfe5a-e26b-44bd-9756-80de314a4ba4_1727x911.png"
+    },
+    "l2": {
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "source": "Ahead of AI",
+      "published": "2026-12-21T23:10:40+00:00",
+      "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+      "categories": [],
+      "image": null
+    },
+    "l3": {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "link": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "source": "Ahead of AI",
+      "published": "2026-12-21T22:53:28+00:00",
+      "summary": "Hi, I\u2019m Sebastian Raschka.",
+      "categories": [],
+      "image": null
+    },
+    "l4": {
+      "title": "Machines I Built in My Sleep",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "source": "One Useful Thing",
+      "published": "2026-12-21T19:38:51+00:00",
+      "summary": "Led by Opus 5.6, things are changing fast",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg"
+    },
+    "l5": {
+      "title": "Anthropic Just Made a Terrible Mistake",
+      "link": "https://www.thealgorithmicbridge.com/p/anthropic-just-made-a-terrible-mistake",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-21T16:49:05+00:00",
+      "summary": "People are unsubscribing en masse",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!xbGa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F053dd7bf-e7a1-4e1e-a9d1-9634a85e6a93_1200x798.jpeg"
+    },
+    "l6": {
+      "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects",
+      "published": "2026-12-19T14:24:43+00:00",
+      "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "categories": [],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png"
+    },
+    "l7": {
+      "title": "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
+      "link": "https://www.thealgorithmicbridge.com/p/why-i-dont-trust-ai-predictions-even",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-18T14:45:58+00:00",
+      "summary": "Is the AI industry always right?",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!D_g2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0331a57-a889-4d64-8d38-02b2fc0a9395_1672x941.png"
+    },
+    "l8": {
+      "title": "Building AI agents with Angie Jones",
+      "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-16T17:06:32+00:00",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+    }
+  },
+  "llm_draft": {
+    "glance": [
+      {
+        "id": "n3",
+        "summary": "Donald Trump will allow legislation restricting AI chip exports to China to become law without his signature."
+      },
+      {
+        "id": "n1",
+        "summary": "Perplexity introduced a word-guessing game designed to accurately measure frontier AI model capabilities."
+      },
+      {
+        "id": "w10",
+        "summary": "Hewlett Packard Enterprise built an AI-powered system allowing staff to query multicloud costs in seconds."
+      },
+      {
+        "id": "w13",
+        "summary": "Ford rehired 350 experienced engineers after earlier leadership forecasts that AI would replace white-collar staff."
+      }
+    ],
+    "big_pour": [
+      {
+        "id": "n3",
+        "headline": "Trump allows AI chip export bill to become law",
+        "teaser": "AI chip export bill passes",
+        "summary": "President Donald Trump announced he will not sign a bill limiting China's access to advanced AI chips, calling it \"misguided,\" but will allow the legislation to become law.",
+        "why": "It changes international rules for advanced AI chips despite objections from the president.",
+        "explain": {
+          "kid": "President Donald Trump said he will not sign a rule stopping China from getting advanced AI chips because he thinks it is \"misguided.\" Still, he will let the bill become law anyway.",
+          "pm": "New export controls limiting China's access to advanced AI chips will take effect. President Donald Trump posted that the bill is \"misguided\" and refused to sign it, but will let it become law.",
+          "engineer": "Legislation limiting China's access to advanced AI chips will become law without President Donald Trump's signature. Trump publicly called the export controls \"misguided\" and warned they will do \"serious damage\" to relations with China."
+        }
+      },
+      {
+        "id": "n1",
+        "headline": "Perplexity tests frontier AI with a word game",
+        "teaser": "Benchmarking frontier AI models",
+        "summary": "Perplexity has created a word-guessing game to accurately measure the capabilities of frontier AI models, though the company notes the evaluation process is not simple."
+      },
+      {
+        "id": "n2",
+        "headline": "Five lessons for AI startups competing in 2027",
+        "teaser": "Advice for AI startup founders",
+        "summary": "As OpenAI and Anthropic expand into new markets, an investor and two technology executives shared five lessons to help AI startup founders remain competitive in 2027."
+      }
+    ],
+    "office_blend": [
+      {
+        "id": "w10",
+        "headline": "HPE automates multicloud cost queries with AI",
+        "teaser": "Self-service multicloud cost tracking",
+        "summary": "Hewlett Packard Enterprise built an AI semantic layer on AWS Quick, enabling employees and leaders to ask plain-language questions about multicloud costs and get trusted answers in seconds."
+      },
+      {
+        "id": "w13",
+        "headline": "Ford rehires veteran engineers after AI job predictions",
+        "teaser": "Ford brings back experienced talent",
+        "summary": "After its chief executive predicted AI would replace half of US white-collar jobs, Ford rehired 350 experienced engineers to regain knowledge missed from earlier product cycles."
+      }
+    ],
+    "still_roasting": [
+      {
+        "id": "u2",
+        "summary": "Amazon Bedrock Managed Agents for OpenAI previewed a managed system running Codex loops while keeping inference on Bedrock and tools on user compute."
+      }
+    ],
+    "quick_sips": [
+      {
+        "id": "w1",
+        "summary": "WEX built an identity-aware gateway on Amazon Bedrock AgentCore to govern access for 6,500 people and AI agents."
+      },
+      {
+        "id": "w9",
+        "summary": "Amazon Bedrock AgentCore added support for third-party guardrails to check prompts, responses, and tool interactions outside agent code."
+      },
+      {
+        "id": "n8",
+        "summary": "Donald Trump warned Republicans that new chip export controls could cause World War III and make Taiwan attacks inevitable."
+      }
+    ],
+    "builder": {
+      "stories": [
+        {
+          "id": "d1",
+          "label": "Open source speedup",
+          "headline": "OpenSSH ships rapid updates with AI assistance",
+          "summary": "Maintainers of OpenSSH used AI assistance to commit over a year's worth of updates in ten weeks following the release of version 10.6."
+        },
+        {
+          "id": "d3",
+          "label": "Performance audit",
+          "headline": "Perplexity coding agents speed up session switching",
+          "summary": "Perplexity runs daily AI coding agent audits that identified Safari slowdowns, leading to a 37% speedup in web app session switching."
+        }
+      ]
+    },
+    "long_read": {
+      "id": "l8",
+      "headline": "Building AI agents with Angie Jones",
+      "summary": "The newsletter highlights Angie Jones explaining why near-total AI adoption barely improved shipping speed at Block, and how developers can build and secure agents."
+    }
+  },
+  "first_check": {
+    "n3": [
+      "quote \"misguided,\" is not copied exactly from the source"
+    ]
+  },
+  "dropped": [],
+  "explain_dropped": []
+}

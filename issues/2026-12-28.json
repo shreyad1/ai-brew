@@ -1,0 +1,175 @@
+{
+  "glance": [
+    {
+      "id": "n3",
+      "headline": "Trump allows AI chip export bill to become law",
+      "teaser": "AI chip export bill passes",
+      "summary": "President Donald Trump says he will not sign a bill limiting China's access to advanced AI chips, calling it \"misguided\", but will allow the legislation to become law.",
+      "why": "It limits China's access to advanced AI chips despite objections from President Donald Trump.",
+      "explain": {
+        "kid": "President Donald Trump says he will not sign a bill stopping China from getting advanced AI chips because he thinks it is \"misguided\". Still, he will let the bill become law.",
+        "pm": "New export controls limiting China's access to advanced AI chips will take effect. President Donald Trump posted that the bill is \"misguided\" and refused to sign it, but will let it become law.",
+        "engineer": "As reported earlier by CNBC, President Donald Trump stated he will not sign a tougher export control bill limiting China's access to advanced AI chips, but will allow it to become law. In a Truth Social post on Sunday, Trump wrote that the new legislation is \"misguided\" and will cause \"serious damage to our relationship with China.\""
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n1",
+      "summary": "Perplexity introduced a word-guessing game designed to accurately measure frontier AI model capabilities.",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w10",
+      "summary": "Hewlett Packard Enterprise built an AI-powered system allowing staff to query multicloud costs in seconds.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w13",
+      "summary": "Ford rehired 350 experienced engineers after earlier leadership forecasts that AI would replace white-collar staff.",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261671-0-16325900-1798020155-shutterstock_2467133239.jpg?quality=50&strip=all"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n3",
+      "headline": "Trump allows AI chip export bill to become law",
+      "teaser": "AI chip export bill passes",
+      "summary": "President Donald Trump says he will not sign a bill limiting China's access to advanced AI chips, calling it \"misguided\", but will allow the legislation to become law.",
+      "why": "It limits China's access to advanced AI chips despite objections from President Donald Trump.",
+      "explain": {
+        "kid": "President Donald Trump says he will not sign a bill stopping China from getting advanced AI chips because he thinks it is \"misguided\". Still, he will let the bill become law.",
+        "pm": "New export controls limiting China's access to advanced AI chips will take effect. President Donald Trump posted that the bill is \"misguided\" and refused to sign it, but will let it become law.",
+        "engineer": "As reported earlier by CNBC, President Donald Trump stated he will not sign a tougher export control bill limiting China's access to advanced AI chips, but will allow it to become law. In a Truth Social post on Sunday, Trump wrote that the new legislation is \"misguided\" and will cause \"serious damage to our relationship with China.\""
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n1",
+      "headline": "Perplexity tests frontier AI with a word game",
+      "teaser": "Benchmarking frontier AI models",
+      "summary": "Perplexity has created a word-guessing game to accurately measure the capabilities of frontier AI models, though the company notes the evaluation process is not simple.",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n2",
+      "headline": "Five lessons for AI startups competing in 2027",
+      "teaser": "Advice for AI startup founders",
+      "summary": "As OpenAI and Anthropic expand into new markets, an investor and two technology executives shared five lessons to help AI startup founders remain competitive in 2027.",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w10",
+      "headline": "HPE automates multicloud cost queries with AI",
+      "teaser": "Self-service multicloud cost tracking",
+      "summary": "Hewlett Packard Enterprise built an AI semantic layer on AWS Quick, enabling employees and leaders to ask plain-language questions about multicloud costs and get trusted answers in seconds.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w13",
+      "headline": "Ford rehires veteran engineers after AI job predictions",
+      "teaser": "Ford brings back experienced talent",
+      "summary": "After its chief executive predicted AI would replace half of US white-collar jobs, Ford rehired 350 experienced engineers to regain knowledge missed from earlier product cycles.",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261671-0-16325900-1798020155-shutterstock_2467133239.jpg?quality=50&strip=all"
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u2",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI previewed a managed system running Codex loops while keeping inference on Bedrock and tools on user compute.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "w1",
+      "summary": "WEX built an identity-aware gateway on Amazon Bedrock AgentCore to govern access for 6,500 people and AI agents.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w9",
+      "summary": "Amazon Bedrock AgentCore added support for third-party guardrails to check prompts, responses, and tool interactions outside agent code.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "n8",
+      "summary": "Donald Trump warned Republicans that new chip export controls could cause World War III and make Taiwan attacks inevitable.",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d1",
+        "label": "Open source speedup",
+        "headline": "OpenSSH ships rapid updates with AI assistance",
+        "summary": "Maintainers of OpenSSH used AI assistance to commit over a year's worth of updates in ten weeks following the release of version 10.6.",
+        "link": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/9e53026f-allison-saeng-p41rhm6ivjo-unsplash-1-1024x576.jpg"
+      },
+      {
+        "id": "d3",
+        "label": "Performance audit",
+        "headline": "Perplexity coding agents speed up session switching",
+        "summary": "Perplexity runs daily AI coding agent audits that identified Safari slowdowns, leading to a 37% speedup in web app session switching.",
+        "link": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/f5e03689-getty-images-gqt9thjodyc-unsplash-1024x559.jpg"
+      }
+    ],
+    "concept": null
+  },
+  "long_read": {
+    "id": "l8",
+    "headline": "Building AI agents with Angie Jones",
+    "summary": "The newsletter highlights Angie Jones explaining why near-total AI adoption barely improved shipping speed at Block, and how developers can build and secure agents.",
+    "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+  },
+  "number": 55,
+  "date_iso": "2026-12-28",
+  "date_long": "Monday \u00b7 28 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-28",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
