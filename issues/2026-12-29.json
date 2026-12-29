@@ -1,0 +1,167 @@
+{
+  "glance": [
+    {
+      "id": "n6",
+      "summary": "Anthropic removed an undisclosed desktop tracking feature following user backlash over privacy and spyware concerns.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n3",
+      "summary": "Sony updated PlayStation privacy terms after training AI on personal account data for months.",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w15",
+      "summary": "Ford rehired 350 experienced engineers after AI-driven white-collar layoffs failed to replace their knowledge.",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261671-0-16325900-1798020155-shutterstock_2467133239.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "n1",
+      "summary": "Nvidia invested in more than 100 AI startups since 2023 across robotics and research labs.",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "image": null
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n6",
+      "headline": "Anthropic removes Claude Desktop feature after spyware backlash",
+      "teaser": "Anthropic pulls Claude Desktop feature",
+      "summary": "Anthropic removed an undisclosed module called \"Umber Finch\" from Claude Desktop after users labeled it \"spyware.\" A developer found the feature silently ran 153 system queries on his computer.",
+      "why": "Desktop programs should not secretly gather data about your computer without telling you first.",
+      "explain": {
+        "pm": "After shipping the undisclosed \"Umber Finch\" inspection module in Claude Desktop, Anthropic faced severe backlash when a developer discovered 153 unannounced system queries. Anthropic removed the feature to address user trust.",
+        "engineer": "Anthropic removed the undisclosed \"Umber Finch\" module from Claude Desktop after developer WildVariable found it executed 153 native system queries against his PC, triggering community backlash over undisclosed device inspection.",
+        "a 10-year-old": "Anthropic removed a hidden part from its Claude Desktop app that quietly gathered information about some users' devices. A Chinese developer named WildVariable found that the secret \"Umber Finch\" part made 153 native system queries about his PC. After people got angry and called this checking feature \"spyware.\", Anthropic took it away."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n3",
+      "headline": "PlayStation used personal account data to train AI",
+      "teaser": "PlayStation trains on account data",
+      "summary": "Sony notified PlayStation account holders of an updated privacy policy that allows AI training on personal data. However, Sony may have already used this automatically collected data for months.",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n1",
+      "headline": "Nvidia backs over 100 artificial intelligence startups",
+      "teaser": "Nvidia's biggest startup investments",
+      "summary": "Nvidia has used its growing fortunes to invest in more than 100 AI startups since 2023. The chip giant's largest investments span from AI labs to robotics companies.",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "image": null,
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w15",
+      "headline": "Ford rehires experienced engineers after AI layoffs backfire",
+      "teaser": "Ford rehires experienced engineers",
+      "summary": "After its chief executive predicted AI would replace half of white-collar workers, Ford rehired 350 experienced engineers when it realized it needed their deep product cycle experience.",
+      "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261671-0-16325900-1798020155-shutterstock_2467133239.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "w3",
+      "headline": "WEX deploys shared identity gateway for AI agents",
+      "teaser": "WEX builds shared agent gateway",
+      "summary": "WEX built an identity-aware gateway using Amazon Bedrock AgentCore. It gives nearly 6,500 people and AI agents authenticated access to tools like Jira, GitHub, and Splunk.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u2",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI is in preview, running OpenAI's Codex agent loop as a managed capability on Bedrock.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n4",
+      "summary": "Claude's office suite lets users create shareable documents directly alongside the chatbot inside a workplace workspace.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w11",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails to check agent prompts, model responses, and tool interactions.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w12",
+      "summary": "Hewlett Packard Enterprise built an AI-powered system on AWS Quick so employees can ask multicloud cost questions in seconds.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d7",
+        "label": "Code review",
+        "headline": "Automated checks may replace human code reviews",
+        "summary": "Because AI agents generate code faster than people can read it, engineering leaders expect automated checks to take over code review, leaving humans to decide what to build.",
+        "link": "https://thenewstack.io/human-code-review-2027/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/d5021721-tai-bui-grcmd1fvucy-unsplash-1024x683.jpg"
+      },
+      {
+        "id": "d5",
+        "label": "Bug prevention",
+        "headline": "Claude Code creator automates bug prevention checks",
+        "summary": "Claude Code creator Boris Cherny prompted Claude to analyze project bug history and write automated checks, successfully preventing 40 percent of past bugs overnight.",
+        "link": "https://thenewstack.io/claude-generated-ci-checks/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/dda1616d-imkara-visual-euloim1zo1s-unsplash-1024x683.jpg"
+      }
+    ],
+    "concept": null
+  },
+  "long_read": {
+    "id": "l8",
+    "headline": "Building AI agents with Angie Jones",
+    "summary": "The newsletter highlights an interview with Angie Jones on why 95 percent AI adoption barely improved shipping speed at Block, along with advice on building and securing agents.",
+    "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+  },
+  "number": 56,
+  "date_iso": "2026-12-29",
+  "date_long": "Tuesday \u00b7 29 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-29",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}

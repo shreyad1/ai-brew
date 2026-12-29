@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-29",
+  "claims": 34,
+  "supported": 27,
+  "partial": 6,
+  "unsupported": 1,
+  "faithfulness": 0.882,
+  "flagged": [
+    {
+      "section": "glance",
+      "id": "n3",
+      "claim": "Sony updated PlayStation privacy terms after training AI on personal account data for months.",
+      "source": "PlayStation has been training AI on your personal data for months. Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states Sony 'may have been' training AI on personal data for the last few months, not as an established fact."
+    },
+    {
+      "section": "glance",
+      "id": "w15",
+      "claim": "Ford rehired 350 experienced engineers after AI-driven white-collar layoffs failed to replace their knowledge.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "unsupported",
+      "reason": "The source quotes a CEO speech about AI replacing white-collar workers, but does not state that Ford conducted AI-driven layoffs before rehiring the engineers."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Anthropic removed the feature to address user trust.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "partial",
+      "reason": "The source notes it was removed following backlash describing it as spyware, but does not explicitly state it was done 'to address user trust'."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "PlayStation used personal account data to train AI",
+      "source": "PlayStation has been training AI on your personal data for months. Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states Sony 'may have been using' the data to train AI, not that it definitively did."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "Nvidia has used its growing fortunes to invest in more than 100 AI startups since 2023.",
+      "source": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots. Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "verdict": "partial",
+      "reason": "The source mentions investments 'over the last few years' rather than definitively 'since 2023', which is only in the headline."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n4",
+      "claim": "Claude's office suite lets users create shareable documents directly alongside the chatbot inside a workplace workspace.",
+      "source": "Claude\u2019s office suite is a logical step toward workplace slopification. Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions having a place to build shareable documents alongside the chatbot, but does not explicitly mention a 'workplace workspace'."
+    },
+    {
+      "section": "long_read",
+      "id": "l8",
+      "claim": "The newsletter highlights an interview with Angie Jones on why 95 percent AI adoption barely improved shipping speed at Block, along with advice on building and securing agents.",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "partial",
+      "reason": "The source mentions Angie Jones explaining these topics, but does not state that it is an interview in a newsletter."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "Anthropic removed an undisclosed desktop tracking feature following user backlash over privacy and spyware concerns.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Anthropic removed an undisclosed module from Claude Desktop that silently gathered device information after backlash calling it spyware."
+    },
+    {
+      "section": "glance",
+      "id": "n3",
+      "claim": "Sony updated PlayStation privacy terms after training AI on personal account data for months.",
+      "source": "PlayStation has been training AI on your personal data for months. Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states Sony 'may have been' training AI on personal data for the last few months, not as an established fact."
+    },
+    {
+      "section": "glance",
+      "id": "w15",
+      "claim": "Ford rehired 350 experienced engineers after AI-driven white-collar layoffs failed to replace their knowledge.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "unsupported",
+      "reason": "The source quotes a CEO speech about AI replacing white-collar workers, but does not state that Ford conducted AI-driven layoffs before rehiring the engineers."
+    },
+    {
+      "section": "glance",
+      "id": "n1",
+      "claim": "Nvidia invested in more than 100 AI startups since 2023 across robotics and research labs.",
+      "source": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots. Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "verdict": "supported",
+      "reason": "The source directly states Nvidia has invested in more than 100 AI startups since 2023, across AI labs and robots."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Anthropic removes Claude Desktop feature after spyware backlash",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic removed the feature from Claude Desktop following backlash describing it as spyware."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Anthropic removed an undisclosed module called \"Umber Finch\" from Claude Desktop after users labeled it \"spyware.\" A developer found the feature silently ran 153 system queries on his computer.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "All details, including the module name, the spyware label, and the 153 system queries found by a developer, are directly supported by the source."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Desktop programs should not secretly gather data about your computer without telling you first.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "This is a normative opinion/framing statement based on the source's topic and introduces no unsubstantiated facts."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "After shipping the undisclosed \"Umber Finch\" inspection module in Claude Desktop, Anthropic faced severe backlash when a developer discovered 153 unannounced system queries.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms the undisclosed Umber Finch module ran 153 native system queries and caused backlash describing it as spyware."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Anthropic removed the feature to address user trust.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "partial",
+      "reason": "The source notes it was removed following backlash describing it as spyware, but does not explicitly state it was done 'to address user trust'."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Anthropic removed the undisclosed \"Umber Finch\" module from Claude Desktop after developer WildVariable found it executed 153 native system queries against his PC, triggering community backlash over undisclosed device inspection.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "Every element of the claim is directly corroborated by the source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "Anthropic removed a hidden part from its Claude Desktop app that quietly gathered information about some users' devices.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states Anthropic removed an intrusive, undisclosed module from Claude Desktop that silently gathered information about some users' devices."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "A Chinese developer named WildVariable found that the secret \"Umber Finch\" part made 153 native system queries about his PC.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states Chinese developer WildVariable found the undisclosed 'Umber Finch' module performed 153 native system queries about his PC."
+    },
+    {
+      "section": "big_pour",
+      "id": "n6",
+      "claim": "After people got angry and called this checking feature \"spyware.\", Anthropic took it away.",
+      "source": "Anthropic removes Claude feature that silently scanned your devices. Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+      "verdict": "supported",
+      "reason": "Anthropic removed the inspection module following backlash that described it as spyware."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "PlayStation used personal account data to train AI",
+      "source": "PlayStation has been training AI on your personal data for months. Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [\u2026]",
+      "verdict": "partial",
+      "reason": "The source states Sony 'may have been using' the data to train AI, not that it definitively did."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Sony notified PlayStation account holders of an updated privacy policy that allows AI training on personal data.",
+      "source": "PlayStation has been training AI on your personal data for months. Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [\u2026]",
+      "verdict": "supported",
+      "reason": "The text confirms Sony sent a notification regarding an updated privacy policy allowing AI training on personal data."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "However, Sony may have already used this automatically collected data for months.",
+      "source": "PlayStation has been training AI on your personal data for months. Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [\u2026]",
+      "verdict": "supported",
+      "reason": "The text explicitly states Sony may have been using this automatically collected data for the last few months."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "Nvidia backs over 100 artificial intelligence startups",
+      "source": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots. Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "verdict": "supported",
+      "reason": "The source states Nvidia has invested in more than 100 AI startups."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "Nvidia has used its growing fortunes to invest in more than 100 AI startups since 2023.",
+      "source": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots. Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "verdict": "partial",
+      "reason": "The source mentions investments 'over the last few years' rather than definitively 'since 2023', which is only in the headline."
+    },
+    {
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "The chip giant's largest investments span from AI labs to robotics companies.",
+      "source": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots. Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "verdict": "supported",
+      "reason": "The headline and text directly support that its biggest investments span from AI labs to robots."
+    },
+    {
+      "section": "office_blend",
+      "id": "w15",
+      "claim": "Ford rehires experienced engineers after AI layoffs backfire",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "The title and text state that Ford rehired experienced engineers after AI-driven layoffs backfired."
+    },
+    {
+      "section": "office_blend",
+      "id": "w15",
+      "claim": "After its chief executive predicted AI would replace half of white-collar workers, Ford rehired 350 experienced engineers when it realized it needed their deep product cycle experience.",
+      "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
+      "verdict": "supported",
+      "reason": "All details, including Farley's prediction and the hiring of 350 experienced engineers, are directly supported by the source."
+    },
+    {
+      "section": "office_blend",
+      "id": "w3",
+      "claim": "WEX deploys shared identity gateway for AI agents",
+      "source": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore. How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "verdict": "supported",
+      "reason": "The source confirms WEX built a shared identity gateway for people and AI agents."
+    },
+    {
+      "section": "office_blend",
+      "id": "w3",
+      "claim": "WEX built an identity-aware gateway using Amazon Bedrock AgentCore.",
+      "source": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore. How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "verdict": "supported",
+      "reason": "The source directly states that WEX built the identity-aware gateway using Amazon Bedrock AgentCore."
+    },
+    {
+      "section": "office_blend",
+      "id": "w3",
+      "claim": "It gives nearly 6,500 people and AI agents authenticated access to tools like Jira, GitHub, and Splunk.",
+      "source": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore. How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "verdict": "supported",
+      "reason": "The source confirms access is provided to nearly 6,500 people and AI agents for enterprise systems including Jira, GitHub, and Splunk."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u2",
+      "claim": "Amazon Bedrock Managed Agents for OpenAI is in preview, running OpenAI's Codex agent loop as a managed capability on Bedrock.",
+      "source": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview). Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "verdict": "supported",
+      "reason": "All facts stated are directly mentioned in the source."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n4",
+      "claim": "Claude's office suite lets users create shareable documents directly alongside the chatbot inside a workplace workspace.",
+      "source": "Claude\u2019s office suite is a logical step toward workplace slopification. Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [\u2026]",
+      "verdict": "partial",
+      "reason": "The source mentions having a place to build shareable documents alongside the chatbot, but does not explicitly mention a 'workplace workspace'."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w11",
+      "claim": "Amazon Bedrock AgentCore now supports third-party guardrails to check agent prompts, model responses, and tool interactions.",
+      "source": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore. Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "verdict": "supported",
+      "reason": "The claim accurately reflects the source regarding third-party guardrails on Amazon Bedrock AgentCore."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w12",
+      "claim": "Hewlett Packard Enterprise built an AI-powered system on AWS Quick so employees can ask multicloud cost questions in seconds.",
+      "source": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick. HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "verdict": "supported",
+      "reason": "The claim accurately summarizes the details provided in the source."
+    },
+    {
+      "section": "builder",
+      "id": "d7",
+      "claim": "Automated checks may replace human code reviews",
+      "source": "Human code review may not survive 2027. AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building.",
+      "verdict": "supported",
+      "reason": "The source states engineering leaders expect automated checks to take over from human code review."
+    },
+    {
+      "section": "builder",
+      "id": "d7",
+      "claim": "Because AI agents generate code faster than people can read it, engineering leaders expect automated checks to take over code review, leaving humans to decide what to build.",
+      "source": "Human code review may not survive 2027. AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building.",
+      "verdict": "supported",
+      "reason": "Every point in the claim is directly supported by the source text."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "Claude Code creator automates bug prevention checks",
+      "source": "Claude Code\u2019s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.. Claude Code creator Boris Cherny prompted Claude to review a project\u2019s entire bug history and to write CI checks that",
+      "verdict": "supported",
+      "reason": "The source supports that Claude Code's creator used AI to write CI checks to prevent bugs."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "Claude Code creator Boris Cherny prompted Claude to analyze project bug history and write automated checks, successfully preventing 40 percent of past bugs overnight.",
+      "source": "Claude Code\u2019s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.. Claude Code creator Boris Cherny prompted Claude to review a project\u2019s entire bug history and to write CI checks that",
+      "verdict": "supported",
+      "reason": "The source confirms Boris Cherny prompted Claude to review bug history and write CI checks, reaching 40% overnight."
+    },
+    {
+      "section": "long_read",
+      "id": "l8",
+      "claim": "Building AI agents with Angie Jones",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "supported",
+      "reason": "The claim is an exact match for the source title."
+    },
+    {
+      "section": "long_read",
+      "id": "l8",
+      "claim": "The newsletter highlights an interview with Angie Jones on why 95 percent AI adoption barely improved shipping speed at Block, along with advice on building and securing agents.",
+      "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "verdict": "partial",
+      "reason": "The source mentions Angie Jones explaining these topics, but does not state that it is an interview in a newsletter."
+    }
+  ]
+}
