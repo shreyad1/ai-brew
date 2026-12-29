@@ -1,348 +1,268 @@
 {
   "date": "2026-12-28",
-  "claims": 39,
-  "supported": 34,
-  "partial": 4,
-  "unsupported": 1,
-  "faithfulness": 0.923,
+  "claims": 28,
+  "supported": 22,
+  "partial": 6,
+  "unsupported": 0,
+  "faithfulness": 0.893,
   "flagged": [
     {
       "section": "glance",
-      "id": "n3",
-      "claim": "President Donald Trump says he will not sign a bill stopping China from getting advanced AI chips because he thinks it is \"misguided\".",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "partial",
-      "reason": "The source describes the bill as 'limiting' access to advanced AI chips rather than 'stopping' China from getting them entirely."
-    },
-    {
-      "section": "glance",
       "id": "n1",
-      "claim": "Perplexity introduced a word-guessing game designed to accurately measure frontier AI model capabilities.",
-      "source": "Can a word-guessing game keep AI under control?. Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
-      "verdict": "unsupported",
-      "reason": "The source mentions Perplexity and a word-guessing game separately, but does not state that Perplexity introduced a word-guessing game."
+      "claim": "AI is squeezing junior programmers while increasing demand for workers defending against cyber threats.",
+      "source": "AI\u2019s gift to workers in 2027 could be more security holes to patch. AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "verdict": "partial",
+      "reason": "The source states that AI is 'potentially' creating more demand, whereas the claim asserts it as a definite fact."
     },
     {
       "section": "big_pour",
-      "id": "n3",
-      "claim": "President Donald Trump says he will not sign a bill stopping China from getting advanced AI chips because he thinks it is \"misguided\".",
+      "id": "n4",
+      "claim": "The new export rules will directly impact international trade and access to advanced AI chips.",
       "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
       "verdict": "partial",
-      "reason": "The source states the bill limits rather than entirely stops China from accessing advanced AI chips."
+      "reason": "The source discusses the bill limiting access and harming relations, but does not explicitly mention direct impacts on international trade beyond export limits."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "The president decided to let a new rule pass that stops companies from sending special AI computer chips to China, even though he said he did not agree with the law.",
+      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
+      "verdict": "partial",
+      "reason": "The bill 'limits' access rather than fully 'stops' companies, though the rest of the claim is supported."
+    },
+    {
+      "section": "big_pour",
+      "id": "n4",
+      "claim": "Legislation limiting China's access to advanced AI chips will take effect without the president's signature, signaling impending shifts in trade compliance and global hardware supply for AI development.",
+      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
+      "verdict": "partial",
+      "reason": "The source does not mention signaling impending shifts in trade compliance and global hardware supply."
     },
     {
       "section": "big_pour",
       "id": "n1",
-      "claim": "Perplexity has created a word-guessing game to accurately measure the capabilities of frontier AI models, though the company notes the evaluation process is not simple.",
-      "source": "Can a word-guessing game keep AI under control?. Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+      "claim": "AI creates security demands while squeezing junior coders",
+      "source": "AI\u2019s gift to workers in 2027 could be more security holes to patch. AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "verdict": "partial",
-      "reason": "The source states Perplexity offers a way to measure capabilities, but does not specify that Perplexity itself created the game or that the company itself made the note."
+      "reason": "The source says it 'potentially' creates more demand for cyber defense, while the claim states it definitively."
     },
     {
-      "section": "quick_sips",
-      "id": "w1",
-      "claim": "WEX built an identity-aware gateway on Amazon Bedrock AgentCore to govern access for 6,500 people and AI agents.",
-      "source": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore. How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "section": "big_pour",
+      "id": "n1",
+      "claim": "AI has not caused a job apocalypse yet, but it is squeezing junior programmers while creating construction work and demand for cyber threat defense.",
+      "source": "AI\u2019s gift to workers in 2027 could be more security holes to patch. AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "verdict": "partial",
-      "reason": "The source states it gives access to 'nearly 6,500 people and a growing number of AI agents', not '6,500 people and AI agents'."
+      "reason": "The source states it is 'potentially' creating more demand, not definitely creating demand."
     }
   ],
   "all": [
     {
       "section": "glance",
-      "id": "n3",
-      "claim": "Trump allows AI chip export bill to become law",
+      "id": "n4",
+      "claim": "Donald Trump will allow a bill restricting China's access to advanced AI chips to become law.",
       "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
       "verdict": "supported",
-      "reason": "The source explicitly states that Trump will allow the export control bill to become law."
+      "reason": "The text states that Trump will allow the export control bill limiting China's access to advanced AI chips to become law."
     },
     {
       "section": "glance",
-      "id": "n3",
-      "claim": "President Donald Trump says he will not sign a bill limiting China's access to advanced AI chips, calling it \"misguided\", but will allow the legislation to become law.",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
+      "id": "w15",
+      "claim": "SAP agreed to acquire AI-powered financial planning vendor Pigment for a reported $3 billion.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
       "verdict": "supported",
-      "reason": "The source confirms Trump will not sign the bill, calls it misguided, and will allow it to become law."
-    },
-    {
-      "section": "glance",
-      "id": "n3",
-      "claim": "It limits China's access to advanced AI chips despite objections from President Donald Trump.",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source states the bill limits China's access to advanced AI chips and that Trump objected to it as misguided."
-    },
-    {
-      "section": "glance",
-      "id": "n3",
-      "claim": "President Donald Trump says he will not sign a bill stopping China from getting advanced AI chips because he thinks it is \"misguided\".",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "partial",
-      "reason": "The source describes the bill as 'limiting' access to advanced AI chips rather than 'stopping' China from getting them entirely."
-    },
-    {
-      "section": "glance",
-      "id": "n3",
-      "claim": "Still, he will let the bill become law.",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source explicitly states Trump will allow the bill to become law."
-    },
-    {
-      "section": "glance",
-      "id": "n3",
-      "claim": "New export controls limiting China's access to advanced AI chips will take effect.",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "Since the bill limiting China's access to advanced AI chips will become law, the controls will take effect."
-    },
-    {
-      "section": "glance",
-      "id": "n3",
-      "claim": "President Donald Trump posted that the bill is \"misguided\" and refused to sign it, but will let it become law.",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source confirms Trump posted that the bill is misguided, refused to sign it, and will let it become law."
-    },
-    {
-      "section": "glance",
-      "id": "n3",
-      "claim": "As reported earlier by CNBC, President Donald Trump stated he will not sign a tougher export control bill limiting China's access to advanced AI chips, but will allow it to become law.",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source attributes to CNBC that Trump will not sign the tougher export control bill but will let it become law."
-    },
-    {
-      "section": "glance",
-      "id": "n3",
-      "claim": "In a Truth Social post on Sunday, Trump wrote that the new legislation is \"misguided\" and will cause \"serious damage to our relationship with China.\"",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source directly supports this with Trump's Truth Social post on Sunday."
-    },
-    {
-      "section": "glance",
-      "id": "n1",
-      "claim": "Perplexity introduced a word-guessing game designed to accurately measure frontier AI model capabilities.",
-      "source": "Can a word-guessing game keep AI under control?. Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
-      "verdict": "unsupported",
-      "reason": "The source mentions Perplexity and a word-guessing game separately, but does not state that Perplexity introduced a word-guessing game."
-    },
-    {
-      "section": "glance",
-      "id": "w10",
-      "claim": "Hewlett Packard Enterprise built an AI-powered system allowing staff to query multicloud costs in seconds.",
-      "source": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick. HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
-      "verdict": "supported",
-      "reason": "The source states HPE built an AI-powered layer allowing staff to query multicloud costs in seconds."
+      "reason": "The text notes SAP announced a deal to acquire Pigment, an AI-powered financial planning vendor, with CNBC reporting a $3 billion sale price."
     },
     {
       "section": "glance",
       "id": "w13",
-      "claim": "Ford rehired 350 experienced engineers after earlier leadership forecasts that AI would replace white-collar staff.",
+      "claim": "Ford hired 350 experienced engineers after earlier AI-driven layoffs backfired.",
       "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
       "verdict": "supported",
-      "reason": "The source confirms Ford's CEO predicted AI replacing white-collar staff and later Ford hired 350 experienced engineers."
+      "reason": "The text directly connects AI-driven layoffs backfiring to Ford hiring 350 experienced 'gray beard' engineers."
+    },
+    {
+      "section": "glance",
+      "id": "n1",
+      "claim": "AI is squeezing junior programmers while increasing demand for workers defending against cyber threats.",
+      "source": "AI\u2019s gift to workers in 2027 could be more security holes to patch. AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "verdict": "partial",
+      "reason": "The source states that AI is 'potentially' creating more demand, whereas the claim asserts it as a definite fact."
     },
     {
       "section": "big_pour",
-      "id": "n3",
-      "claim": "Trump allows AI chip export bill to become law",
+      "id": "n4",
+      "claim": "Tougher AI export control bill to become law",
       "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
       "verdict": "supported",
-      "reason": "The source explicitly states that Trump will let the AI export control bill become law."
+      "reason": "The headline and text explicitly state the tougher AI export control bill will become law."
     },
     {
       "section": "big_pour",
-      "id": "n3",
-      "claim": "President Donald Trump says he will not sign a bill limiting China's access to advanced AI chips, calling it \"misguided\", but will allow the legislation to become law.",
+      "id": "n4",
+      "claim": "President Donald Trump says he will allow an export control bill limiting China's access to advanced AI chips to become law without his signature, calling it misguided.",
       "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
       "verdict": "supported",
-      "reason": "The source confirms Trump says he won't sign the bill limiting China's access to advanced AI chips, called it misguided, and will allow it to become law."
+      "reason": "The text confirms Trump won't sign the bill limiting China's AI chip access, will allow it to become law, and called it misguided."
     },
     {
       "section": "big_pour",
-      "id": "n3",
-      "claim": "It limits China's access to advanced AI chips despite objections from President Donald Trump.",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source states the bill limits China's access to advanced AI chips and that Trump objects to it (refuses to sign, calling it misguided)."
-    },
-    {
-      "section": "big_pour",
-      "id": "n3",
-      "claim": "President Donald Trump says he will not sign a bill stopping China from getting advanced AI chips because he thinks it is \"misguided\".",
+      "id": "n4",
+      "claim": "The new export rules will directly impact international trade and access to advanced AI chips.",
       "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
       "verdict": "partial",
-      "reason": "The source states the bill limits rather than entirely stops China from accessing advanced AI chips."
+      "reason": "The source discusses the bill limiting access and harming relations, but does not explicitly mention direct impacts on international trade beyond export limits."
     },
     {
       "section": "big_pour",
-      "id": "n3",
-      "claim": "Still, he will let the bill become law.",
+      "id": "n4",
+      "claim": "The president decided to let a new rule pass that stops companies from sending special AI computer chips to China, even though he said he did not agree with the law.",
       "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source directly states that Trump will let the bill become law."
+      "verdict": "partial",
+      "reason": "The bill 'limits' access rather than fully 'stops' companies, though the rest of the claim is supported."
     },
     {
       "section": "big_pour",
-      "id": "n3",
-      "claim": "New export controls limiting China's access to advanced AI chips will take effect.",
+      "id": "n4",
+      "claim": "Legislation limiting China's access to advanced AI chips will take effect without the president's signature, signaling impending shifts in trade compliance and global hardware supply for AI development.",
       "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source states the bill limiting China's access to advanced AI chips will become law."
+      "verdict": "partial",
+      "reason": "The source does not mention signaling impending shifts in trade compliance and global hardware supply."
     },
     {
       "section": "big_pour",
-      "id": "n3",
-      "claim": "President Donald Trump posted that the bill is \"misguided\" and refused to sign it, but will let it become law.",
+      "id": "n4",
+      "claim": "A new law restricting China's access to advanced AI chips will take effect after President Trump declined to sign it, directly altering export constraints on advanced compute hardware.",
       "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
       "verdict": "supported",
-      "reason": "The source states Trump posted on Truth Social calling it misguided, refused to sign it, and will let it become law."
-    },
-    {
-      "section": "big_pour",
-      "id": "n3",
-      "claim": "As reported earlier by CNBC, President Donald Trump stated he will not sign a tougher export control bill limiting China's access to advanced AI chips, but will allow it to become law.",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "All details are directly verified by the source, including the reporting by CNBC."
-    },
-    {
-      "section": "big_pour",
-      "id": "n3",
-      "claim": "In a Truth Social post on Sunday, Trump wrote that the new legislation is \"misguided\" and will cause \"serious damage to our relationship with China.\"",
-      "source": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law. President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [\u2026]",
-      "verdict": "supported",
-      "reason": "The source directly quotes Trump's Truth Social post on Sunday using these exact phrases."
+      "reason": "The source supports that the law limiting China's access to advanced AI chips will take effect without Trump's signature, altering export constraints."
     },
     {
       "section": "big_pour",
       "id": "n1",
-      "claim": "Perplexity tests frontier AI with a word game",
-      "source": "Can a word-guessing game keep AI under control?. Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
-      "verdict": "supported",
-      "reason": "The headline and text confirm Perplexity offers a word-guessing game to measure frontier AI models."
+      "claim": "AI creates security demands while squeezing junior coders",
+      "source": "AI\u2019s gift to workers in 2027 could be more security holes to patch. AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "verdict": "partial",
+      "reason": "The source says it 'potentially' creates more demand for cyber defense, while the claim states it definitively."
     },
     {
       "section": "big_pour",
       "id": "n1",
-      "claim": "Perplexity has created a word-guessing game to accurately measure the capabilities of frontier AI models, though the company notes the evaluation process is not simple.",
-      "source": "Can a word-guessing game keep AI under control?. Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+      "claim": "AI has not caused a job apocalypse yet, but it is squeezing junior programmers while creating construction work and demand for cyber threat defense.",
+      "source": "AI\u2019s gift to workers in 2027 could be more security holes to patch. AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "verdict": "partial",
-      "reason": "The source states Perplexity offers a way to measure capabilities, but does not specify that Perplexity itself created the game or that the company itself made the note."
+      "reason": "The source states it is 'potentially' creating more demand, not definitely creating demand."
     },
     {
       "section": "big_pour",
-      "id": "n2",
-      "claim": "Five lessons for AI startups competing in 2027",
+      "id": "n3",
+      "claim": "Five lessons for AI startup founders in 2027",
       "source": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027. As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
       "verdict": "supported",
-      "reason": "The source headline and text explicitly discuss five lessons for AI founders/startups to stay competitive in 2027."
+      "reason": "The claim matches the source title and summary stating five lessons for AI startup founders in 2027."
     },
     {
       "section": "big_pour",
-      "id": "n2",
-      "claim": "As OpenAI and Anthropic expand into new markets, an investor and two technology executives shared five lessons to help AI startup founders remain competitive in 2027.",
+      "id": "n3",
+      "claim": "As OpenAI and Anthropic expand into new markets, three tech leaders shared five lessons to help AI startup founders stay competitive and succeed.",
       "source": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027. As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
       "verdict": "supported",
-      "reason": "Everything stated in the claim matches the source text directly."
-    },
-    {
-      "section": "office_blend",
-      "id": "w10",
-      "claim": "HPE automates multicloud cost queries with AI",
-      "source": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick. HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
-      "verdict": "supported",
-      "reason": "The source details HPE automating multicloud cost queries using an AI-powered semantic layer."
-    },
-    {
-      "section": "office_blend",
-      "id": "w10",
-      "claim": "Hewlett Packard Enterprise built an AI semantic layer on AWS Quick, enabling employees and leaders to ask plain-language questions about multicloud costs and get trusted answers in seconds.",
-      "source": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick. HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
-      "verdict": "supported",
-      "reason": "All facts stated are directly verified by the source text."
+      "reason": "The source confirms that a venture capitalist and two tech executives (three tech leaders) shared five lessons for AI startup founders looking to stay competitive and succeed."
     },
     {
       "section": "office_blend",
       "id": "w13",
-      "claim": "Ford rehires veteran engineers after AI job predictions",
+      "claim": "Ford rehires veteran engineers after AI layoffs backfire",
       "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
       "verdict": "supported",
-      "reason": "The headline accurately summarizes the source text regarding Ford rehiring veteran engineers following AI replacement predictions."
+      "reason": "The source describes how Ford had to hire 350 veteran engineers after AI layoffs backfired."
     },
     {
       "section": "office_blend",
       "id": "w13",
-      "claim": "After its chief executive predicted AI would replace half of US white-collar jobs, Ford rehired 350 experienced engineers to regain knowledge missed from earlier product cycles.",
+      "claim": "Ford hired 350 experienced engineers after previous AI-driven cuts backfired, admitting the company overlooked the value of senior staff who had worked through multiple product cycles.",
       "source": "Lessons learned when AI-driven layoffs backfire. In June 2025, Ford CEO Jim Farley gave a speech and said AI is going to replace half of all white collar workers in the US. Then, almost a year later, Charles Poon, Ford\u2019s VP of vehicle hardware engineering, told reporters the company had to hire 350 \u201cgray beard\u201d engineers who previously worked for either Ford or its suppliers. \u201cWe didn\u2019t pay as much attention as we should have to the experience of our most knowledgeable engineers who have been with us through many product cycles,\u201d Poon said, ac",
       "verdict": "supported",
-      "reason": "The claim accurately reflects the CEO's prediction and the VP's explanation for hiring 350 experienced engineers."
+      "reason": "All facts in the claim, including hiring 350 experienced engineers and admitting they overlooked knowledgeable engineers across product cycles, are supported by the source."
+    },
+    {
+      "section": "office_blend",
+      "id": "w10",
+      "claim": "HPE manages multicloud costs using AWS Quick",
+      "source": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick. HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "verdict": "supported",
+      "reason": "The source explains that HPE built multicloud financial management and manages multicloud costs using AWS Quick."
+    },
+    {
+      "section": "office_blend",
+      "id": "w10",
+      "claim": "Hewlett Packard Enterprise built an AI-powered semantic layer on AWS Quick, enabling employees to get instant answers about multicloud costs using natural language queries instead of filing tickets.",
+      "source": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick. HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "verdict": "supported",
+      "reason": "The text directly states that HPE built an AI-powered semantic layer on AWS Quick enabling employees to ask natural language questions instead of filing tickets."
     },
     {
       "section": "still_roasting",
       "id": "u2",
-      "claim": "Amazon Bedrock Managed Agents for OpenAI previewed a managed system running Codex loops while keeping inference on Bedrock and tools on user compute.",
+      "claim": "Amazon Bedrock Managed Agents for OpenAI runs the Codex agent loop as a managed capability in preview, keeping tool execution on user compute.",
       "source": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview). Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
       "verdict": "supported",
-      "reason": "The claim matches the announcement details provided in the source text."
+      "reason": "The claim accurately reflects the source's description of Amazon Bedrock Managed Agents for OpenAI in preview and its execution architecture."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w15",
+      "claim": "SAP is acquiring French AI financial planning vendor Pigment for a reported $3 billion.",
+      "source": "SAP is buying French AI firm Pigment, will make it \u2018SAP\u2019s enterprise planning platform of choice\u2019. SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment\u2019s offerings as SAP\u2019s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment\u2019s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. SAP\u2019s announcement said that it intends for Pigment ",
+      "verdict": "supported",
+      "reason": "The source confirms SAP is acquiring French AI financial planning vendor Pigment for a reported $3 billion."
     },
     {
       "section": "quick_sips",
       "id": "w1",
-      "claim": "WEX built an identity-aware gateway on Amazon Bedrock AgentCore to govern access for 6,500 people and AI agents.",
+      "claim": "WEX built an identity-aware gateway on Amazon Bedrock AgentCore to govern system access for 6,500 people and AI agents.",
       "source": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore. How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
-      "verdict": "partial",
-      "reason": "The source states it gives access to 'nearly 6,500 people and a growing number of AI agents', not '6,500 people and AI agents'."
+      "verdict": "supported",
+      "reason": "The source explicitly states that WEX built the gateway on Bedrock AgentCore for nearly 6,500 people and AI agents."
     },
     {
       "section": "quick_sips",
       "id": "w9",
-      "claim": "Amazon Bedrock AgentCore added support for third-party guardrails to check prompts, responses, and tool interactions outside agent code.",
+      "claim": "Amazon Bedrock AgentCore now supports third-party guardrails to enforce external security checks across agent prompts, responses, and tool interactions.",
       "source": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore. Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
       "verdict": "supported",
-      "reason": "The source confirms third-party guardrails can check prompts, responses, and tool interactions with decisions made outside agent code."
-    },
-    {
-      "section": "quick_sips",
-      "id": "n8",
-      "claim": "Donald Trump warned Republicans that new chip export controls could cause World War III and make Taiwan attacks inevitable.",
-      "source": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019. A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
-      "verdict": "supported",
-      "reason": "The source title and body verify Trump warned Republicans that the controls could cause World War III and make an attack on Taiwan inevitable."
-    },
-    {
-      "section": "builder",
-      "id": "d1",
-      "claim": "OpenSSH ships rapid updates with AI assistance",
-      "source": "OpenSSH packed more than a year\u2019s worth of changes into 10 weeks \u2014 with help from AI. In the nearly three months since OpenSSH 10.6 came out, the project\u2019s maintainers say they\u2019ve committed more changes to the",
-      "verdict": "supported",
-      "reason": "The source title and snippet confirm OpenSSH packed more than a year's worth of changes into 10 weeks with AI assistance."
-    },
-    {
-      "section": "builder",
-      "id": "d1",
-      "claim": "Maintainers of OpenSSH used AI assistance to commit over a year's worth of updates in ten weeks following the release of version 10.6.",
-      "source": "OpenSSH packed more than a year\u2019s worth of changes into 10 weeks \u2014 with help from AI. In the nearly three months since OpenSSH 10.6 came out, the project\u2019s maintainers say they\u2019ve committed more changes to the",
-      "verdict": "supported",
-      "reason": "The details in the claim are completely supported by the headline and text provided."
+      "reason": "The source confirms Amazon Bedrock AgentCore now supports third-party guardrails to apply security checks to prompts, responses, and tool interactions."
     },
     {
       "section": "builder",
       "id": "d3",
-      "claim": "Perplexity coding agents speed up session switching",
-      "source": "Perplexity\u2019s AI agents audit its code every morning \u2014 session switching is now 37% faster. While investigating the reason why Perplexity\u2019s web app was running slower in Safari, one of the company\u2019s coding agents exposed",
+      "claim": "Human code review may not survive 2027",
+      "source": "Human code review may not survive 2027. AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building.",
       "verdict": "supported",
-      "reason": "The source headline states that coding agents helped make session switching 37% faster."
+      "reason": "The claim is the exact title of the provided source article."
     },
     {
       "section": "builder",
       "id": "d3",
-      "claim": "Perplexity runs daily AI coding agent audits that identified Safari slowdowns, leading to a 37% speedup in web app session switching.",
-      "source": "Perplexity\u2019s AI agents audit its code every morning \u2014 session switching is now 37% faster. While investigating the reason why Perplexity\u2019s web app was running slower in Safari, one of the company\u2019s coding agents exposed",
+      "claim": "AI agents now write code faster than humans can read it, leading engineering leaders to expect automated checks to handle code reviews instead.",
+      "source": "Human code review may not survive 2027. AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building.",
       "verdict": "supported",
-      "reason": "The source confirms that Perplexity's AI agents audit code every morning, investigated Safari slowdowns, and improved session switching speed by 37%."
+      "reason": "The source states that AI writes code faster than people can read it and engineering leaders expect automated checks to take over."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Claude Code creator automates bug prevention checks",
+      "source": "Claude Code\u2019s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.. Claude Code creator Boris Cherny prompted Claude to review a project\u2019s entire bug history and to write CI checks that",
+      "verdict": "supported",
+      "reason": "The source states that Claude Code's creator prompted AI to write CI checks to prevent past bugs."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "Boris Cherny prompted Claude to analyze a project's bug history and write CI checks that successfully prevented 40% of past bugs overnight.",
+      "source": "Claude Code\u2019s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.. Claude Code creator Boris Cherny prompted Claude to review a project\u2019s entire bug history and to write CI checks that",
+      "verdict": "supported",
+      "reason": "The source explicitly mentions Boris Cherny prompted Claude to review bug history and write CI checks that reached 40% bug prevention overnight."
     },
     {
       "section": "long_read",
@@ -350,15 +270,15 @@
       "claim": "Building AI agents with Angie Jones",
       "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
       "verdict": "supported",
-      "reason": "The claim directly matches the title provided in the source text."
+      "reason": "The claim directly matches the title in the source text."
     },
     {
       "section": "long_read",
       "id": "l8",
-      "claim": "The newsletter highlights Angie Jones explaining why near-total AI adoption barely improved shipping speed at Block, and how developers can build and secure agents.",
+      "claim": "The newsletter highlights Angie Jones explaining why roughly 95% AI adoption barely accelerated shipping speeds at Block, and how engineers can build and test agents.",
       "source": "Building AI agents with Angie Jones. Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
       "verdict": "supported",
-      "reason": "The source directly supports that Angie Jones explained how roughly 95% AI adoption barely moved shipping speed at Block and how engineers can build and secure agents."
+      "reason": "The source explicitly states that Angie Jones explains why 95% AI adoption barely moved shipping speed at Block and how engineers can build and test agents."
     }
   ]
 }

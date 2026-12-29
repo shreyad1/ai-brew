@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-28T15:59:34.858765-06:00",
+  "generated_at": "2026-12-28T18:07:59.925910-06:00",
   "warnings": [],
   "failed_feeds": [
     "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   ],
   "sources": {
     "n1": {
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "categories": [
+        "AI"
+      ],
+      "image": null
+    },
+    "n2": {
       "title": "Can a word-guessing game keep AI under control?",
       "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch",
@@ -19,7 +30,7 @@
       ],
       "image": null
     },
-    "n2": {
+    "n3": {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch",
@@ -29,12 +40,11 @@
         "AI",
         "Startups",
         "OpenAI",
-        "TechCrunch Disrupt",
-        "TechCrunch Disrupt 2026"
+        "TechCrunch Disrupt"
       ],
       "image": null
     },
-    "n3": {
+    "n4": {
       "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "source": "The Verge",
@@ -48,7 +58,7 @@
       ],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
-    "n4": {
+    "n5": {
       "title": "2026 was the year that AI changed security forever",
       "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "source": "Ars Technica",
@@ -64,7 +74,7 @@
       ],
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
     },
-    "n5": {
+    "n6": {
       "title": "I\u2019m ready to hand my inbox over to AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "source": "The Verge",
@@ -76,7 +86,7 @@
       ],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
-    "n6": {
+    "n7": {
       "title": "The year AI broke our faith in the written world",
       "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "source": "The Verge",
@@ -90,7 +100,7 @@
       ],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
-    "n7": {
+    "n8": {
       "title": "The AI race to where?",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
       "source": "The Verge",
@@ -101,21 +111,6 @@
         "Tech"
       ],
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    "n8": {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "published": "2026-12-27T22:15:00+00:00",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
-      "categories": [
-        "AI",
-        "Government & Policy",
-        "chip export controls",
-        "Donald Trump",
-        "In Brief"
-      ],
-      "image": null
     },
     "w1": {
       "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
@@ -325,6 +320,17 @@
       "date_mentioned": null
     },
     "d1": {
+      "title": "Claude Code\u2019s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+      "link": "https://thenewstack.io/claude-generated-ci-checks/",
+      "source": "The New Stack",
+      "published": "2026-12-28T22:18:29+00:00",
+      "summary": "Claude Code creator Boris Cherny prompted Claude to review a project\u2019s entire bug history and to write CI checks that",
+      "categories": [
+        "AI"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/dda1616d-imkara-visual-euloim1zo1s-unsplash-1024x683.jpg"
+    },
+    "d2": {
       "title": "OpenSSH packed more than a year\u2019s worth of changes into 10 weeks \u2014 with help from AI",
       "link": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
       "source": "The New Stack",
@@ -337,7 +343,7 @@
       ],
       "image": "https://cdn.thenewstack.io/media/2026/12/9e53026f-allison-saeng-p41rhm6ivjo-unsplash-1-1024x576.jpg"
     },
-    "d2": {
+    "d3": {
       "title": "Human code review may not survive 2027",
       "link": "https://thenewstack.io/human-code-review-2027/",
       "source": "The New Stack",
@@ -348,7 +354,7 @@
       ],
       "image": "https://cdn.thenewstack.io/media/2026/12/d5021721-tai-bui-grcmd1fvucy-unsplash-1024x683.jpg"
     },
-    "d3": {
+    "d4": {
       "title": "Perplexity\u2019s AI agents audit its code every morning \u2014 session switching is now 37% faster",
       "link": "https://thenewstack.io/perplexity-agents-faster-sessions/",
       "source": "The New Stack",
@@ -361,7 +367,7 @@
       ],
       "image": "https://cdn.thenewstack.io/media/2026/12/f5e03689-getty-images-gqt9thjodyc-unsplash-1024x559.jpg"
     },
-    "d4": {
+    "d5": {
       "title": "An AI coding agent was asked to debug a failing Ruby test \u2014 it debugged the wrong program instead",
       "link": "https://thenewstack.io/ruby-ai-agent-debugger/",
       "source": "The New Stack",
@@ -374,7 +380,7 @@
       ],
       "image": "https://cdn.thenewstack.io/media/2026/12/5db329e1-alex-shuper-qsunqxc4age-unsplash-1024x576.jpg"
     },
-    "d5": {
+    "d6": {
       "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
       "link": "https://thenewstack.io/pi-roam-agent-multiplayer/",
       "source": "The New Stack",
@@ -462,109 +468,105 @@
   "llm_draft": {
     "glance": [
       {
-        "id": "n3",
-        "summary": "Donald Trump will allow legislation restricting AI chip exports to China to become law without his signature."
+        "id": "n4",
+        "summary": "Donald Trump will allow a bill restricting China's access to advanced AI chips to become law."
       },
       {
-        "id": "n1",
-        "summary": "Perplexity introduced a word-guessing game designed to accurately measure frontier AI model capabilities."
-      },
-      {
-        "id": "w10",
-        "summary": "Hewlett Packard Enterprise built an AI-powered system allowing staff to query multicloud costs in seconds."
+        "id": "w15",
+        "summary": "SAP agreed to acquire AI-powered financial planning vendor Pigment for a reported $3 billion."
       },
       {
         "id": "w13",
-        "summary": "Ford rehired 350 experienced engineers after earlier leadership forecasts that AI would replace white-collar staff."
+        "summary": "Ford hired 350 experienced engineers after earlier AI-driven layoffs backfired."
+      },
+      {
+        "id": "n1",
+        "summary": "AI is squeezing junior programmers while increasing demand for workers defending against cyber threats."
       }
     ],
     "big_pour": [
       {
-        "id": "n3",
-        "headline": "Trump allows AI chip export bill to become law",
-        "teaser": "AI chip export bill passes",
-        "summary": "President Donald Trump announced he will not sign a bill limiting China's access to advanced AI chips, calling it \"misguided,\" but will allow the legislation to become law.",
-        "why": "It changes international rules for advanced AI chips despite objections from the president.",
+        "id": "n4",
+        "headline": "Tougher AI export control bill to become law",
+        "teaser": "US AI chip export rules",
+        "summary": "President Donald Trump says he will allow an export control bill limiting China's access to advanced AI chips to become law without his signature, calling it misguided.",
+        "why": "The new export rules will directly impact international trade and access to advanced AI chips.",
         "explain": {
-          "kid": "President Donald Trump said he will not sign a rule stopping China from getting advanced AI chips because he thinks it is \"misguided.\" Still, he will let the bill become law anyway.",
-          "pm": "New export controls limiting China's access to advanced AI chips will take effect. President Donald Trump posted that the bill is \"misguided\" and refused to sign it, but will let it become law.",
-          "engineer": "Legislation limiting China's access to advanced AI chips will become law without President Donald Trump's signature. Trump publicly called the export controls \"misguided\" and warned they will do \"serious damage\" to relations with China."
+          "kid": "The president decided to let a new rule pass that stops companies from sending special AI computer chips to China, even though he said he did not agree with the law.",
+          "pm": "Legislation limiting China's access to advanced AI chips will take effect without the president's signature, signaling impending shifts in trade compliance and global hardware supply for AI development.",
+          "engineer": "A new law restricting China's access to advanced AI chips will take effect after President Trump declined to sign it, directly altering export constraints on advanced compute hardware."
         }
       },
       {
         "id": "n1",
-        "headline": "Perplexity tests frontier AI with a word game",
-        "teaser": "Benchmarking frontier AI models",
-        "summary": "Perplexity has created a word-guessing game to accurately measure the capabilities of frontier AI models, though the company notes the evaluation process is not simple."
+        "headline": "AI creates security demands while squeezing junior coders",
+        "teaser": "Shifting roles in tech work",
+        "summary": "AI has not caused a job apocalypse yet, but it is squeezing junior programmers while creating construction work and demand for cyber threat defense."
       },
       {
-        "id": "n2",
-        "headline": "Five lessons for AI startups competing in 2027",
-        "teaser": "Advice for AI startup founders",
-        "summary": "As OpenAI and Anthropic expand into new markets, an investor and two technology executives shared five lessons to help AI startup founders remain competitive in 2027."
+        "id": "n3",
+        "headline": "Five lessons for AI startup founders in 2027",
+        "teaser": "Startup lessons for 2027",
+        "summary": "As OpenAI and Anthropic expand into new markets, three tech leaders shared five lessons to help AI startup founders stay competitive and succeed."
       }
     ],
     "office_blend": [
       {
-        "id": "w10",
-        "headline": "HPE automates multicloud cost queries with AI",
-        "teaser": "Self-service multicloud cost tracking",
-        "summary": "Hewlett Packard Enterprise built an AI semantic layer on AWS Quick, enabling employees and leaders to ask plain-language questions about multicloud costs and get trusted answers in seconds."
+        "id": "w13",
+        "headline": "Ford rehires veteran engineers after AI layoffs backfire",
+        "teaser": "Ford rehires experienced engineers",
+        "summary": "Ford hired 350 experienced engineers after previous AI-driven cuts backfired, admitting the company overlooked the value of senior staff who had worked through multiple product cycles."
       },
       {
-        "id": "w13",
-        "headline": "Ford rehires veteran engineers after AI job predictions",
-        "teaser": "Ford brings back experienced talent",
-        "summary": "After its chief executive predicted AI would replace half of US white-collar jobs, Ford rehired 350 experienced engineers to regain knowledge missed from earlier product cycles."
+        "id": "w10",
+        "headline": "HPE manages multicloud costs using AWS Quick",
+        "teaser": "Self-service cloud cost management",
+        "summary": "Hewlett Packard Enterprise built an AI-powered semantic layer on AWS Quick, enabling employees to get instant answers about multicloud costs using natural language queries instead of filing tickets."
       }
     ],
     "still_roasting": [
       {
         "id": "u2",
-        "summary": "Amazon Bedrock Managed Agents for OpenAI previewed a managed system running Codex loops while keeping inference on Bedrock and tools on user compute."
+        "summary": "Amazon Bedrock Managed Agents for OpenAI runs the Codex agent loop as a managed capability in preview, keeping tool execution on user compute."
       }
     ],
     "quick_sips": [
       {
+        "id": "w15",
+        "summary": "SAP is acquiring French AI financial planning vendor Pigment for a reported $3 billion."
+      },
+      {
         "id": "w1",
-        "summary": "WEX built an identity-aware gateway on Amazon Bedrock AgentCore to govern access for 6,500 people and AI agents."
+        "summary": "WEX built an identity-aware gateway on Amazon Bedrock AgentCore to govern system access for 6,500 people and AI agents."
       },
       {
         "id": "w9",
-        "summary": "Amazon Bedrock AgentCore added support for third-party guardrails to check prompts, responses, and tool interactions outside agent code."
-      },
-      {
-        "id": "n8",
-        "summary": "Donald Trump warned Republicans that new chip export controls could cause World War III and make Taiwan attacks inevitable."
+        "summary": "Amazon Bedrock AgentCore now supports third-party guardrails to enforce external security checks across agent prompts, responses, and tool interactions."
       }
     ],
     "builder": {
       "stories": [
         {
-          "id": "d1",
-          "label": "Open source speedup",
-          "headline": "OpenSSH ships rapid updates with AI assistance",
-          "summary": "Maintainers of OpenSSH used AI assistance to commit over a year's worth of updates in ten weeks following the release of version 10.6."
+          "id": "d3",
+          "label": "Code review",
+          "headline": "Human code review may not survive 2027",
+          "summary": "AI agents now write code faster than humans can read it, leading engineering leaders to expect automated checks to handle code reviews instead."
         },
         {
-          "id": "d3",
-          "label": "Performance audit",
-          "headline": "Perplexity coding agents speed up session switching",
-          "summary": "Perplexity runs daily AI coding agent audits that identified Safari slowdowns, leading to a 37% speedup in web app session switching."
+          "id": "d1",
+          "label": "Bug prevention",
+          "headline": "Claude Code creator automates bug prevention checks",
+          "summary": "Boris Cherny prompted Claude to analyze a project's bug history and write CI checks that successfully prevented 40% of past bugs overnight."
         }
       ]
     },
     "long_read": {
       "id": "l8",
       "headline": "Building AI agents with Angie Jones",
-      "summary": "The newsletter highlights Angie Jones explaining why near-total AI adoption barely improved shipping speed at Block, and how developers can build and secure agents."
+      "summary": "The newsletter highlights Angie Jones explaining why roughly 95% AI adoption barely accelerated shipping speeds at Block, and how engineers can build and test agents."
     }
   },
-  "first_check": {
-    "n3": [
-      "quote \"misguided,\" is not copied exactly from the source"
-    ]
-  },
+  "first_check": {},
   "dropped": [],
   "explain_dropped": []
 }
