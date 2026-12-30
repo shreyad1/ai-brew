@@ -1,0 +1,190 @@
+{
+  "glance": [
+    {
+      "id": "n2",
+      "headline": "FBI Investigating Cyberattack on Google Gemini AI Models",
+      "teaser": "FBI investigating Google Gemini breach",
+      "summary": "The FBI is reportedly investigating a cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Google is working with the agency to resolve the incident.",
+      "why": "Hackers stole code from two recently released Gemini AI models in a cyberattack under FBI investigation.",
+      "explain": {
+        "kid": "Hackers stole code from two recently released Gemini AI models, and the FBI is investigating the cyberattack against Google.",
+        "pm": "A cyberattack targeting Google enabled hackers to steal code from two recently released Gemini AI models, prompting an FBI investigation.",
+        "engineer": "Google is working with the FBI after a cyberattack enabled hackers to steal code from two recently released Gemini AI models."
+      },
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n5",
+      "headline": "Google Pulls Pixel Camera Coach AI Feature",
+      "teaser": "Google pulls Pixel Camera Coach",
+      "summary": "Google is scrapping the Camera Coach feature designed to help users take better photos. The feature will be automatically removed from Pixel 10 and Pixel 11 devices on January 31st.",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "w1",
+      "headline": "Senpex Built Logistics Agent on Amazon Bedrock AgentCore",
+      "teaser": "Senpex built logistics agent",
+      "summary": "Senpex built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w2",
+      "headline": "Dropbox Transforms Product Launch Process With AWS Quick",
+      "teaser": "Dropbox transforms product launch process",
+      "summary": "Dropbox used AWS Quick to automate product launch readiness, replacing a 40-hour manual process across more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n2",
+      "headline": "FBI Investigating Cyberattack on Google Gemini AI Models",
+      "teaser": "FBI investigating Google Gemini breach",
+      "summary": "The FBI is reportedly investigating a cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Google is working with the agency to resolve the incident.",
+      "why": "Hackers stole code from two recently released Gemini AI models in a cyberattack under FBI investigation.",
+      "explain": {
+        "kid": "Hackers stole code from two recently released Gemini AI models, and the FBI is investigating the cyberattack against Google.",
+        "pm": "A cyberattack targeting Google enabled hackers to steal code from two recently released Gemini AI models, prompting an FBI investigation.",
+        "engineer": "Google is working with the FBI after a cyberattack enabled hackers to steal code from two recently released Gemini AI models."
+      },
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n5",
+      "headline": "Google Pulls Pixel Camera Coach AI Feature",
+      "teaser": "Google pulls Pixel Camera Coach",
+      "summary": "Google is scrapping the Camera Coach feature designed to help users take better photos. The feature will be automatically removed from Pixel 10 and Pixel 11 devices on January 31st.",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n3",
+      "headline": "Neoclouds Poised for a Tumultuous 2027",
+      "teaser": "Tumultuous 2027 ahead for neoclouds",
+      "summary": "Neoclouds that buy Nvidia chips to rent compute to AI model developers are poised for a tumultuous 2027. The industry was built with significant support from Nvidia.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w1",
+      "headline": "Senpex Built Logistics Agent on Amazon Bedrock AgentCore",
+      "teaser": "Senpex built logistics agent",
+      "summary": "Senpex built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w2",
+      "headline": "Dropbox Transforms Product Launch Process With AWS Quick",
+      "teaser": "Dropbox transforms product launch process",
+      "summary": "Dropbox used AWS Quick to automate product launch readiness, replacing a 40-hour manual process across more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u2",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI preview runs OpenAI's Codex agent loop as a managed capability for stateful, long-running agents.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n1",
+      "summary": "Google Docs allows users to follow specific steps to stop \"write with Gemini\" pop-up suggestions from appearing.",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w10",
+      "summary": "AI-discovered security bugs were exploited by real-world attackers in twelve documented cases during 2026, sometimes within days of disclosure.",
+      "link": "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/09/4218257-0-02031300-1788519783-shutterstock_2545849245.jpg?quality=50&strip=all"
+    },
+    {
+      "id": "w15",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails to run external security checks on prompts, responses, and tool interactions.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d1",
+        "label": "Security fix",
+        "headline": "ByteDance Flaw Fix Never Reached npm",
+        "summary": "ByteDance merged a security fix for a critical AI agent flaw on GitHub six months ago, but the fix never reached npm for two bundled MCP servers.",
+        "link": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/07c9a2d6-boris-misevic-qheky2e9pmk-unsplash-1024x576.jpg"
+      },
+      {
+        "id": "d7",
+        "label": "Bug fix",
+        "headline": "Vercel Patched Bug That Stalled Node.js Health Check",
+        "summary": "Vercel patched a bug in its open source AI SDK that permitted a single chat request to stall a Node.js health check for 8 seconds.",
+        "link": "https://thenewstack.io/vercel-sdk-event-loop/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/3bd0c9a4-getty-images-5sjdqfx79oc-unsplash-1024x682.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d3",
+      "term": "\"No Claude\" license",
+      "explanation": "A software license that lets anyone use code except Anthropic. It reached 25,000 GitHub stars in ten days, with newer versions potentially barring other AI labs.",
+      "link": "https://thenewstack.io/no-claude-license-mitnc/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/195898b4-screenshot-tool-20261230205955.png"
+    }
+  },
+  "long_read": {
+    "id": "l8",
+    "headline": "Anthropic Just Made a Terrible Mistake",
+    "summary": "The newsletter argues that Anthropic made a terrible mistake, reporting that users are now unsubscribing en masse.",
+    "link": "https://www.thealgorithmicbridge.com/p/anthropic-just-made-a-terrible-mistake",
+    "source": "The Algorithmic Bridge",
+    "image": "https://substackcdn.com/image/fetch/$s_!xbGa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F053dd7bf-e7a1-4e1e-a9d1-9634a85e6a93_1200x798.jpeg"
+  },
+  "number": 57,
+  "date_iso": "2026-12-30",
+  "date_long": "Wednesday \u00b7 30 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-30",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
