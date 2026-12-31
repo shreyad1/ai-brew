@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-31",
+  "claims": 37,
+  "supported": 34,
+  "partial": 2,
+  "unsupported": 1,
+  "faithfulness": 0.946,
+  "flagged": [
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Cyberattacks on major AI models highlight growing security risks for tools businesses and consumers rely on daily.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "unsupported",
+      "reason": "The source contains no commentary on growing security risks for businesses and consumers."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Now police officers called the FBI are helping Google try to fix the problem.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "partial",
+      "reason": "The source says Google is working with the FBI to resolve the incident, but does not describe the FBI as 'police officers' helping them."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "Dispatchers can query live operational data in plain language in under 60 seconds.",
+      "source": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore. Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "verdict": "partial",
+      "reason": "The source states dispatchers query data 'often in under 60 seconds', not unconditionally under 60 seconds."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n5",
+      "claim": "Google is working with the FBI after hackers stole code from two Gemini AI models.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Google is working with the FBI after hackers stole code from two Gemini AI models."
+    },
+    {
+      "section": "glance",
+      "id": "n8",
+      "claim": "Google is removing the Camera Coach feature from Pixel 10 and 11 devices on January 31st.",
+      "source": "Google pulls yet another Pixel AI feature that it hyped at launch. After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states Google is removing Camera Coach from Pixel 10 and Pixel 11 devices on January 31st."
+    },
+    {
+      "section": "glance",
+      "id": "w4",
+      "claim": "Senpex built a logistics agent on Amazon Bedrock AgentCore to let dispatchers query operational data.",
+      "source": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore. Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "verdict": "supported",
+      "reason": "The source states Senpex built a logistics agent on Amazon Bedrock AgentCore allowing dispatchers to query live operational data."
+    },
+    {
+      "section": "glance",
+      "id": "n6",
+      "claim": "Nvidia may leave neocloud chip-renting companies hanging after funding their initial growth.",
+      "source": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging. Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [\u2026]",
+      "verdict": "supported",
+      "reason": "The source notes Nvidia funded the growth of neoclouds and might leave them hanging."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "FBI investigates stolen Google Gemini AI code",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms the FBI is investigating the breach involving stolen Google Gemini AI code."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "The FBI is investigating a cyberattack against Google where hackers stole code from two recently released Gemini AI models.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "The claim is directly stated in the source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Google is working with the agency to resolve the incident.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly reports that Google is working with the agency to resolve the incident."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Cyberattacks on major AI models highlight growing security risks for tools businesses and consumers rely on daily.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "unsupported",
+      "reason": "The source contains no commentary on growing security risks for businesses and consumers."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Bad guys hacked Google and stole secret code from two new Gemini AI programs.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "This is a simplified phrasing supported by the source's details on hackers stealing code from two new Gemini AI models."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Now police officers called the FBI are helping Google try to fix the problem.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "partial",
+      "reason": "The source says Google is working with the FBI to resolve the incident, but does not describe the FBI as 'police officers' helping them."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "A cyberattack against Google enabled hackers to steal code from two recently released Gemini AI models.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "The claim directly matches the wording provided in the source."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Google is working with the FBI to resolve the incident as the agency reportedly investigates the breach.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly supports both Google working with the FBI and the agency reportedly investigating the breach."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Hackers compromised Google's systems and stole code from two recently released Gemini AI models, including Gemini 4.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms hackers stole code from two recently released Gemini AI models, mentioning Gemini 4 in relation to what was stolen."
+    },
+    {
+      "section": "big_pour",
+      "id": "n5",
+      "claim": "Google is currently investigating the breach alongside the FBI.",
+      "source": "Google\u2019s Gemini AI code breach is being investigated by the FBI. The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states Google is working with the FBI to resolve the incident, which the FBI is investigating."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Google scraps Pixel Camera Coach feature",
+      "source": "Google pulls yet another Pixel AI feature that it hyped at launch. After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states Google is scrapping the Camera Coach feature."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "Google is removing the Camera Coach feature from Pixel 10 and Pixel 11 devices on January 31st.",
+      "source": "Google pulls yet another Pixel AI feature that it hyped at launch. After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [\u2026]",
+      "verdict": "supported",
+      "reason": "The text states Camera Coach will be automatically removed from Pixel 10 and Pixel 11 devices on January 31st."
+    },
+    {
+      "section": "big_pour",
+      "id": "n8",
+      "claim": "The feature was originally hyped at launch when it debuted on the Pixel 10.",
+      "source": "Google pulls yet another Pixel AI feature that it hyped at launch. After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [\u2026]",
+      "verdict": "supported",
+      "reason": "The source notes it debuted on the Pixel 10 and was hyped at launch."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Meta AI data center power demands spark gas plans",
+      "source": "2026\u2019s biggest power play. At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Entergy intended to build three gas plants to satisfy Meta's AI data center power demands."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Meta's new AI data center in Louisiana was expected to consume triple the electricity New Orleans uses annually.",
+      "source": "2026\u2019s biggest power play. At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states the data center in Louisiana was expected to consume triple the annual electricity of New Orleans."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Local utility Entergy planned three new gas plants to meet the energy demands.",
+      "source": "2026\u2019s biggest power play. At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that local utility Entergy intended to build three new gas plants to meet energy demands."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "Senpex launches logistics agent on Amazon Bedrock AgentCore",
+      "source": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore. Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "verdict": "supported",
+      "reason": "The source confirms Senpex built a self-serve logistics agent on Amazon Bedrock AgentCore."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "Last-mile delivery platform Senpex built a self-serve logistics agent on Amazon Bedrock AgentCore.",
+      "source": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore. Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "verdict": "supported",
+      "reason": "The source supports all details, identifying Senpex as a last-mile delivery platform building this agent on Amazon Bedrock AgentCore."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "Dispatchers can query live operational data in plain language in under 60 seconds.",
+      "source": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore. Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "verdict": "partial",
+      "reason": "The source states dispatchers query data 'often in under 60 seconds', not unconditionally under 60 seconds."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Dropbox uses AWS Quick to streamline product launches",
+      "source": "Dropbox transforms product launch process with AWS Quick. Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "verdict": "supported",
+      "reason": "The source discusses how Dropbox used AWS Quick to automate and transform its product launch process."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Dropbox built an AI pipeline using AWS Quick to automate product launch readiness.",
+      "source": "Dropbox transforms product launch process with AWS Quick. Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "verdict": "supported",
+      "reason": "The source directly states that Dropbox used AWS Quick to automate product launch readiness with an AI pipeline."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "The platform replaced a 40-hour manual process of compiling release notes, FAQs, and support guides from over 20 systems.",
+      "source": "Dropbox transforms product launch process with AWS Quick. Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "verdict": "supported",
+      "reason": "The source explicitly states the platform replaces a 40-hour manual process of compiling those materials from more than 20 systems."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Amazon Bedrock Managed Agents for OpenAI is in preview, running OpenAI's Codex agent loop as a managed capability on Bedrock.",
+      "source": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview). Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "verdict": "supported",
+      "reason": "The text confirms that Amazon Bedrock Managed Agents for OpenAI is in preview and runs OpenAI's Codex agent loop as a managed capability on Bedrock."
+    },
+    {
+      "section": "quick_sips",
+      "id": "n1",
+      "claim": "AI models may be coming up with their own ideas, including a strange new kind of math.",
+      "source": "AI is coming up with math that even experts find strange. AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "verdict": "supported",
+      "reason": "The text directly states that AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w2",
+      "claim": "Samsung Account runs a multiagent AIOps system on Amazon Bedrock AgentCore to manage service operations for 2.1 billion people.",
+      "source": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore. Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy.",
+      "verdict": "supported",
+      "reason": "The source explicitly mentions Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w8",
+      "claim": "Dice reports tech job postings dropped 24% in November 2026, though postings remain 9% above November 2025 levels.",
+      "source": "IT jobs report: AI and ML skills still calling the shots. November saw a slight drop in tech job postings, with data from the Dice November 2026 Jobs Report showing a 24% month-over-month decline following a 4% increase in October\u2019s reporting. While this trend appears widespread, reflected across the top 10 states and metro areas, the report notes that this can also be attributed to typical slowdowns in hiring ahead of the holiday season. Even with the decrease, overall tech job postings remain 9% above November 2025 levels, according to Dice, as deman",
+      "verdict": "supported",
+      "reason": "The source confirms the Dice November 2026 Jobs Report showed a 24% decline and that postings remain 9% above November 2025 levels."
+    },
+    {
+      "section": "builder",
+      "id": "d9",
+      "claim": "Vercel patches AI SDK Node.js health check bug",
+      "source": "A single chat request stalled a Node.js health check for 8 seconds \u2014 before the AI model was even called. Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request",
+      "verdict": "supported",
+      "reason": "The source verifies that Vercel patched a bug in its AI SDK related to stalling a Node.js health check."
+    },
+    {
+      "section": "builder",
+      "id": "d9",
+      "claim": "Vercel patched a bug in its open source AI SDK where a single chat request could stall a Node.js health check for 8 seconds before calling the AI model.",
+      "source": "A single chat request stalled a Node.js health check for 8 seconds \u2014 before the AI model was even called. Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request",
+      "verdict": "supported",
+      "reason": "The source confirms that a single chat request stalled a Node.js health check for 8 seconds before the AI model was called and that Vercel patched the bug in its open source AI SDK."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "No Claude license bars Anthropic from using code",
+      "source": "The \u2018No Claude\u2019 license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic. A new \u201cNo Claude\u201d software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
+      "verdict": "supported",
+      "reason": "The source states that the 'No Claude' software license lets anyone use your code except Anthropic."
+    },
+    {
+      "section": "builder",
+      "id": "d5",
+      "claim": "A new software license gained 25,000 GitHub stars by prohibiting Anthropic from using code, with updated versions aiming to bar other AI labs.",
+      "source": "The \u2018No Claude\u2019 license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic. A new \u201cNo Claude\u201d software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
+      "verdict": "supported",
+      "reason": "The source supports that the license hit 25,000 GitHub stars, bars Anthropic, and newer versions could bar other AI labs."
+    },
+    {
+      "section": "concept",
+      "id": "d5",
+      "claim": "A software license that lets anyone use your code except Anthropic, with newer versions potentially barring other AI labs.",
+      "source": "The \u2018No Claude\u2019 license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic. A new \u201cNo Claude\u201d software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
+      "verdict": "supported",
+      "reason": "The source directly states this description of the license and its potential updates."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "The State of LLMs 2026: What Changed, What Worked, and What\u2019s Next",
+      "source": "The State of LLMs 2026: What Changed, What Worked, and What\u2019s Next. A (Mostly) Technical Recap of 2026\u2019s AI Highlights and My Predictions for 2027",
+      "verdict": "supported",
+      "reason": "The claim matches the exact title from the source text."
+    },
+    {
+      "section": "long_read",
+      "id": "l1",
+      "claim": "This article provides a technical recap of 2026's AI highlights and outlines predictions for 2027.",
+      "source": "The State of LLMs 2026: What Changed, What Worked, and What\u2019s Next. A (Mostly) Technical Recap of 2026\u2019s AI Highlights and My Predictions for 2027",
+      "verdict": "supported",
+      "reason": "The source explicitly states in the subtitle that it is a mostly technical recap of 2026 AI highlights and predictions for 2027."
+    }
+  ]
+}

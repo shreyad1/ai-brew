@@ -1,0 +1,174 @@
+{
+  "glance": [
+    {
+      "id": "n5",
+      "summary": "Google is working with the FBI after hackers stole code from two Gemini AI models.",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n8",
+      "summary": "Google is removing the Camera Coach feature from Pixel 10 and 11 devices on January 31st.",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w4",
+      "summary": "Senpex built a logistics agent on Amazon Bedrock AgentCore to let dispatchers query operational data.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "n6",
+      "summary": "Nvidia may leave neocloud chip-renting companies hanging after funding their initial growth.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n5",
+      "headline": "FBI investigates stolen Google Gemini AI code",
+      "teaser": "Google Gemini code stolen in breach",
+      "summary": "The FBI is investigating a cyberattack against Google where hackers stole code from two recently released Gemini AI models. Google is working with the agency to resolve the incident.",
+      "why": "Cyberattacks on major AI models highlight growing security risks for tools businesses and consumers rely on daily.",
+      "explain": {
+        "kid": "Bad guys hacked Google and stole secret code from two new Gemini AI programs. Now police officers called the FBI are helping Google try to fix the problem.",
+        "pm": "A cyberattack against Google enabled hackers to steal code from two recently released Gemini AI models. Google is working with the FBI to resolve the incident as the agency reportedly investigates the breach.",
+        "engineer": "Hackers compromised Google's systems and stole code from two recently released Gemini AI models, including Gemini 4. Google is currently investigating the breach alongside the FBI."
+      },
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n8",
+      "headline": "Google scraps Pixel Camera Coach feature",
+      "teaser": "Pixel AI photo tool removed",
+      "summary": "Google is removing the Camera Coach feature from Pixel 10 and Pixel 11 devices on January 31st. The feature was originally hyped at launch when it debuted on the Pixel 10.",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n3",
+      "headline": "Meta AI data center power demands spark gas plans",
+      "teaser": "Meta data center energy surge",
+      "summary": "Meta's new AI data center in Louisiana was expected to consume triple the electricity New Orleans uses annually. Local utility Entergy planned three new gas plants to meet the energy demands.",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w4",
+      "headline": "Senpex launches logistics agent on Amazon Bedrock AgentCore",
+      "teaser": "Senpex automates logistics queries with AI",
+      "summary": "Last-mile delivery platform Senpex built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers can query live operational data in plain language in under 60 seconds.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w5",
+      "headline": "Dropbox uses AWS Quick to streamline product launches",
+      "teaser": "Dropbox automates launch documentation process",
+      "summary": "Dropbox built an AI pipeline using AWS Quick to automate product launch readiness. The platform replaced a 40-hour manual process of compiling release notes, FAQs, and support guides from over 20 systems.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI is in preview, running OpenAI's Codex agent loop as a managed capability on Bedrock.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n1",
+      "summary": "AI models may be coming up with their own ideas, including a strange new kind of math.",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w2",
+      "summary": "Samsung Account runs a multiagent AIOps system on Amazon Bedrock AgentCore to manage service operations for 2.1 billion people.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w8",
+      "summary": "Dice reports tech job postings dropped 24% in November 2026, though postings remain 9% above November 2025 levels.",
+      "link": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4238194-0-61855900-1792561360-shutterstock_2312374465.jpg?quality=50&strip=all"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d9",
+        "label": "Bug fix",
+        "headline": "Vercel patches AI SDK Node.js health check bug",
+        "summary": "Vercel patched a bug in its open source AI SDK where a single chat request could stall a Node.js health check for 8 seconds before calling the AI model.",
+        "link": "https://thenewstack.io/vercel-sdk-event-loop/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/3bd0c9a4-getty-images-5sjdqfx79oc-unsplash-1024x682.jpg"
+      },
+      {
+        "id": "d5",
+        "label": "Open standard",
+        "headline": "No Claude license bars Anthropic from using code",
+        "summary": "A new software license gained 25,000 GitHub stars by prohibiting Anthropic from using code, with updated versions aiming to bar other AI labs.",
+        "link": "https://thenewstack.io/no-claude-license-mitnc/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/12/195898b4-screenshot-tool-20261230205955.png"
+      }
+    ],
+    "concept": {
+      "id": "d5",
+      "term": "No Claude license",
+      "explanation": "A software license that lets anyone use your code except Anthropic, with newer versions potentially barring other AI labs.",
+      "link": "https://thenewstack.io/no-claude-license-mitnc/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/195898b4-screenshot-tool-20261230205955.png"
+    }
+  },
+  "long_read": {
+    "id": "l1",
+    "headline": "The State of LLMs 2026: What Changed, What Worked, and What\u2019s Next",
+    "summary": "This article provides a technical recap of 2026's AI highlights and outlines predictions for 2027.",
+    "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "source": "Ahead of AI",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png"
+  },
+  "number": 58,
+  "date_iso": "2026-12-31",
+  "date_long": "Thursday \u00b7 31 December 2026",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2026-12-31",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
