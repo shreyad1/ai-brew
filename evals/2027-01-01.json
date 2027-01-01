@@ -1,0 +1,316 @@
+{
+  "date": "2027-01-01",
+  "claims": 37,
+  "supported": 36,
+  "partial": 1,
+  "unsupported": 0,
+  "faithfulness": 0.986,
+  "flagged": [
+    {
+      "section": "quick_sips",
+      "id": "w3",
+      "claim": "Amazon SageMaker AI inference recommendations now run directly on SageMaker HyperPod clusters to benchmark serving configurations against live traffic.",
+      "source": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters. Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "verdict": "partial",
+      "reason": "The source specifies benchmarking against 'your own traffic', not necessarily 'live traffic'."
+    }
+  ],
+  "all": [
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Anthropic Sent Chat Titles and Location Data to Sift",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic sent chat titles and location data to Sift."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to fraud prevention platform Sift for more than two years, writing Sift did not need the data.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "All facts in the claim match the statements provided in the source."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Claude chat titles and location data were unintentionally sent to a third-party fraud prevention platform.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly states that Claude chat titles and location data were unintentionally sent to the third-party fraud prevention platform."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Anthropic accidentally sent Claude chat titles and location data to another company called Sift for over two years, even though Sift did not need that information.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms Anthropic unintentionally sent this data to Sift for over two years and acknowledged Sift did not need it."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Anthropic confirmed it unintentionally sent Claude chat titles and location data to fraud platform Sift for more than two years, admitting Sift did not need that data.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "Every part of the claim is directly supported by the source text."
+    },
+    {
+      "section": "glance",
+      "id": "n2",
+      "claim": "Anthropic unintentionally sent Claude chat titles and location data to third-party platform Sift for more than two years, later acknowledging Sift did not need this data.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "The claim is fully supported by the facts stated in the source text."
+    },
+    {
+      "section": "glance",
+      "id": "n7",
+      "claim": "Meta Plans New Louisiana AI Data Center",
+      "source": "2026\u2019s biggest power play. At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source mentions Meta's new AI data center project in rural Louisiana."
+    },
+    {
+      "section": "glance",
+      "id": "n7",
+      "claim": "Meta's new AI data center in rural Louisiana was expected to consume triple the annual electricity of New Orleans, prompting utility Entergy to plan three gas plants.",
+      "source": "2026\u2019s biggest power play. At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that the center was expected to consume triple the annual electricity of New Orleans and that Entergy intended to build three gas plants to meet demands."
+    },
+    {
+      "section": "glance",
+      "id": "n3",
+      "claim": "Meet the New Tech Laws of 2027",
+      "source": "Meet the new tech laws of 2027. As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [\u2026]",
+      "verdict": "supported",
+      "reason": "The source headline directly matches the claim."
+    },
+    {
+      "section": "glance",
+      "id": "n3",
+      "claim": "Users in many states live under new rules banning algorithmic feeds for kids, demanding transparency for frontier AI model companies, and limiting undisclosed AI deepfakes.",
+      "source": "Meet the new tech laws of 2027. As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [\u2026]",
+      "verdict": "supported",
+      "reason": "All elements of the claim are explicitly detailed in the source text."
+    },
+    {
+      "section": "glance",
+      "id": "w5",
+      "claim": "Dropbox Transforms Product Launch Process With AWS Quick",
+      "source": "Dropbox transforms product launch process with AWS Quick. Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "verdict": "supported",
+      "reason": "The headline in the source directly matches the claim."
+    },
+    {
+      "section": "glance",
+      "id": "w5",
+      "claim": "Dropbox used AWS Quick to automate product launch readiness, replacing a 40-hour manual process across 20 systems with an AI pipeline owned by non-technical teams.",
+      "source": "Dropbox transforms product launch process with AWS Quick. Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "verdict": "supported",
+      "reason": "The source directly corroborates that Dropbox used AWS Quick to automate launch readiness and replace a 40-hour manual process across more than 20 systems with an AI pipeline owned by non-technical teams."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Anthropic Sent Chat Titles and Location Data to Sift",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "The source explicitly states that Anthropic sent Claude chat titles and location data to Sift."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to fraud prevention platform Sift for more than two years, writing Sift did not need the data.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "All facts in the claim match the provided source text directly."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Claude chat titles and location data were unintentionally sent to a third-party fraud prevention platform.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms that Claude chat titles and location data were unintentionally sent to Sift, a third-party fraud prevention platform."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Anthropic accidentally sent Claude chat titles and location data to another company called Sift for over two years, even though Sift did not need that information.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "Every part of the claim is directly supported by the source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Anthropic confirmed it unintentionally sent Claude chat titles and location data to fraud platform Sift for more than two years, admitting Sift did not need that data.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "The source directly supports Anthropic's confirmation and statements regarding the data sent to Sift."
+    },
+    {
+      "section": "big_pour",
+      "id": "n2",
+      "claim": "Anthropic unintentionally sent Claude chat titles and location data to third-party platform Sift for more than two years, later acknowledging Sift did not need this data.",
+      "source": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party. Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms that Anthropic unintentionally sent the data for over two years and acknowledged Sift did not need it."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Meet the New Tech Laws of 2027",
+      "source": "Meet the new tech laws of 2027. As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [\u2026]",
+      "verdict": "supported",
+      "reason": "The claim matches the title/headline given in the source text."
+    },
+    {
+      "section": "big_pour",
+      "id": "n3",
+      "claim": "Users in many states live under new rules banning algorithmic feeds for kids, demanding transparency for frontier AI model companies, and limiting undisclosed AI deepfakes.",
+      "source": "Meet the new tech laws of 2027. As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [\u2026]",
+      "verdict": "supported",
+      "reason": "The source states that users in many states live under new rules including bans on algorithmic feeds for kids, transparency demands for frontier AI model companies, and limits on undisclosed AI deepfakes."
+    },
+    {
+      "section": "big_pour",
+      "id": "n7",
+      "claim": "Meta Plans New Louisiana AI Data Center",
+      "source": "2026\u2019s biggest power play. At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source refers to Meta's plans for a new AI data center in Louisiana."
+    },
+    {
+      "section": "big_pour",
+      "id": "n7",
+      "claim": "Meta's new AI data center in rural Louisiana was expected to consume triple the annual electricity of New Orleans, prompting utility Entergy to plan three gas plants.",
+      "source": "2026\u2019s biggest power play. At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [\u2026]",
+      "verdict": "supported",
+      "reason": "The source confirms the expected power consumption compared to New Orleans and Entergy's intention to build three new gas plants."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "Senpex Built Logistics Agent on Amazon Bedrock",
+      "source": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore. Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "verdict": "supported",
+      "reason": "The source confirms Senpex built a logistics agent on Amazon Bedrock AgentCore."
+    },
+    {
+      "section": "office_blend",
+      "id": "w4",
+      "claim": "Last-mile delivery platform Senpex built a logistics agent on Amazon Bedrock AgentCore, letting dispatchers query live operational data in plain language and automating driver performance reports.",
+      "source": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore. Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "verdict": "supported",
+      "reason": "All details in the claim are explicitly verified by the source text."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Dropbox Transforms Product Launch Process With AWS Quick",
+      "source": "Dropbox transforms product launch process with AWS Quick. Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "verdict": "supported",
+      "reason": "Matches the source headline and description directly."
+    },
+    {
+      "section": "office_blend",
+      "id": "w5",
+      "claim": "Dropbox used AWS Quick to automate product launch readiness, replacing a 40-hour manual process across 20 systems with an AI pipeline owned by non-technical teams.",
+      "source": "Dropbox transforms product launch process with AWS Quick. Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "verdict": "supported",
+      "reason": "Accurately summarizes the key facts described in the source."
+    },
+    {
+      "section": "still_roasting",
+      "id": "u1",
+      "claim": "Amazon Bedrock Managed Agents for OpenAI is in preview to run OpenAI's Codex agent loop as a managed capability on Amazon Bedrock.",
+      "source": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview). Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "verdict": "supported",
+      "reason": "Directly confirmed by the source text."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w2",
+      "claim": "Amazon EBS Adaptive Volumes bills storage on actual data stored rather than provisioned capacity, cutting migrated block storage costs.",
+      "source": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform. Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "verdict": "supported",
+      "reason": "Directly supported by the details in the source text."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w3",
+      "claim": "Amazon SageMaker AI inference recommendations now run directly on SageMaker HyperPod clusters to benchmark serving configurations against live traffic.",
+      "source": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters. Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "verdict": "partial",
+      "reason": "The source specifies benchmarking against 'your own traffic', not necessarily 'live traffic'."
+    },
+    {
+      "section": "quick_sips",
+      "id": "w7",
+      "claim": "Dice reported tech job postings declined 24% month-over-month in November 2026, but remained 9% above November 2025 levels.",
+      "source": "IT jobs report: AI and ML skills still calling the shots. November saw a slight drop in tech job postings, with data from the Dice November 2026 Jobs Report showing a 24% month-over-month decline following a 4% increase in October\u2019s reporting. While this trend appears widespread, reflected across the top 10 states and metro areas, the report notes that this can also be attributed to typical slowdowns in hiring ahead of the holiday season. Even with the decrease, overall tech job postings remain 9% above November 2025 levels, according to Dice, as deman",
+      "verdict": "supported",
+      "reason": "All numbers, dates, and trends match the source text."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "OpenAI Started to Delete Mistakenly Collected Code",
+      "source": "A researcher typed \u201chi\u201d into OpenAI\u2019s Codex \u2014 and seven private credentials left his computer. OpenAI has started to delete over six months\u2019 worth of local code changes that its Codex desktop application mistakenly collected",
+      "verdict": "supported",
+      "reason": "Directly supported by the source text."
+    },
+    {
+      "section": "builder",
+      "id": "d1",
+      "claim": "OpenAI started to delete over six months of local code changes that its Codex desktop application mistakenly collected after private credentials left a researcher's computer.",
+      "source": "A researcher typed \u201chi\u201d into OpenAI\u2019s Codex \u2014 and seven private credentials left his computer. OpenAI has started to delete over six months\u2019 worth of local code changes that its Codex desktop application mistakenly collected",
+      "verdict": "supported",
+      "reason": "The source mentions the deletion of over six months of mistakenly collected code after private credentials left a researcher's computer."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "Google Doubling API Prices for Gemini Flash",
+      "source": "Google is doubling Gemini Flash prices \u2014 and it could cost developers an extra $67,500 a month. Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers",
+      "verdict": "supported",
+      "reason": "Directly matches the headline and text in the source."
+    },
+    {
+      "section": "builder",
+      "id": "d2",
+      "claim": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash, a change that could cost developers tens of thousands of dollars monthly.",
+      "source": "Google is doubling Gemini Flash prices \u2014 and it could cost developers an extra $67,500 a month. Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers",
+      "verdict": "supported",
+      "reason": "Directly supported by the source, which notes an extra $67,500/month for developers."
+    },
+    {
+      "section": "concept",
+      "id": "d7",
+      "claim": "A software license that lets anyone use your code except Anthropic, with a newer version potentially barring other AI labs too.",
+      "source": "The \u2018No Claude\u2019 license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic. A new \u201cNo Claude\u201d software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
+      "verdict": "supported",
+      "reason": "Directly supported by the source text."
+    },
+    {
+      "section": "long_read",
+      "id": "l3",
+      "claim": "Creating Your Own Luck in Tech With Swyx",
+      "source": "Creating your own luck in the tech industry with swyx. Shawn \u201cswyx\u201d Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "verdict": "supported",
+      "reason": "Directly matches the source headline."
+    },
+    {
+      "section": "long_read",
+      "id": "l3",
+      "claim": "The author shares how learning in public helped him break into software engineering at 30, why he backed AI engineering early, and lessons from turning down Anthropic and Vercel.",
+      "source": "Creating your own luck in the tech industry with swyx. Shawn \u201cswyx\u201d Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "verdict": "supported",
+      "reason": "All facts in the claim directly match the details provided in the source text."
+    }
+  ]
+}

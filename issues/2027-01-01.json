@@ -1,0 +1,192 @@
+{
+  "glance": [
+    {
+      "id": "n2",
+      "headline": "Anthropic Sent Chat Titles and Location Data to Sift",
+      "teaser": "Anthropic data sent to Sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to fraud prevention platform Sift for more than two years, writing Sift did not need the data.",
+      "why": "Claude chat titles and location data were unintentionally sent to a third-party fraud prevention platform.",
+      "explain": {
+        "kid": "Anthropic accidentally sent Claude chat titles and location data to another company called Sift for over two years, even though Sift did not need that information.",
+        "pm": "Anthropic confirmed it unintentionally sent Claude chat titles and location data to fraud platform Sift for more than two years, admitting Sift did not need that data.",
+        "engineer": "Anthropic unintentionally sent Claude chat titles and location data to third-party platform Sift for more than two years, later acknowledging Sift did not need this data."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n7",
+      "headline": "Meta Plans New Louisiana AI Data Center",
+      "teaser": "Meta data center power demands",
+      "summary": "Meta's new AI data center in rural Louisiana was expected to consume triple the annual electricity of New Orleans, prompting utility Entergy to plan three gas plants.",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n3",
+      "headline": "Meet the New Tech Laws of 2027",
+      "teaser": "New 2027 tech rules",
+      "summary": "Users in many states live under new rules banning algorithmic feeds for kids, demanding transparency for frontier AI model companies, and limiting undisclosed AI deepfakes.",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "w5",
+      "headline": "Dropbox Transforms Product Launch Process With AWS Quick",
+      "teaser": "Dropbox automates product launch readiness",
+      "summary": "Dropbox used AWS Quick to automate product launch readiness, replacing a 40-hour manual process across 20 systems with an AI pipeline owned by non-technical teams.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n2",
+      "headline": "Anthropic Sent Chat Titles and Location Data to Sift",
+      "teaser": "Anthropic data sent to Sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to fraud prevention platform Sift for more than two years, writing Sift did not need the data.",
+      "why": "Claude chat titles and location data were unintentionally sent to a third-party fraud prevention platform.",
+      "explain": {
+        "kid": "Anthropic accidentally sent Claude chat titles and location data to another company called Sift for over two years, even though Sift did not need that information.",
+        "pm": "Anthropic confirmed it unintentionally sent Claude chat titles and location data to fraud platform Sift for more than two years, admitting Sift did not need that data.",
+        "engineer": "Anthropic unintentionally sent Claude chat titles and location data to third-party platform Sift for more than two years, later acknowledging Sift did not need this data."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n3",
+      "headline": "Meet the New Tech Laws of 2027",
+      "teaser": "New 2027 tech rules",
+      "summary": "Users in many states live under new rules banning algorithmic feeds for kids, demanding transparency for frontier AI model companies, and limiting undisclosed AI deepfakes.",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n7",
+      "headline": "Meta Plans New Louisiana AI Data Center",
+      "teaser": "Meta data center power demands",
+      "summary": "Meta's new AI data center in rural Louisiana was expected to consume triple the annual electricity of New Orleans, prompting utility Entergy to plan three gas plants.",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w4",
+      "headline": "Senpex Built Logistics Agent on Amazon Bedrock",
+      "teaser": "Fast logistics data for dispatchers",
+      "summary": "Last-mile delivery platform Senpex built a logistics agent on Amazon Bedrock AgentCore, letting dispatchers query live operational data in plain language and automating driver performance reports.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w5",
+      "headline": "Dropbox Transforms Product Launch Process With AWS Quick",
+      "teaser": "Dropbox automates product launch readiness",
+      "summary": "Dropbox used AWS Quick to automate product launch readiness, replacing a 40-hour manual process across 20 systems with an AI pipeline owned by non-technical teams.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI is in preview to run OpenAI's Codex agent loop as a managed capability on Amazon Bedrock.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "w2",
+      "summary": "Amazon EBS Adaptive Volumes bills storage on actual data stored rather than provisioned capacity, cutting migrated block storage costs.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w3",
+      "summary": "Amazon SageMaker AI inference recommendations now run directly on SageMaker HyperPod clusters to benchmark serving configurations against live traffic.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w7",
+      "summary": "Dice reported tech job postings declined 24% month-over-month in November 2026, but remained 9% above November 2025 levels.",
+      "link": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4238194-0-61855900-1792561360-shutterstock_2312374465.jpg?quality=50&strip=all"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d1",
+        "label": "Security flaw",
+        "headline": "OpenAI Started to Delete Mistakenly Collected Code",
+        "summary": "OpenAI started to delete over six months of local code changes that its Codex desktop application mistakenly collected after private credentials left a researcher's computer.",
+        "link": "https://thenewstack.io/openai-codex-analytics-bug/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2027/01/0fe63065-summertime-flag-yrygcv8nffq-unsplash-1024x737.jpg"
+      },
+      {
+        "id": "d2",
+        "label": "Price increase",
+        "headline": "Google Doubling API Prices for Gemini Flash",
+        "summary": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash, a change that could cost developers tens of thousands of dollars monthly.",
+        "link": "https://thenewstack.io/gemini-flash-price-doubles/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/02/08eb79e4-mitchell-luo-jz4ca36oj_m-unsplash-scaled-1024x641.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d7",
+      "term": "No Claude license",
+      "explanation": "A software license that lets anyone use your code except Anthropic, with a newer version potentially barring other AI labs too.",
+      "link": "https://thenewstack.io/no-claude-license-mitnc/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/195898b4-screenshot-tool-20261230205955.png"
+    }
+  },
+  "long_read": {
+    "id": "l3",
+    "headline": "Creating Your Own Luck in Tech With Swyx",
+    "summary": "The author shares how learning in public helped him break into software engineering at 30, why he backed AI engineering early, and lessons from turning down Anthropic and Vercel.",
+    "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!AlJu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e3d3c6f-6a37-411e-aa1a-dfcefc979af3_1600x140.png"
+  },
+  "number": 59,
+  "date_iso": "2027-01-01",
+  "date_long": "Friday \u00b7 1 January 2027",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2027-01-01",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}
