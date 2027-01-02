@@ -1,0 +1,649 @@
+{
+  "generated_at": "2027-01-02T13:55:43.638103-06:00",
+  "warnings": [],
+  "failed_feeds": [
+    "Import AI: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  ],
+  "sources": {
+    "n1": {
+      "title": "Xbox CEO says 2027 will be a year when \u2018gaming advances superintelligence\u2019",
+      "link": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+      "source": "TechCrunch",
+      "published": "2027-01-02T18:53:25+00:00",
+      "summary": "Asha Sharma is still bullish on AI.",
+      "categories": [
+        "AI",
+        "Gaming",
+        "Media & Entertainment",
+        "asha sharma",
+        "Microsoft",
+        "xbox"
+      ],
+      "image": null
+    },
+    "n2": {
+      "title": "A bad week for Anthropic and privacy",
+      "link": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "source": "TechCrunch",
+      "published": "2027-01-02T18:12:30+00:00",
+      "summary": "Oops.",
+      "categories": [
+        "AI",
+        "Privacy",
+        "Security",
+        "Anthropic",
+        "dario amodei"
+      ],
+      "image": null
+    },
+    "n3": {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "published": "2027-01-01T21:08:31+00:00",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [\u2026]",
+      "categories": [
+        "AI",
+        "Gadgets",
+        "News",
+        "Privacy",
+        "Security",
+        "Tech",
+        "Wearable"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n4": {
+      "title": "How to regain control of your feed if you\u2019re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "published": "2027-01-01T18:00:00+00:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "categories": [
+        "AI",
+        "Apps",
+        "Social",
+        "social media",
+        "Instagram",
+        "TikTok",
+        "Meta",
+        "evergreens",
+        "evergreen"
+      ],
+      "image": null
+    },
+    "n5": {
+      "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "published": "2027-01-01T16:56:47+00:00",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [\u2026]",
+      "categories": [
+        "AI",
+        "Anthropic",
+        "News",
+        "Security",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n6": {
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "published": "2027-01-01T13:00:00+00:00",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [\u2026]",
+      "categories": [
+        "AI",
+        "Policy",
+        "Politics",
+        "Report",
+        "Social Media",
+        "Tech"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    "n7": {
+      "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica",
+      "published": "2027-01-01T12:00:59+00:00",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "categories": [
+        "AI",
+        "Features",
+        "AI drones",
+        "delivery drones",
+        "delivery robots",
+        "drones",
+        "killer robots",
+        "military drones",
+        "military robots",
+        "physical AI",
+        "Robotics",
+        "robots"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg"
+    },
+    "w1": {
+      "title": "10 AI predictions for 2027",
+      "link": "https://www.cio.com/article/3630070/12-ai-predictions-for-2025.html",
+      "source": "CIO.com",
+      "published": "2027-01-01T10:00:00+00:00",
+      "summary": "Knowing what the future holds is never an exact science, but here are the 10 most practical and useful, or scariest, predictions for what will happen with AI in 2027, and what CIOs should do to prepare. AI ROI has its day of reckoning AI became nearly universal in enterprises in 2026. ROI, not so much. That will change in 2027, experts predict. \u201cI think CIOs will need to become more comfortable pulling the plug on AI projects in 2027, even those that initially showed promise,\u201d says Andrea Schulz",
+      "categories": [
+        "Artificial Intelligence, CIO, Digital Transformation, Emerging Technology, Generative AI, Industry, IT Leadership, IT Skills and Training, IT Strategy, Markets, Technology Industry, Vendor Management, Vendors and Providers"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/07/4197971-0-91147200-1784289756-shutterstock_530013058.jpg?quality=50&strip=all"
+    },
+    "w2": {
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-31T17:56:15+00:00",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "categories": [
+        "Amazon Elastic Block Store (Amazon EBS)",
+        "Announcements",
+        "AWS Transform",
+        "Intermediate (200)"
+      ],
+      "image": null
+    },
+    "w3": {
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-30T23:30:18+00:00",
+      "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "categories": [
+        "Amazon SageMaker AI",
+        "Amazon SageMaker HyperPod",
+        "Announcements",
+        "Expert (400)"
+      ],
+      "image": null
+    },
+    "w4": {
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-30T19:26:23+00:00",
+      "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "categories": [
+        "Amazon Bedrock AgentCore",
+        "Customer Solutions",
+        "Foundational (100)"
+      ],
+      "image": null
+    },
+    "w5": {
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-30T16:32:47+00:00",
+      "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "categories": [
+        "AWS Quick",
+        "Customer Solutions"
+      ],
+      "image": null
+    },
+    "w6": {
+      "title": "From first sign-in to working app: AWS Quick User Group \u2013 Bengaluru",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-30T16:30:52+00:00",
+      "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+      "categories": [
+        "AWS Quick",
+        "Foundational (100)",
+        "Thought Leadership"
+      ],
+      "image": null
+    },
+    "w7": {
+      "title": "IT jobs report: AI and ML skills still calling the shots",
+      "link": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+      "source": "CIO.com",
+      "published": "2026-12-30T10:00:00+00:00",
+      "summary": "November saw a slight drop in tech job postings, with data from the Dice November 2026 Jobs Report showing a 24% month-over-month decline following a 4% increase in October\u2019s reporting. While this trend appears widespread, reflected across the top 10 states and metro areas, the report notes that this can also be attributed to typical slowdowns in hiring ahead of the holiday season. Even with the decrease, overall tech job postings remain 9% above November 2025 levels, according to Dice, as deman",
+      "categories": [
+        "Careers, Hiring, IT Jobs, IT Management, IT Skills and Training, Salaries"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4238194-0-61855900-1792561360-shutterstock_2312374465.jpg?quality=50&strip=all"
+    },
+    "w8": {
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-29T16:52:04+00:00",
+      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Amazon Bedrock AgentCore",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w9": {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-29T16:50:05+00:00",
+      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Amazon Bedrock AgentCore",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w10": {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-28T17:08:11+00:00",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "categories": [
+        "Amazon Bedrock",
+        "Intermediate (200)",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w11": {
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-28T16:30:45+00:00",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "categories": [
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Foundation models",
+        "Technical How-to"
+      ],
+      "image": null
+    },
+    "w12": {
+      "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+      "link": "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html",
+      "source": "CIO.com",
+      "published": "2026-12-28T14:12:16+00:00",
+      "summary": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn\u2019t necessarily mean fixing them before attackers strike. In 2026, several AI-assisted discoveries were followed by real-world exploitation, sometimes within days of disclosure. Here are 12 cases that show how quickly a security breakthrough can become an attack opportunity. Fortinet FortiWeb: Attackers steal credentials and create rogue admin accounts Fort",
+      "categories": [
+        "Artificial Intelligence, Risk Management, Security"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/09/4218257-0-02031300-1788519783-shutterstock_2545849245.jpg?quality=50&strip=all"
+    },
+    "w13": {
+      "title": "If AI speeds up coding, why don\u2019t companies see real benefits?",
+      "link": "https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html",
+      "source": "CIO.com",
+      "published": "2026-12-28T10:02:04+00:00",
+      "summary": "One of AI\u2019s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it\u2019s easy to double-check the work. The answer is either right or it isn\u2019t. As a result, it\u2019s possible to generate an infinite amount of training data, and give AIs an unlimited number of machine-speed learning opportunities. Coding is almost like that. An AI can write the code, and then it can be run through all the traditional checks to see if it works or not, and if it passes the test",
+      "categories": [
+        "Artificial Intelligence, Business IT Alignment, C-Suite, Careers, CIO, Digital Transformation, Emerging Technology, IT Leadership, IT Management, IT Strategy, ROI and Metrics"
+      ],
+      "image": "https://www.cio.com/wp-content/uploads/2026/12/4261682-0-55205300-1798452123-original.jpg?quality=50&strip=all"
+    },
+    "u1": {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-12-28T17:08:11+00:00",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "categories": [
+        "Amazon Bedrock",
+        "Intermediate (200)",
+        "Technical How-to"
+      ],
+      "image": null,
+      "date_mentioned": null
+    },
+    "d1": {
+      "title": "Anthropic\u2019s privacy blunder leaves developers questioning trust",
+      "link": "https://thenewstack.io/anthropic-claude-developer-trust/",
+      "source": "The New Stack",
+      "published": "2027-01-02T16:30:29+00:00",
+      "summary": "Anthropic\u2019s recent admission over the device-fingerprinting mechanism in Claude Desktop for Windows and macOS has brought the organization under scrutiny",
+      "categories": [
+        "AI Engineering",
+        "Developer tools",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/ea322d3b-steve-a-johnson-coajxnamueg-unsplash-1024x576.jpg"
+    },
+    "d2": {
+      "title": "River says its new AI model beats DeepSeek at coding \u2014 but you\u2019ll need nearly 2 TB of GPU memory to run it",
+      "link": "https://thenewstack.io/river-ai-beats-deepseek/",
+      "source": "The New Stack",
+      "published": "2027-01-02T15:30:00+00:00",
+      "summary": "A U.S. startup founded by xAI co-founder Igor Babuschkin called River AI had four engineers that spent about two months",
+      "categories": [
+        "AI Infrastructure",
+        "AI Models",
+        "Open Source"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2027/01/ec9471ed-barsrsind-9n-y0ycisxs-unsplash-1-1024x576.jpg"
+    },
+    "d3": {
+      "title": "A researcher typed \u201chi\u201d into OpenAI\u2019s Codex \u2014 and seven private credentials left his computer",
+      "link": "https://thenewstack.io/openai-codex-analytics-bug/",
+      "source": "The New Stack",
+      "published": "2027-01-01T18:18:05+00:00",
+      "summary": "OpenAI has started to delete over six months\u2019 worth of local code changes that its Codex desktop application mistakenly collected",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2027/01/0fe63065-summertime-flag-yrygcv8nffq-unsplash-1024x737.jpg"
+    },
+    "d4": {
+      "title": "Google is doubling Gemini Flash prices \u2014 and it could cost developers an extra $67,500 a month",
+      "link": "https://thenewstack.io/gemini-flash-price-doubles/",
+      "source": "The New Stack",
+      "published": "2026-12-31T20:54:19+00:00",
+      "summary": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "FinOps"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/02/08eb79e4-mitchell-luo-jz4ca36oj_m-unsplash-scaled-1024x641.jpg"
+    },
+    "d5": {
+      "title": "OpenAI engineer says AI helps fix dozens of bugs a week \u2014 \u201cI\u2019m working harder than ever\u201d",
+      "link": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+      "source": "The New Stack",
+      "published": "2026-12-31T18:05:29+00:00",
+      "summary": "OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Observability"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/eeb2ac4c-diliara-garifullina-gm80u6mw4zm-unsplash-1024x768.jpg"
+    },
+    "d6": {
+      "title": "244,000 stars, just 28 commits: GitHub\u2019s 10 hottest projects of 2026 are all about AI agents",
+      "link": "https://thenewstack.io/github-stars-ai-agents/",
+      "source": "The New Stack",
+      "published": "2026-12-31T00:16:29+00:00",
+      "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Open Source"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/7d56bce8-depot-visual-rozmlqwaie4-unsplash-1024x614.jpg"
+    },
+    "d7": {
+      "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+      "link": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+      "source": "The New Stack",
+      "published": "2026-12-30T20:16:11+00:00",
+      "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with",
+      "categories": [
+        "AI"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/07c9a2d6-boris-misevic-qheky2e9pmk-unsplash-1024x576.jpg"
+    },
+    "d8": {
+      "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+      "link": "https://thenewstack.io/telegram-tinyasr-apache-license/",
+      "source": "The New Stack",
+      "published": "2026-12-30T17:18:12+00:00",
+      "summary": "In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram\u2019s speech recognition library maintainer",
+      "categories": [
+        "AI Models",
+        "Open Source",
+        "Rust"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/68debd54-beatriz-camaleao-nmqk1s30mj8-unsplash-1024x731.jpg"
+    },
+    "d9": {
+      "title": "The \u2018No Claude\u2019 license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+      "link": "https://thenewstack.io/no-claude-license-mitnc/",
+      "source": "The New Stack",
+      "published": "2026-12-30T16:42:24+00:00",
+      "summary": "A new \u201cNo Claude\u201d software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
+      "categories": [
+        "AI"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/12/195898b4-screenshot-tool-20261230205955.png"
+    },
+    "d10": {
+      "title": "In 2027, more AI will run on your laptop",
+      "link": "https://thenewstack.io/ai-models-predictions-2027/",
+      "source": "The New Stack",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "While proprietary AI models continue to push the frontier forward, the more interesting story of 2026 was that open-weight models",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "Large Language Models"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/08/7c1eaaeb-screenshot-2026-08-26-at-11.11.15-1024x578.png"
+    },
+    "d11": {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub Blog",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
+      "categories": [
+        "AI & ML",
+        "Generative AI",
+        "agentic AI",
+        "GitHub Copilot",
+        "Git"
+      ],
+      "image": null
+    },
+    "d12": {
+      "title": "Google says Gemini 4 code was stolen. It hasn\u2019t said whether the weights were, too.",
+      "link": "https://thenewstack.io/google-gemini-code-theft/",
+      "source": "The New Stack",
+      "published": "2026-12-30T13:30:00+00:00",
+      "summary": "Twas the night before Christmas. No, really it was! When somewhere at Google, security went wildly wrong. There may not",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Large Language Models",
+        "Security"
+      ],
+      "image": "https://cdn.thenewstack.io/media/2026/02/08eb79e4-mitchell-luo-jz4ca36oj_m-unsplash-scaled-1024x641.jpg"
+    },
+    "l1": {
+      "title": "My AI Predictions for 2027",
+      "link": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+      "source": "Ahead of AI",
+      "published": "2027-01-02T05:12:57+00:00",
+      "summary": "If you\u2019d like to see the figures and examples I discuss in this episode, you can also watch the video version below.",
+      "categories": [],
+      "image": null
+    },
+    "l2": {
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What\u2019s Next",
+      "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "source": "Ahead of AI",
+      "published": "2026-12-31T12:06:14+00:00",
+      "summary": "A (Mostly) Technical Recap of 2026\u2019s AI Highlights and My Predictions for 2027",
+      "categories": [],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png"
+    },
+    "l3": {
+      "title": "500 Things I Learned About AI in 10 Years and 1,000 Articles",
+      "link": "https://www.thealgorithmicbridge.com/p/500-things-i-learned-about-ai-in",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-30T17:56:18+00:00",
+      "summary": "A full overview of my life's work",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!gqPk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5aab5af3-aa47-4c50-9a0d-b1a107afe1a6_1200x630.png"
+    },
+    "l4": {
+      "title": "Creating your own luck in the tech industry with swyx",
+      "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "source": "The Pragmatic Engineer",
+      "published": "2026-12-30T16:11:37+00:00",
+      "summary": "Shawn \u201cswyx\u201d Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!AlJu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e3d3c6f-6a37-411e-aa1a-dfcefc979af3_1600x140.png"
+    },
+    "l5": {
+      "title": "2026 Interconnects year in review",
+      "link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "source": "Interconnects",
+      "published": "2026-12-29T21:40:05+00:00",
+      "summary": "Four years writing every week about AI.",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!DWEd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43917ec8-bed5-4c69-9e1c-d2c9f80963fc_1024x768.jpeg"
+    },
+    "l6": {
+      "title": "Silicon Valley Found the First Alien Civilization",
+      "link": "https://www.thealgorithmicbridge.com/p/silicon-valley-found-the-first-alien",
+      "source": "The Algorithmic Bridge",
+      "published": "2026-12-26T15:15:51+00:00",
+      "summary": "It was hiding here, on Earth!",
+      "categories": [],
+      "image": "https://substackcdn.com/image/fetch/$s_!Or01!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76bcfe5a-e26b-44bd-9756-80de314a4ba4_1727x911.png"
+    },
+    "l7": {
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "source": "Ahead of AI",
+      "published": "2026-12-21T23:10:40+00:00",
+      "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+      "categories": [],
+      "image": null
+    },
+    "l8": {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "link": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "source": "Ahead of AI",
+      "published": "2026-12-21T22:53:28+00:00",
+      "summary": "Hi, I\u2019m Sebastian Raschka.",
+      "categories": [],
+      "image": null
+    }
+  },
+  "llm_draft": {
+    "glance": [
+      {
+        "id": "n5",
+        "summary": "Anthropic unintentionally sent Claude chat titles and user location data to fraud prevention platform Sift."
+      },
+      {
+        "id": "n3",
+        "summary": "Plaud confirmed a data breach where an unauthorized hacker accessed private recordings, transcripts, and AI summaries."
+      },
+      {
+        "id": "n6",
+        "summary": "New state regulations in 2027 place limits on algorithmic feeds for kids and frontier AI models."
+      },
+      {
+        "id": "w5",
+        "summary": "Dropbox automated its launch readiness process across twenty systems using an AWS Quick AI pipeline."
+      }
+    ],
+    "big_pour": [
+      {
+        "id": "n5",
+        "headline": "Anthropic sent user chat data to third party",
+        "teaser": "Anthropic discloses data sharing",
+        "summary": "Anthropic unintentionally shared Claude chat titles and location data with fraud prevention platform Sift for more than two years. The company stated that Sift did not need this data.",
+        "why": "Claude user chat titles and location data were shared with an outside company for two years.",
+        "explain": {
+          "kid": "Claude\u2019s creators accidentally gave your chat titles and location to another company for two years when they were not supposed to.",
+          "pm": "Anthropic unintentionally sent Claude conversation titles and location data to partner Sift for two years, acknowledging that the third-party fraud platform did not require this information.",
+          "engineer": "Anthropic misdirected Claude chat titles and location telemetry to Sift's fraud platform for over two years, later acknowledging the integration passed unnecessary user data."
+        }
+      },
+      {
+        "id": "n3",
+        "headline": "Hacker accesses private Plaud voice recordings",
+        "teaser": "Plaud reports data breach",
+        "summary": "Plaud announced a data breach where a hacker accessed user data. Compromised files may include complete audio recordings, transcriptions, and AI summaries."
+      },
+      {
+        "id": "n6",
+        "headline": "New 2027 state laws regulate tech and AI",
+        "teaser": "New tech laws take effect",
+        "summary": "New state laws take effect restricting algorithmic social media feeds for kids. The rules also require transparency from frontier AI companies and target deepfakes."
+      }
+    ],
+    "office_blend": [
+      {
+        "id": "w5",
+        "headline": "Dropbox automates launch readiness with AWS Quick",
+        "teaser": "Dropbox streamlines product launches",
+        "summary": "Dropbox replaced a 40-hour manual process across twenty systems by deploying an AI pipeline built on AWS Quick Flows and Knowledge Bases."
+      },
+      {
+        "id": "w4",
+        "headline": "Senpex builds logistics agent on Amazon Bedrock",
+        "teaser": "Senpex automates delivery data",
+        "summary": "Delivery platform Senpex built an AI agent on Amazon Bedrock AgentCore, allowing dispatchers to query live operational data in plain language in under 60 seconds."
+      }
+    ],
+    "still_roasting": [
+      {
+        "id": "u1",
+        "summary": "Amazon Bedrock previewed Managed Agents for OpenAI, allowing users to run OpenAI Codex agent loops on Amazon Bedrock compute."
+      }
+    ],
+    "quick_sips": [
+      {
+        "id": "n1",
+        "summary": "Xbox CEO Asha Sharma said 2027 will be a year when gaming advances superintelligence."
+      },
+      {
+        "id": "w2",
+        "summary": "Amazon EBS Adaptive Volumes reduce storage costs by billing for data stored rather than capacity provisioned."
+      },
+      {
+        "id": "w7",
+        "summary": "Dice reported tech job postings fell 24 percent in November 2026, though demand remained above 2025 levels."
+      }
+    ],
+    "builder": {
+      "stories": [
+        {
+          "id": "d4",
+          "label": "Price hike",
+          "headline": "Google doubles Gemini Flash API prices",
+          "summary": "Google is doubling API prices for Gemini 3.8 Flash and 3.6 Flash, raising monthly costs for developers."
+        },
+        {
+          "id": "d2",
+          "label": "New model",
+          "headline": "River AI reveals high-memory coding model",
+          "summary": "River AI created a coding model that reportedly beats DeepSeek, but requires nearly 2 TB of GPU memory."
+        }
+      ],
+      "concept": {
+        "id": "d9",
+        "term": "\u2018No Claude\u2019 license",
+        "explanation": "A software license allowing anyone to use your code except Anthropic, with newer versions potentially barring other AI labs."
+      }
+    },
+    "long_read": {
+      "id": "l4",
+      "headline": "Creating your own luck in the tech industry with swyx",
+      "summary": "The newsletter shares Shawn Wang's reflections on learning in public, breaking into software engineering at 30, and early bets on AI engineering."
+    }
+  },
+  "first_check": {
+    "l4": [
+      "name 'Wang's' is not in the source"
+    ]
+  },
+  "dropped": [],
+  "explain_dropped": []
+}

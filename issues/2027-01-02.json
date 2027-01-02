@@ -1,0 +1,174 @@
+{
+  "glance": [
+    {
+      "id": "n5",
+      "summary": "Anthropic unintentionally sent Claude chat titles and user location data to fraud prevention platform Sift.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n3",
+      "summary": "Plaud confirmed a data breach where an unauthorized hacker accessed private recordings, transcripts, and AI summaries.",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n6",
+      "summary": "New state regulations in 2027 place limits on algorithmic feeds for kids and frontier AI models.",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "w5",
+      "summary": "Dropbox automated its launch readiness process across twenty systems using an AWS Quick AI pipeline.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "big_pour": [
+    {
+      "id": "n5",
+      "headline": "Anthropic sent user chat data to third party",
+      "teaser": "Anthropic discloses data sharing",
+      "summary": "Anthropic unintentionally shared Claude chat titles and location data with fraud prevention platform Sift for more than two years. The company stated that Sift did not need this data.",
+      "why": "Claude user chat titles and location data were shared with an outside company for two years.",
+      "explain": {
+        "kid": "Claude\u2019s creators accidentally gave your chat titles and location to another company for two years when they were not supposed to.",
+        "pm": "Anthropic unintentionally sent Claude conversation titles and location data to partner Sift for two years, acknowledging that the third-party fraud platform did not require this information.",
+        "engineer": "Anthropic misdirected Claude chat titles and location telemetry to Sift's fraud platform for over two years, later acknowledging the integration passed unnecessary user data."
+      },
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "n3",
+      "headline": "Hacker accesses private Plaud voice recordings",
+      "teaser": "Plaud reports data breach",
+      "summary": "Plaud announced a data breach where a hacker accessed user data. Compromised files may include complete audio recordings, transcriptions, and AI summaries.",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    },
+    {
+      "id": "n6",
+      "headline": "New 2027 state laws regulate tech and AI",
+      "teaser": "New tech laws take effect",
+      "summary": "New state laws take effect restricting algorithmic social media feeds for kids. The rules also require transparency from frontier AI companies and target deepfakes.",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "why": null,
+      "explain": null
+    }
+  ],
+  "office_blend": [
+    {
+      "id": "w5",
+      "headline": "Dropbox automates launch readiness with AWS Quick",
+      "teaser": "Dropbox streamlines product launches",
+      "summary": "Dropbox replaced a 40-hour manual process across twenty systems by deploying an AI pipeline built on AWS Quick Flows and Knowledge Bases.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w4",
+      "headline": "Senpex builds logistics agent on Amazon Bedrock",
+      "teaser": "Senpex automates delivery data",
+      "summary": "Delivery platform Senpex built an AI agent on Amazon Bedrock AgentCore, allowing dispatchers to query live operational data in plain language in under 60 seconds.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    }
+  ],
+  "still_roasting": [
+    {
+      "id": "u1",
+      "summary": "Amazon Bedrock previewed Managed Agents for OpenAI, allowing users to run OpenAI Codex agent loops on Amazon Bedrock compute.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "image": null,
+      "date_mentioned": null
+    }
+  ],
+  "quick_sips": [
+    {
+      "id": "n1",
+      "summary": "Xbox CEO Asha Sharma said 2027 will be a year when gaming advances superintelligence.",
+      "link": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+      "source": "TechCrunch",
+      "image": null
+    },
+    {
+      "id": "w2",
+      "summary": "Amazon EBS Adaptive Volumes reduce storage costs by billing for data stored rather than capacity provisioned.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "source": "AWS Machine Learning Blog",
+      "image": null
+    },
+    {
+      "id": "w7",
+      "summary": "Dice reported tech job postings fell 24 percent in November 2026, though demand remained above 2025 levels.",
+      "link": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+      "source": "CIO.com",
+      "image": "https://www.cio.com/wp-content/uploads/2026/10/4238194-0-61855900-1792561360-shutterstock_2312374465.jpg?quality=50&strip=all"
+    }
+  ],
+  "builder": {
+    "stories": [
+      {
+        "id": "d4",
+        "label": "Price hike",
+        "headline": "Google doubles Gemini Flash API prices",
+        "summary": "Google is doubling API prices for Gemini 3.8 Flash and 3.6 Flash, raising monthly costs for developers.",
+        "link": "https://thenewstack.io/gemini-flash-price-doubles/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2026/02/08eb79e4-mitchell-luo-jz4ca36oj_m-unsplash-scaled-1024x641.jpg"
+      },
+      {
+        "id": "d2",
+        "label": "New model",
+        "headline": "River AI reveals high-memory coding model",
+        "summary": "River AI created a coding model that reportedly beats DeepSeek, but requires nearly 2 TB of GPU memory.",
+        "link": "https://thenewstack.io/river-ai-beats-deepseek/",
+        "source": "The New Stack",
+        "image": "https://cdn.thenewstack.io/media/2027/01/ec9471ed-barsrsind-9n-y0ycisxs-unsplash-1-1024x576.jpg"
+      }
+    ],
+    "concept": {
+      "id": "d9",
+      "term": "\u2018No Claude\u2019 license",
+      "explanation": "A software license allowing anyone to use your code except Anthropic, with newer versions potentially barring other AI labs.",
+      "link": "https://thenewstack.io/no-claude-license-mitnc/",
+      "source": "The New Stack",
+      "image": "https://cdn.thenewstack.io/media/2026/12/195898b4-screenshot-tool-20261230205955.png"
+    }
+  },
+  "long_read": {
+    "id": "l4",
+    "headline": "Creating your own luck in the tech industry with swyx",
+    "summary": "The newsletter shares how Shawn \u201cswyx\u201d Wang learned in public to break into software engineering at 30 and bet early on AI engineering.",
+    "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+    "source": "The Pragmatic Engineer",
+    "image": "https://substackcdn.com/image/fetch/$s_!AlJu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e3d3c6f-6a37-411e-aa1a-dfcefc979af3_1600x140.png"
+  },
+  "number": 60,
+  "date_iso": "2027-01-02",
+  "date_long": "Saturday \u00b7 2 January 2027",
+  "read_minutes": 3,
+  "web_url": "https://thedailyaicup.pages.dev/#/issue/2027-01-02",
+  "reply_to": "shreyadeshpande119@gmail.com",
+  "subscribe_url": "#",
+  "unsubscribe_url": "#",
+  "sign_off": "That's the last sip. See you next morning.",
+  "word": null,
+  "keep_brewing": null,
+  "poll": null
+}

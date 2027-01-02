@@ -422,5 +422,13 @@
     "partial": 1,
     "unsupported": 0,
     "faithfulness": 0.986
+  },
+  {
+    "date": "2027-01-02",
+    "claims": 32,
+    "supported": 29,
+    "partial": 3,
+    "unsupported": 0,
+    "faithfulness": 0.953
   }
 ]
